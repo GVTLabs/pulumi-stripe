@@ -13,6 +13,7 @@ if sys.version_info >= (3, 11):
 else:
     from typing_extensions import NotRequired, TypedDict, TypeAlias
 from . import _utilities
+from ._inputs import *
 
 __all__ = ['ProviderArgs', 'Provider']
 
@@ -20,15 +21,19 @@ __all__ = ['ProviderArgs', 'Provider']
 class ProviderArgs:
     def __init__(__self__, *,
                  api_key: pulumi.Input[Optional[_builtins.str]] = None,
+                 metronome: pulumi.Input[Optional['ProviderMetronomeArgs']] = None,
                  stripe_account: pulumi.Input[Optional[_builtins.str]] = None):
         """
         The set of arguments for constructing a Provider resource.
 
         :param pulumi.Input[_builtins.str] api_key: Stripe API key. Can also be set via the STRIPE_API_KEY environment variable.
+        :param pulumi.Input['ProviderMetronomeArgs'] metronome: Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
         :param pulumi.Input[_builtins.str] stripe_account: Connected account context for Connect-scoped requests. Can also be set via the STRIPE_ACCOUNT environment variable.
         """
         if api_key is not None:
             pulumi.set(__self__, "api_key", api_key)
+        if metronome is not None:
+            pulumi.set(__self__, "metronome", metronome)
         if stripe_account is not None:
             pulumi.set(__self__, "stripe_account", stripe_account)
 
@@ -43,6 +48,18 @@ class ProviderArgs:
     @api_key.setter
     def api_key(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "api_key", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def metronome(self) -> pulumi.Input[Optional['ProviderMetronomeArgs']]:
+        """
+        Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
+        """
+        return pulumi.get(self, "metronome")
+
+    @metronome.setter
+    def metronome(self, value: pulumi.Input[Optional['ProviderMetronomeArgs']]):
+        pulumi.set(self, "metronome", value)
 
     @_builtins.property
     @pulumi.getter(name="stripeAccount")
@@ -64,6 +81,7 @@ class Provider(pulumi.ProviderResource):
                  resource_name: str,
                  opts: Optional[pulumi.ResourceOptions] = None,
                  api_key: pulumi.Input[Optional[_builtins.str]] = None,
+                 metronome: pulumi.Input[Optional[Union['ProviderMetronomeArgs', 'ProviderMetronomeArgsDict']]] = None,
                  stripe_account: pulumi.Input[Optional[_builtins.str]] = None,
                  __props__=None):
         """
@@ -76,6 +94,7 @@ class Provider(pulumi.ProviderResource):
         :param str resource_name: The name of the resource.
         :param pulumi.ResourceOptions opts: Options for the resource.
         :param pulumi.Input[_builtins.str] api_key: Stripe API key. Can also be set via the STRIPE_API_KEY environment variable.
+        :param pulumi.Input[Union['ProviderMetronomeArgs', 'ProviderMetronomeArgsDict']] metronome: Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
         :param pulumi.Input[_builtins.str] stripe_account: Connected account context for Connect-scoped requests. Can also be set via the STRIPE_ACCOUNT environment variable.
         """
         ...
@@ -107,6 +126,7 @@ class Provider(pulumi.ProviderResource):
                  resource_name: str,
                  opts: Optional[pulumi.ResourceOptions] = None,
                  api_key: pulumi.Input[Optional[_builtins.str]] = None,
+                 metronome: pulumi.Input[Optional[Union['ProviderMetronomeArgs', 'ProviderMetronomeArgsDict']]] = None,
                  stripe_account: pulumi.Input[Optional[_builtins.str]] = None,
                  __props__=None):
         opts = pulumi.ResourceOptions.merge(_utilities.get_resource_opts_defaults(), opts)
@@ -118,6 +138,7 @@ class Provider(pulumi.ProviderResource):
             __props__ = ProviderArgs.__new__(ProviderArgs)
 
             __props__.__dict__["api_key"] = None if api_key is None else pulumi.Output.secret(api_key)
+            __props__.__dict__["metronome"] = pulumi.Output.from_input(metronome).apply(pulumi.runtime.to_json) if metronome is not None else None
             __props__.__dict__["stripe_account"] = stripe_account
         secret_opts = pulumi.ResourceOptions(additional_secret_outputs=["apiKey"])
         opts = pulumi.ResourceOptions.merge(opts, secret_opts)

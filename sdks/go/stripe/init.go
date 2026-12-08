@@ -65,6 +65,34 @@ func (m *module) Construct(ctx *pulumi.Context, name, typ, urn string) (r pulumi
 		r = &IssuingDispute{}
 	case "stripe:index/issuingPersonalizationDesign:IssuingPersonalizationDesign":
 		r = &IssuingPersonalizationDesign{}
+	case "stripe:index/metronomeBillableMetric:MetronomeBillableMetric":
+		r = &MetronomeBillableMetric{}
+	case "stripe:index/metronomeContract:MetronomeContract":
+		r = &MetronomeContract{}
+	case "stripe:index/metronomeCreditType:MetronomeCreditType":
+		r = &MetronomeCreditType{}
+	case "stripe:index/metronomeCustomFieldKey:MetronomeCustomFieldKey":
+		r = &MetronomeCustomFieldKey{}
+	case "stripe:index/metronomeCustomer:MetronomeCustomer":
+		r = &MetronomeCustomer{}
+	case "stripe:index/metronomeCustomerAlert:MetronomeCustomerAlert":
+		r = &MetronomeCustomerAlert{}
+	case "stripe:index/metronomeCustomerBillingConfiguration:MetronomeCustomerBillingConfiguration":
+		r = &MetronomeCustomerBillingConfiguration{}
+	case "stripe:index/metronomeCustomerCommit:MetronomeCustomerCommit":
+		r = &MetronomeCustomerCommit{}
+	case "stripe:index/metronomeCustomerCredit:MetronomeCustomerCredit":
+		r = &MetronomeCustomerCredit{}
+	case "stripe:index/metronomeCustomerRevenueConfiguration:MetronomeCustomerRevenueConfiguration":
+		r = &MetronomeCustomerRevenueConfiguration{}
+	case "stripe:index/metronomeOffsetNotification:MetronomeOffsetNotification":
+		r = &MetronomeOffsetNotification{}
+	case "stripe:index/metronomePackage:MetronomePackage":
+		r = &MetronomePackage{}
+	case "stripe:index/metronomeProduct:MetronomeProduct":
+		r = &MetronomeProduct{}
+	case "stripe:index/metronomeRateCard:MetronomeRateCard":
+		r = &MetronomeRateCard{}
 	case "stripe:index/paymentIntent:PaymentIntent":
 		r = &PaymentIntent{}
 	case "stripe:index/paymentLink:PaymentLink":
@@ -284,6 +312,76 @@ func init() {
 	pulumi.RegisterResourceModule(
 		"stripe",
 		"index/issuingPersonalizationDesign",
+		&module{version},
+	)
+	pulumi.RegisterResourceModule(
+		"stripe",
+		"index/metronomeBillableMetric",
+		&module{version},
+	)
+	pulumi.RegisterResourceModule(
+		"stripe",
+		"index/metronomeContract",
+		&module{version},
+	)
+	pulumi.RegisterResourceModule(
+		"stripe",
+		"index/metronomeCreditType",
+		&module{version},
+	)
+	pulumi.RegisterResourceModule(
+		"stripe",
+		"index/metronomeCustomFieldKey",
+		&module{version},
+	)
+	pulumi.RegisterResourceModule(
+		"stripe",
+		"index/metronomeCustomer",
+		&module{version},
+	)
+	pulumi.RegisterResourceModule(
+		"stripe",
+		"index/metronomeCustomerAlert",
+		&module{version},
+	)
+	pulumi.RegisterResourceModule(
+		"stripe",
+		"index/metronomeCustomerBillingConfiguration",
+		&module{version},
+	)
+	pulumi.RegisterResourceModule(
+		"stripe",
+		"index/metronomeCustomerCommit",
+		&module{version},
+	)
+	pulumi.RegisterResourceModule(
+		"stripe",
+		"index/metronomeCustomerCredit",
+		&module{version},
+	)
+	pulumi.RegisterResourceModule(
+		"stripe",
+		"index/metronomeCustomerRevenueConfiguration",
+		&module{version},
+	)
+	pulumi.RegisterResourceModule(
+		"stripe",
+		"index/metronomeOffsetNotification",
+		&module{version},
+	)
+	pulumi.RegisterResourceModule(
+		"stripe",
+		"index/metronomePackage",
+		&module{version},
+	)
+	pulumi.RegisterResourceModule(
+		"stripe",
+		"index/metronomeProduct",
+		&module{version},
+	)
+	pulumi.RegisterResourceModule(
+		"stripe",
+		"index/metronomeRateCard",
 		&module{version},
 	)
 	pulumi.RegisterResourceModule(

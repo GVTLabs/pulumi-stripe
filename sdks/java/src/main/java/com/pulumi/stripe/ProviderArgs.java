@@ -5,6 +5,7 @@ package com.pulumi.stripe;
 
 import com.pulumi.core.Output;
 import com.pulumi.core.annotations.Import;
+import com.pulumi.stripe.inputs.ProviderMetronomeArgs;
 import java.lang.String;
 import java.util.Objects;
 import java.util.Optional;
@@ -31,6 +32,21 @@ public final class ProviderArgs extends com.pulumi.resources.ResourceArgs {
     }
 
     /**
+     * Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
+     * 
+     */
+    @Import(name="metronome", json=true)
+    private @Nullable Output<ProviderMetronomeArgs> metronome;
+
+    /**
+     * @return Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
+     * 
+     */
+    public Optional<Output<ProviderMetronomeArgs>> metronome() {
+        return Optional.ofNullable(this.metronome);
+    }
+
+    /**
      * Connected account context for Connect-scoped requests. Can also be set via the STRIPE_ACCOUNT environment variable.
      * 
      */
@@ -49,6 +65,7 @@ public final class ProviderArgs extends com.pulumi.resources.ResourceArgs {
 
     private ProviderArgs(ProviderArgs $) {
         this.apiKey = $.apiKey;
+        this.metronome = $.metronome;
         this.stripeAccount = $.stripeAccount;
     }
 
@@ -89,6 +106,27 @@ public final class ProviderArgs extends com.pulumi.resources.ResourceArgs {
          */
         public Builder apiKey(String apiKey) {
             return apiKey(Output.of(apiKey));
+        }
+
+        /**
+         * @param metronome Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
+         * 
+         * @return builder
+         * 
+         */
+        public Builder metronome(@Nullable Output<ProviderMetronomeArgs> metronome) {
+            $.metronome = metronome;
+            return this;
+        }
+
+        /**
+         * @param metronome Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
+         * 
+         * @return builder
+         * 
+         */
+        public Builder metronome(ProviderMetronomeArgs metronome) {
+            return metronome(Output.of(metronome));
         }
 
         /**

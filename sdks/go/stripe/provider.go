@@ -54,6 +54,8 @@ func NewProvider(ctx *pulumi.Context,
 type providerArgs struct {
 	// Stripe API key. Can also be set via the STRIPE_API_KEY environment variable.
 	ApiKey *string `pulumi:"apiKey"`
+	// Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
+	Metronome *ProviderMetronome `pulumi:"metronome"`
 	// Connected account context for Connect-scoped requests. Can also be set via the STRIPE_ACCOUNT environment variable.
 	StripeAccount *string `pulumi:"stripeAccount"`
 }
@@ -62,6 +64,8 @@ type providerArgs struct {
 type ProviderArgs struct {
 	// Stripe API key. Can also be set via the STRIPE_API_KEY environment variable.
 	ApiKey pulumi.StringPtrInput
+	// Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
+	Metronome ProviderMetronomePtrInput
 	// Connected account context for Connect-scoped requests. Can also be set via the STRIPE_ACCOUNT environment variable.
 	StripeAccount pulumi.StringPtrInput
 }

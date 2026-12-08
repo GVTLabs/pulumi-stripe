@@ -3,7 +3,1380 @@
 
 package com.pulumi.stripe;
 
-
+import com.pulumi.core.Output;
+import com.pulumi.core.TypeShape;
+import com.pulumi.deployment.Deployment;
+import com.pulumi.deployment.InvokeOptions;
+import com.pulumi.deployment.InvokeOutputOptions;
+import com.pulumi.resources.InvokeArgs;
+import com.pulumi.stripe.Utilities;
+import com.pulumi.stripe.inputs.GetMetronomeGetApprovalRequestV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetApprovalRequestV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetAuditLogsV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetAuditLogsV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetBillableMetricV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetBillableMetricV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetContractEditHistoryV2Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetContractEditHistoryV2PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetContractNamedScheduleV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetContractNamedScheduleV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetContractRateScheduleV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetContractRateScheduleV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetContractV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetContractV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetContractV2Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetContractV2PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetCustomerAlertV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetCustomerAlertV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetCustomerNamedScheduleV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetCustomerNamedScheduleV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetCustomerV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetCustomerV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetInvoicePdfV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetInvoicePdfV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetInvoiceV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetInvoiceV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetNetBalanceV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetNetBalanceV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetNotificationConfigV2Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetNotificationConfigV2PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetPackageV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetPackageV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetPagedUsageV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetPagedUsageV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetProductV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetProductV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetRateCardNamedScheduleV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetRateCardNamedScheduleV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetRateCardV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetRateCardV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetRateScheduleV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetRateScheduleV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetRatesV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetRatesV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetServicesV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetServicesV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetSubscriptionQuantityHistoryV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetSubscriptionQuantityHistoryV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetSubscriptionSeatsHistoryV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetSubscriptionSeatsHistoryV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetSubscriptionStatusV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetSubscriptionStatusV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetUsageBatchV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetUsageBatchV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeGetWebhookDeliveryV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeGetWebhookDeliveryV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListAllBillableMetricsV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListAllBillableMetricsV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListApprovalRequestsV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListApprovalRequestsV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListBillableMetricsV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListBillableMetricsV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListBreakdownInvoicesV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListBreakdownInvoicesV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListContractsNamedSchedulesV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListContractsNamedSchedulesV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListContractsOnPackageV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListContractsOnPackageV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListContractsV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListContractsV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListContractsV2Args;
+import com.pulumi.stripe.inputs.GetMetronomeListContractsV2PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListCreditTypesV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListCreditTypesV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListCustomFieldKeysV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListCustomFieldKeysV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListCustomerAlertsV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListCustomerAlertsV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListCustomerBalancesV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListCustomerBalancesV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListCustomerCommitsV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListCustomerCommitsV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListCustomerCreditsV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListCustomerCreditsV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListCustomersV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListCustomersV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListHistoricalBalancesV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListHistoricalBalancesV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListInvoicesV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListInvoicesV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListOffsetNotificationConfigsV2Args;
+import com.pulumi.stripe.inputs.GetMetronomeListOffsetNotificationConfigsV2PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListPackagesV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListPackagesV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListProductsV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListProductsV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListRateCardsV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListRateCardsV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListSeatBalancesV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListSeatBalancesV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListSpendBreakdownInvoicesV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListSpendBreakdownInvoicesV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListSystemNotificationConfigsV2Args;
+import com.pulumi.stripe.inputs.GetMetronomeListSystemNotificationConfigsV2PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeListWebhookDeliveriesV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeListWebhookDeliveriesV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomePreviewCustomerEventsV1Args;
+import com.pulumi.stripe.inputs.GetMetronomePreviewCustomerEventsV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeSearchEventsV1Args;
+import com.pulumi.stripe.inputs.GetMetronomeSearchEventsV1PlainArgs;
+import com.pulumi.stripe.inputs.GetMetronomeStripeBillingProviderArgs;
+import com.pulumi.stripe.inputs.GetMetronomeStripeBillingProviderPlainArgs;
+import com.pulumi.stripe.outputs.GetMetronomeBillableMetricsResult;
+import com.pulumi.stripe.outputs.GetMetronomeGetApprovalRequestV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetAuditLogsV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetBillableMetricV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetContractEditHistoryV2Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetContractNamedScheduleV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetContractRateScheduleV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetContractV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetContractV2Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetCustomerAlertV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetCustomerNamedScheduleV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetCustomerV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetInvoicePdfV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetInvoiceV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetNetBalanceV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetNotificationConfigV2Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetPackageV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetPagedUsageV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetProductV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetRateCardNamedScheduleV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetRateCardV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetRateScheduleV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetRatesV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetServicesV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetSubscriptionQuantityHistoryV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetSubscriptionSeatsHistoryV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetSubscriptionStatusV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetUsageBatchV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeGetWebhookDeliveryV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListAllBillableMetricsV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListApprovalRequestsV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListBillableMetricsV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListBreakdownInvoicesV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListContractsNamedSchedulesV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListContractsOnPackageV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListContractsV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListContractsV2Result;
+import com.pulumi.stripe.outputs.GetMetronomeListCreditTypesV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListCustomFieldKeysV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListCustomerAlertsV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListCustomerBalancesV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListCustomerCommitsV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListCustomerCreditsV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListCustomersV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListHistoricalBalancesV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListInvoicesV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListOffsetNotificationConfigsV2Result;
+import com.pulumi.stripe.outputs.GetMetronomeListPackagesV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListProductsV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListRateCardsV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListSeatBalancesV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListSpendBreakdownInvoicesV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeListSystemNotificationConfigsV2Result;
+import com.pulumi.stripe.outputs.GetMetronomeListWebhookDeliveriesV1Result;
+import com.pulumi.stripe.outputs.GetMetronomePreviewCustomerEventsV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeSearchEventsV1Result;
+import com.pulumi.stripe.outputs.GetMetronomeStripeBillingProviderResult;
+import java.util.concurrent.CompletableFuture;
 
 public final class StripeFunctions {
+    public static Output<GetMetronomeBillableMetricsResult> getMetronomeBillableMetrics() {
+        return getMetronomeBillableMetrics(InvokeArgs.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeBillableMetricsResult> getMetronomeBillableMetricsPlain() {
+        return getMetronomeBillableMetricsPlain(InvokeArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeBillableMetricsResult> getMetronomeBillableMetrics(InvokeArgs args) {
+        return getMetronomeBillableMetrics(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeBillableMetricsResult> getMetronomeBillableMetricsPlain(InvokeArgs args) {
+        return getMetronomeBillableMetricsPlain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeBillableMetricsResult> getMetronomeBillableMetrics(InvokeArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeBillableMetrics:getMetronomeBillableMetrics", TypeShape.of(GetMetronomeBillableMetricsResult.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeBillableMetricsResult> getMetronomeBillableMetrics(InvokeArgs args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeBillableMetrics:getMetronomeBillableMetrics", TypeShape.of(GetMetronomeBillableMetricsResult.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeBillableMetricsResult> getMetronomeBillableMetricsPlain(InvokeArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeBillableMetrics:getMetronomeBillableMetrics", TypeShape.of(GetMetronomeBillableMetricsResult.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetApprovalRequestV1Result> getMetronomeGetApprovalRequestV1() {
+        return getMetronomeGetApprovalRequestV1(GetMetronomeGetApprovalRequestV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetApprovalRequestV1Result> getMetronomeGetApprovalRequestV1Plain() {
+        return getMetronomeGetApprovalRequestV1Plain(GetMetronomeGetApprovalRequestV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetApprovalRequestV1Result> getMetronomeGetApprovalRequestV1(GetMetronomeGetApprovalRequestV1Args args) {
+        return getMetronomeGetApprovalRequestV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetApprovalRequestV1Result> getMetronomeGetApprovalRequestV1Plain(GetMetronomeGetApprovalRequestV1PlainArgs args) {
+        return getMetronomeGetApprovalRequestV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetApprovalRequestV1Result> getMetronomeGetApprovalRequestV1(GetMetronomeGetApprovalRequestV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetApprovalRequestV1:getMetronomeGetApprovalRequestV1", TypeShape.of(GetMetronomeGetApprovalRequestV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetApprovalRequestV1Result> getMetronomeGetApprovalRequestV1(GetMetronomeGetApprovalRequestV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetApprovalRequestV1:getMetronomeGetApprovalRequestV1", TypeShape.of(GetMetronomeGetApprovalRequestV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetApprovalRequestV1Result> getMetronomeGetApprovalRequestV1Plain(GetMetronomeGetApprovalRequestV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetApprovalRequestV1:getMetronomeGetApprovalRequestV1", TypeShape.of(GetMetronomeGetApprovalRequestV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetAuditLogsV1Result> getMetronomeGetAuditLogsV1() {
+        return getMetronomeGetAuditLogsV1(GetMetronomeGetAuditLogsV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetAuditLogsV1Result> getMetronomeGetAuditLogsV1Plain() {
+        return getMetronomeGetAuditLogsV1Plain(GetMetronomeGetAuditLogsV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetAuditLogsV1Result> getMetronomeGetAuditLogsV1(GetMetronomeGetAuditLogsV1Args args) {
+        return getMetronomeGetAuditLogsV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetAuditLogsV1Result> getMetronomeGetAuditLogsV1Plain(GetMetronomeGetAuditLogsV1PlainArgs args) {
+        return getMetronomeGetAuditLogsV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetAuditLogsV1Result> getMetronomeGetAuditLogsV1(GetMetronomeGetAuditLogsV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetAuditLogsV1:getMetronomeGetAuditLogsV1", TypeShape.of(GetMetronomeGetAuditLogsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetAuditLogsV1Result> getMetronomeGetAuditLogsV1(GetMetronomeGetAuditLogsV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetAuditLogsV1:getMetronomeGetAuditLogsV1", TypeShape.of(GetMetronomeGetAuditLogsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetAuditLogsV1Result> getMetronomeGetAuditLogsV1Plain(GetMetronomeGetAuditLogsV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetAuditLogsV1:getMetronomeGetAuditLogsV1", TypeShape.of(GetMetronomeGetAuditLogsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetBillableMetricV1Result> getMetronomeGetBillableMetricV1() {
+        return getMetronomeGetBillableMetricV1(GetMetronomeGetBillableMetricV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetBillableMetricV1Result> getMetronomeGetBillableMetricV1Plain() {
+        return getMetronomeGetBillableMetricV1Plain(GetMetronomeGetBillableMetricV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetBillableMetricV1Result> getMetronomeGetBillableMetricV1(GetMetronomeGetBillableMetricV1Args args) {
+        return getMetronomeGetBillableMetricV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetBillableMetricV1Result> getMetronomeGetBillableMetricV1Plain(GetMetronomeGetBillableMetricV1PlainArgs args) {
+        return getMetronomeGetBillableMetricV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetBillableMetricV1Result> getMetronomeGetBillableMetricV1(GetMetronomeGetBillableMetricV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetBillableMetricV1:getMetronomeGetBillableMetricV1", TypeShape.of(GetMetronomeGetBillableMetricV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetBillableMetricV1Result> getMetronomeGetBillableMetricV1(GetMetronomeGetBillableMetricV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetBillableMetricV1:getMetronomeGetBillableMetricV1", TypeShape.of(GetMetronomeGetBillableMetricV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetBillableMetricV1Result> getMetronomeGetBillableMetricV1Plain(GetMetronomeGetBillableMetricV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetBillableMetricV1:getMetronomeGetBillableMetricV1", TypeShape.of(GetMetronomeGetBillableMetricV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetContractEditHistoryV2Result> getMetronomeGetContractEditHistoryV2() {
+        return getMetronomeGetContractEditHistoryV2(GetMetronomeGetContractEditHistoryV2Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetContractEditHistoryV2Result> getMetronomeGetContractEditHistoryV2Plain() {
+        return getMetronomeGetContractEditHistoryV2Plain(GetMetronomeGetContractEditHistoryV2PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetContractEditHistoryV2Result> getMetronomeGetContractEditHistoryV2(GetMetronomeGetContractEditHistoryV2Args args) {
+        return getMetronomeGetContractEditHistoryV2(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetContractEditHistoryV2Result> getMetronomeGetContractEditHistoryV2Plain(GetMetronomeGetContractEditHistoryV2PlainArgs args) {
+        return getMetronomeGetContractEditHistoryV2Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetContractEditHistoryV2Result> getMetronomeGetContractEditHistoryV2(GetMetronomeGetContractEditHistoryV2Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetContractEditHistoryV2:getMetronomeGetContractEditHistoryV2", TypeShape.of(GetMetronomeGetContractEditHistoryV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetContractEditHistoryV2Result> getMetronomeGetContractEditHistoryV2(GetMetronomeGetContractEditHistoryV2Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetContractEditHistoryV2:getMetronomeGetContractEditHistoryV2", TypeShape.of(GetMetronomeGetContractEditHistoryV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetContractEditHistoryV2Result> getMetronomeGetContractEditHistoryV2Plain(GetMetronomeGetContractEditHistoryV2PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetContractEditHistoryV2:getMetronomeGetContractEditHistoryV2", TypeShape.of(GetMetronomeGetContractEditHistoryV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetContractNamedScheduleV1Result> getMetronomeGetContractNamedScheduleV1() {
+        return getMetronomeGetContractNamedScheduleV1(GetMetronomeGetContractNamedScheduleV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetContractNamedScheduleV1Result> getMetronomeGetContractNamedScheduleV1Plain() {
+        return getMetronomeGetContractNamedScheduleV1Plain(GetMetronomeGetContractNamedScheduleV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetContractNamedScheduleV1Result> getMetronomeGetContractNamedScheduleV1(GetMetronomeGetContractNamedScheduleV1Args args) {
+        return getMetronomeGetContractNamedScheduleV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetContractNamedScheduleV1Result> getMetronomeGetContractNamedScheduleV1Plain(GetMetronomeGetContractNamedScheduleV1PlainArgs args) {
+        return getMetronomeGetContractNamedScheduleV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetContractNamedScheduleV1Result> getMetronomeGetContractNamedScheduleV1(GetMetronomeGetContractNamedScheduleV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetContractNamedScheduleV1:getMetronomeGetContractNamedScheduleV1", TypeShape.of(GetMetronomeGetContractNamedScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetContractNamedScheduleV1Result> getMetronomeGetContractNamedScheduleV1(GetMetronomeGetContractNamedScheduleV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetContractNamedScheduleV1:getMetronomeGetContractNamedScheduleV1", TypeShape.of(GetMetronomeGetContractNamedScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetContractNamedScheduleV1Result> getMetronomeGetContractNamedScheduleV1Plain(GetMetronomeGetContractNamedScheduleV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetContractNamedScheduleV1:getMetronomeGetContractNamedScheduleV1", TypeShape.of(GetMetronomeGetContractNamedScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetContractRateScheduleV1Result> getMetronomeGetContractRateScheduleV1() {
+        return getMetronomeGetContractRateScheduleV1(GetMetronomeGetContractRateScheduleV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetContractRateScheduleV1Result> getMetronomeGetContractRateScheduleV1Plain() {
+        return getMetronomeGetContractRateScheduleV1Plain(GetMetronomeGetContractRateScheduleV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetContractRateScheduleV1Result> getMetronomeGetContractRateScheduleV1(GetMetronomeGetContractRateScheduleV1Args args) {
+        return getMetronomeGetContractRateScheduleV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetContractRateScheduleV1Result> getMetronomeGetContractRateScheduleV1Plain(GetMetronomeGetContractRateScheduleV1PlainArgs args) {
+        return getMetronomeGetContractRateScheduleV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetContractRateScheduleV1Result> getMetronomeGetContractRateScheduleV1(GetMetronomeGetContractRateScheduleV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetContractRateScheduleV1:getMetronomeGetContractRateScheduleV1", TypeShape.of(GetMetronomeGetContractRateScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetContractRateScheduleV1Result> getMetronomeGetContractRateScheduleV1(GetMetronomeGetContractRateScheduleV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetContractRateScheduleV1:getMetronomeGetContractRateScheduleV1", TypeShape.of(GetMetronomeGetContractRateScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetContractRateScheduleV1Result> getMetronomeGetContractRateScheduleV1Plain(GetMetronomeGetContractRateScheduleV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetContractRateScheduleV1:getMetronomeGetContractRateScheduleV1", TypeShape.of(GetMetronomeGetContractRateScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetContractV1Result> getMetronomeGetContractV1() {
+        return getMetronomeGetContractV1(GetMetronomeGetContractV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetContractV1Result> getMetronomeGetContractV1Plain() {
+        return getMetronomeGetContractV1Plain(GetMetronomeGetContractV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetContractV1Result> getMetronomeGetContractV1(GetMetronomeGetContractV1Args args) {
+        return getMetronomeGetContractV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetContractV1Result> getMetronomeGetContractV1Plain(GetMetronomeGetContractV1PlainArgs args) {
+        return getMetronomeGetContractV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetContractV1Result> getMetronomeGetContractV1(GetMetronomeGetContractV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetContractV1:getMetronomeGetContractV1", TypeShape.of(GetMetronomeGetContractV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetContractV1Result> getMetronomeGetContractV1(GetMetronomeGetContractV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetContractV1:getMetronomeGetContractV1", TypeShape.of(GetMetronomeGetContractV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetContractV1Result> getMetronomeGetContractV1Plain(GetMetronomeGetContractV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetContractV1:getMetronomeGetContractV1", TypeShape.of(GetMetronomeGetContractV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetContractV2Result> getMetronomeGetContractV2() {
+        return getMetronomeGetContractV2(GetMetronomeGetContractV2Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetContractV2Result> getMetronomeGetContractV2Plain() {
+        return getMetronomeGetContractV2Plain(GetMetronomeGetContractV2PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetContractV2Result> getMetronomeGetContractV2(GetMetronomeGetContractV2Args args) {
+        return getMetronomeGetContractV2(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetContractV2Result> getMetronomeGetContractV2Plain(GetMetronomeGetContractV2PlainArgs args) {
+        return getMetronomeGetContractV2Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetContractV2Result> getMetronomeGetContractV2(GetMetronomeGetContractV2Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetContractV2:getMetronomeGetContractV2", TypeShape.of(GetMetronomeGetContractV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetContractV2Result> getMetronomeGetContractV2(GetMetronomeGetContractV2Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetContractV2:getMetronomeGetContractV2", TypeShape.of(GetMetronomeGetContractV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetContractV2Result> getMetronomeGetContractV2Plain(GetMetronomeGetContractV2PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetContractV2:getMetronomeGetContractV2", TypeShape.of(GetMetronomeGetContractV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetCustomerAlertV1Result> getMetronomeGetCustomerAlertV1() {
+        return getMetronomeGetCustomerAlertV1(GetMetronomeGetCustomerAlertV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetCustomerAlertV1Result> getMetronomeGetCustomerAlertV1Plain() {
+        return getMetronomeGetCustomerAlertV1Plain(GetMetronomeGetCustomerAlertV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetCustomerAlertV1Result> getMetronomeGetCustomerAlertV1(GetMetronomeGetCustomerAlertV1Args args) {
+        return getMetronomeGetCustomerAlertV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetCustomerAlertV1Result> getMetronomeGetCustomerAlertV1Plain(GetMetronomeGetCustomerAlertV1PlainArgs args) {
+        return getMetronomeGetCustomerAlertV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetCustomerAlertV1Result> getMetronomeGetCustomerAlertV1(GetMetronomeGetCustomerAlertV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetCustomerAlertV1:getMetronomeGetCustomerAlertV1", TypeShape.of(GetMetronomeGetCustomerAlertV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetCustomerAlertV1Result> getMetronomeGetCustomerAlertV1(GetMetronomeGetCustomerAlertV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetCustomerAlertV1:getMetronomeGetCustomerAlertV1", TypeShape.of(GetMetronomeGetCustomerAlertV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetCustomerAlertV1Result> getMetronomeGetCustomerAlertV1Plain(GetMetronomeGetCustomerAlertV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetCustomerAlertV1:getMetronomeGetCustomerAlertV1", TypeShape.of(GetMetronomeGetCustomerAlertV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetCustomerNamedScheduleV1Result> getMetronomeGetCustomerNamedScheduleV1() {
+        return getMetronomeGetCustomerNamedScheduleV1(GetMetronomeGetCustomerNamedScheduleV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetCustomerNamedScheduleV1Result> getMetronomeGetCustomerNamedScheduleV1Plain() {
+        return getMetronomeGetCustomerNamedScheduleV1Plain(GetMetronomeGetCustomerNamedScheduleV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetCustomerNamedScheduleV1Result> getMetronomeGetCustomerNamedScheduleV1(GetMetronomeGetCustomerNamedScheduleV1Args args) {
+        return getMetronomeGetCustomerNamedScheduleV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetCustomerNamedScheduleV1Result> getMetronomeGetCustomerNamedScheduleV1Plain(GetMetronomeGetCustomerNamedScheduleV1PlainArgs args) {
+        return getMetronomeGetCustomerNamedScheduleV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetCustomerNamedScheduleV1Result> getMetronomeGetCustomerNamedScheduleV1(GetMetronomeGetCustomerNamedScheduleV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetCustomerNamedScheduleV1:getMetronomeGetCustomerNamedScheduleV1", TypeShape.of(GetMetronomeGetCustomerNamedScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetCustomerNamedScheduleV1Result> getMetronomeGetCustomerNamedScheduleV1(GetMetronomeGetCustomerNamedScheduleV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetCustomerNamedScheduleV1:getMetronomeGetCustomerNamedScheduleV1", TypeShape.of(GetMetronomeGetCustomerNamedScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetCustomerNamedScheduleV1Result> getMetronomeGetCustomerNamedScheduleV1Plain(GetMetronomeGetCustomerNamedScheduleV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetCustomerNamedScheduleV1:getMetronomeGetCustomerNamedScheduleV1", TypeShape.of(GetMetronomeGetCustomerNamedScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetCustomerV1Result> getMetronomeGetCustomerV1() {
+        return getMetronomeGetCustomerV1(GetMetronomeGetCustomerV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetCustomerV1Result> getMetronomeGetCustomerV1Plain() {
+        return getMetronomeGetCustomerV1Plain(GetMetronomeGetCustomerV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetCustomerV1Result> getMetronomeGetCustomerV1(GetMetronomeGetCustomerV1Args args) {
+        return getMetronomeGetCustomerV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetCustomerV1Result> getMetronomeGetCustomerV1Plain(GetMetronomeGetCustomerV1PlainArgs args) {
+        return getMetronomeGetCustomerV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetCustomerV1Result> getMetronomeGetCustomerV1(GetMetronomeGetCustomerV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetCustomerV1:getMetronomeGetCustomerV1", TypeShape.of(GetMetronomeGetCustomerV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetCustomerV1Result> getMetronomeGetCustomerV1(GetMetronomeGetCustomerV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetCustomerV1:getMetronomeGetCustomerV1", TypeShape.of(GetMetronomeGetCustomerV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetCustomerV1Result> getMetronomeGetCustomerV1Plain(GetMetronomeGetCustomerV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetCustomerV1:getMetronomeGetCustomerV1", TypeShape.of(GetMetronomeGetCustomerV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetInvoicePdfV1Result> getMetronomeGetInvoicePdfV1() {
+        return getMetronomeGetInvoicePdfV1(GetMetronomeGetInvoicePdfV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetInvoicePdfV1Result> getMetronomeGetInvoicePdfV1Plain() {
+        return getMetronomeGetInvoicePdfV1Plain(GetMetronomeGetInvoicePdfV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetInvoicePdfV1Result> getMetronomeGetInvoicePdfV1(GetMetronomeGetInvoicePdfV1Args args) {
+        return getMetronomeGetInvoicePdfV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetInvoicePdfV1Result> getMetronomeGetInvoicePdfV1Plain(GetMetronomeGetInvoicePdfV1PlainArgs args) {
+        return getMetronomeGetInvoicePdfV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetInvoicePdfV1Result> getMetronomeGetInvoicePdfV1(GetMetronomeGetInvoicePdfV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetInvoicePdfV1:getMetronomeGetInvoicePdfV1", TypeShape.of(GetMetronomeGetInvoicePdfV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetInvoicePdfV1Result> getMetronomeGetInvoicePdfV1(GetMetronomeGetInvoicePdfV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetInvoicePdfV1:getMetronomeGetInvoicePdfV1", TypeShape.of(GetMetronomeGetInvoicePdfV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetInvoicePdfV1Result> getMetronomeGetInvoicePdfV1Plain(GetMetronomeGetInvoicePdfV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetInvoicePdfV1:getMetronomeGetInvoicePdfV1", TypeShape.of(GetMetronomeGetInvoicePdfV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetInvoiceV1Result> getMetronomeGetInvoiceV1() {
+        return getMetronomeGetInvoiceV1(GetMetronomeGetInvoiceV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetInvoiceV1Result> getMetronomeGetInvoiceV1Plain() {
+        return getMetronomeGetInvoiceV1Plain(GetMetronomeGetInvoiceV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetInvoiceV1Result> getMetronomeGetInvoiceV1(GetMetronomeGetInvoiceV1Args args) {
+        return getMetronomeGetInvoiceV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetInvoiceV1Result> getMetronomeGetInvoiceV1Plain(GetMetronomeGetInvoiceV1PlainArgs args) {
+        return getMetronomeGetInvoiceV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetInvoiceV1Result> getMetronomeGetInvoiceV1(GetMetronomeGetInvoiceV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetInvoiceV1:getMetronomeGetInvoiceV1", TypeShape.of(GetMetronomeGetInvoiceV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetInvoiceV1Result> getMetronomeGetInvoiceV1(GetMetronomeGetInvoiceV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetInvoiceV1:getMetronomeGetInvoiceV1", TypeShape.of(GetMetronomeGetInvoiceV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetInvoiceV1Result> getMetronomeGetInvoiceV1Plain(GetMetronomeGetInvoiceV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetInvoiceV1:getMetronomeGetInvoiceV1", TypeShape.of(GetMetronomeGetInvoiceV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetNetBalanceV1Result> getMetronomeGetNetBalanceV1() {
+        return getMetronomeGetNetBalanceV1(GetMetronomeGetNetBalanceV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetNetBalanceV1Result> getMetronomeGetNetBalanceV1Plain() {
+        return getMetronomeGetNetBalanceV1Plain(GetMetronomeGetNetBalanceV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetNetBalanceV1Result> getMetronomeGetNetBalanceV1(GetMetronomeGetNetBalanceV1Args args) {
+        return getMetronomeGetNetBalanceV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetNetBalanceV1Result> getMetronomeGetNetBalanceV1Plain(GetMetronomeGetNetBalanceV1PlainArgs args) {
+        return getMetronomeGetNetBalanceV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetNetBalanceV1Result> getMetronomeGetNetBalanceV1(GetMetronomeGetNetBalanceV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetNetBalanceV1:getMetronomeGetNetBalanceV1", TypeShape.of(GetMetronomeGetNetBalanceV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetNetBalanceV1Result> getMetronomeGetNetBalanceV1(GetMetronomeGetNetBalanceV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetNetBalanceV1:getMetronomeGetNetBalanceV1", TypeShape.of(GetMetronomeGetNetBalanceV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetNetBalanceV1Result> getMetronomeGetNetBalanceV1Plain(GetMetronomeGetNetBalanceV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetNetBalanceV1:getMetronomeGetNetBalanceV1", TypeShape.of(GetMetronomeGetNetBalanceV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetNotificationConfigV2Result> getMetronomeGetNotificationConfigV2() {
+        return getMetronomeGetNotificationConfigV2(GetMetronomeGetNotificationConfigV2Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetNotificationConfigV2Result> getMetronomeGetNotificationConfigV2Plain() {
+        return getMetronomeGetNotificationConfigV2Plain(GetMetronomeGetNotificationConfigV2PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetNotificationConfigV2Result> getMetronomeGetNotificationConfigV2(GetMetronomeGetNotificationConfigV2Args args) {
+        return getMetronomeGetNotificationConfigV2(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetNotificationConfigV2Result> getMetronomeGetNotificationConfigV2Plain(GetMetronomeGetNotificationConfigV2PlainArgs args) {
+        return getMetronomeGetNotificationConfigV2Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetNotificationConfigV2Result> getMetronomeGetNotificationConfigV2(GetMetronomeGetNotificationConfigV2Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetNotificationConfigV2:getMetronomeGetNotificationConfigV2", TypeShape.of(GetMetronomeGetNotificationConfigV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetNotificationConfigV2Result> getMetronomeGetNotificationConfigV2(GetMetronomeGetNotificationConfigV2Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetNotificationConfigV2:getMetronomeGetNotificationConfigV2", TypeShape.of(GetMetronomeGetNotificationConfigV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetNotificationConfigV2Result> getMetronomeGetNotificationConfigV2Plain(GetMetronomeGetNotificationConfigV2PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetNotificationConfigV2:getMetronomeGetNotificationConfigV2", TypeShape.of(GetMetronomeGetNotificationConfigV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetPackageV1Result> getMetronomeGetPackageV1() {
+        return getMetronomeGetPackageV1(GetMetronomeGetPackageV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetPackageV1Result> getMetronomeGetPackageV1Plain() {
+        return getMetronomeGetPackageV1Plain(GetMetronomeGetPackageV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetPackageV1Result> getMetronomeGetPackageV1(GetMetronomeGetPackageV1Args args) {
+        return getMetronomeGetPackageV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetPackageV1Result> getMetronomeGetPackageV1Plain(GetMetronomeGetPackageV1PlainArgs args) {
+        return getMetronomeGetPackageV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetPackageV1Result> getMetronomeGetPackageV1(GetMetronomeGetPackageV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetPackageV1:getMetronomeGetPackageV1", TypeShape.of(GetMetronomeGetPackageV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetPackageV1Result> getMetronomeGetPackageV1(GetMetronomeGetPackageV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetPackageV1:getMetronomeGetPackageV1", TypeShape.of(GetMetronomeGetPackageV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetPackageV1Result> getMetronomeGetPackageV1Plain(GetMetronomeGetPackageV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetPackageV1:getMetronomeGetPackageV1", TypeShape.of(GetMetronomeGetPackageV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetPagedUsageV1Result> getMetronomeGetPagedUsageV1() {
+        return getMetronomeGetPagedUsageV1(GetMetronomeGetPagedUsageV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetPagedUsageV1Result> getMetronomeGetPagedUsageV1Plain() {
+        return getMetronomeGetPagedUsageV1Plain(GetMetronomeGetPagedUsageV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetPagedUsageV1Result> getMetronomeGetPagedUsageV1(GetMetronomeGetPagedUsageV1Args args) {
+        return getMetronomeGetPagedUsageV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetPagedUsageV1Result> getMetronomeGetPagedUsageV1Plain(GetMetronomeGetPagedUsageV1PlainArgs args) {
+        return getMetronomeGetPagedUsageV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetPagedUsageV1Result> getMetronomeGetPagedUsageV1(GetMetronomeGetPagedUsageV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetPagedUsageV1:getMetronomeGetPagedUsageV1", TypeShape.of(GetMetronomeGetPagedUsageV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetPagedUsageV1Result> getMetronomeGetPagedUsageV1(GetMetronomeGetPagedUsageV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetPagedUsageV1:getMetronomeGetPagedUsageV1", TypeShape.of(GetMetronomeGetPagedUsageV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetPagedUsageV1Result> getMetronomeGetPagedUsageV1Plain(GetMetronomeGetPagedUsageV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetPagedUsageV1:getMetronomeGetPagedUsageV1", TypeShape.of(GetMetronomeGetPagedUsageV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetProductV1Result> getMetronomeGetProductV1() {
+        return getMetronomeGetProductV1(GetMetronomeGetProductV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetProductV1Result> getMetronomeGetProductV1Plain() {
+        return getMetronomeGetProductV1Plain(GetMetronomeGetProductV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetProductV1Result> getMetronomeGetProductV1(GetMetronomeGetProductV1Args args) {
+        return getMetronomeGetProductV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetProductV1Result> getMetronomeGetProductV1Plain(GetMetronomeGetProductV1PlainArgs args) {
+        return getMetronomeGetProductV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetProductV1Result> getMetronomeGetProductV1(GetMetronomeGetProductV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetProductV1:getMetronomeGetProductV1", TypeShape.of(GetMetronomeGetProductV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetProductV1Result> getMetronomeGetProductV1(GetMetronomeGetProductV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetProductV1:getMetronomeGetProductV1", TypeShape.of(GetMetronomeGetProductV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetProductV1Result> getMetronomeGetProductV1Plain(GetMetronomeGetProductV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetProductV1:getMetronomeGetProductV1", TypeShape.of(GetMetronomeGetProductV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetRateCardNamedScheduleV1Result> getMetronomeGetRateCardNamedScheduleV1() {
+        return getMetronomeGetRateCardNamedScheduleV1(GetMetronomeGetRateCardNamedScheduleV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetRateCardNamedScheduleV1Result> getMetronomeGetRateCardNamedScheduleV1Plain() {
+        return getMetronomeGetRateCardNamedScheduleV1Plain(GetMetronomeGetRateCardNamedScheduleV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetRateCardNamedScheduleV1Result> getMetronomeGetRateCardNamedScheduleV1(GetMetronomeGetRateCardNamedScheduleV1Args args) {
+        return getMetronomeGetRateCardNamedScheduleV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetRateCardNamedScheduleV1Result> getMetronomeGetRateCardNamedScheduleV1Plain(GetMetronomeGetRateCardNamedScheduleV1PlainArgs args) {
+        return getMetronomeGetRateCardNamedScheduleV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetRateCardNamedScheduleV1Result> getMetronomeGetRateCardNamedScheduleV1(GetMetronomeGetRateCardNamedScheduleV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetRateCardNamedScheduleV1:getMetronomeGetRateCardNamedScheduleV1", TypeShape.of(GetMetronomeGetRateCardNamedScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetRateCardNamedScheduleV1Result> getMetronomeGetRateCardNamedScheduleV1(GetMetronomeGetRateCardNamedScheduleV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetRateCardNamedScheduleV1:getMetronomeGetRateCardNamedScheduleV1", TypeShape.of(GetMetronomeGetRateCardNamedScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetRateCardNamedScheduleV1Result> getMetronomeGetRateCardNamedScheduleV1Plain(GetMetronomeGetRateCardNamedScheduleV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetRateCardNamedScheduleV1:getMetronomeGetRateCardNamedScheduleV1", TypeShape.of(GetMetronomeGetRateCardNamedScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetRateCardV1Result> getMetronomeGetRateCardV1() {
+        return getMetronomeGetRateCardV1(GetMetronomeGetRateCardV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetRateCardV1Result> getMetronomeGetRateCardV1Plain() {
+        return getMetronomeGetRateCardV1Plain(GetMetronomeGetRateCardV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetRateCardV1Result> getMetronomeGetRateCardV1(GetMetronomeGetRateCardV1Args args) {
+        return getMetronomeGetRateCardV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetRateCardV1Result> getMetronomeGetRateCardV1Plain(GetMetronomeGetRateCardV1PlainArgs args) {
+        return getMetronomeGetRateCardV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetRateCardV1Result> getMetronomeGetRateCardV1(GetMetronomeGetRateCardV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetRateCardV1:getMetronomeGetRateCardV1", TypeShape.of(GetMetronomeGetRateCardV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetRateCardV1Result> getMetronomeGetRateCardV1(GetMetronomeGetRateCardV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetRateCardV1:getMetronomeGetRateCardV1", TypeShape.of(GetMetronomeGetRateCardV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetRateCardV1Result> getMetronomeGetRateCardV1Plain(GetMetronomeGetRateCardV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetRateCardV1:getMetronomeGetRateCardV1", TypeShape.of(GetMetronomeGetRateCardV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetRateScheduleV1Result> getMetronomeGetRateScheduleV1() {
+        return getMetronomeGetRateScheduleV1(GetMetronomeGetRateScheduleV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetRateScheduleV1Result> getMetronomeGetRateScheduleV1Plain() {
+        return getMetronomeGetRateScheduleV1Plain(GetMetronomeGetRateScheduleV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetRateScheduleV1Result> getMetronomeGetRateScheduleV1(GetMetronomeGetRateScheduleV1Args args) {
+        return getMetronomeGetRateScheduleV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetRateScheduleV1Result> getMetronomeGetRateScheduleV1Plain(GetMetronomeGetRateScheduleV1PlainArgs args) {
+        return getMetronomeGetRateScheduleV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetRateScheduleV1Result> getMetronomeGetRateScheduleV1(GetMetronomeGetRateScheduleV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetRateScheduleV1:getMetronomeGetRateScheduleV1", TypeShape.of(GetMetronomeGetRateScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetRateScheduleV1Result> getMetronomeGetRateScheduleV1(GetMetronomeGetRateScheduleV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetRateScheduleV1:getMetronomeGetRateScheduleV1", TypeShape.of(GetMetronomeGetRateScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetRateScheduleV1Result> getMetronomeGetRateScheduleV1Plain(GetMetronomeGetRateScheduleV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetRateScheduleV1:getMetronomeGetRateScheduleV1", TypeShape.of(GetMetronomeGetRateScheduleV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetRatesV1Result> getMetronomeGetRatesV1() {
+        return getMetronomeGetRatesV1(GetMetronomeGetRatesV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetRatesV1Result> getMetronomeGetRatesV1Plain() {
+        return getMetronomeGetRatesV1Plain(GetMetronomeGetRatesV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetRatesV1Result> getMetronomeGetRatesV1(GetMetronomeGetRatesV1Args args) {
+        return getMetronomeGetRatesV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetRatesV1Result> getMetronomeGetRatesV1Plain(GetMetronomeGetRatesV1PlainArgs args) {
+        return getMetronomeGetRatesV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetRatesV1Result> getMetronomeGetRatesV1(GetMetronomeGetRatesV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetRatesV1:getMetronomeGetRatesV1", TypeShape.of(GetMetronomeGetRatesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetRatesV1Result> getMetronomeGetRatesV1(GetMetronomeGetRatesV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetRatesV1:getMetronomeGetRatesV1", TypeShape.of(GetMetronomeGetRatesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetRatesV1Result> getMetronomeGetRatesV1Plain(GetMetronomeGetRatesV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetRatesV1:getMetronomeGetRatesV1", TypeShape.of(GetMetronomeGetRatesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetServicesV1Result> getMetronomeGetServicesV1() {
+        return getMetronomeGetServicesV1(GetMetronomeGetServicesV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetServicesV1Result> getMetronomeGetServicesV1Plain() {
+        return getMetronomeGetServicesV1Plain(GetMetronomeGetServicesV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetServicesV1Result> getMetronomeGetServicesV1(GetMetronomeGetServicesV1Args args) {
+        return getMetronomeGetServicesV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetServicesV1Result> getMetronomeGetServicesV1Plain(GetMetronomeGetServicesV1PlainArgs args) {
+        return getMetronomeGetServicesV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetServicesV1Result> getMetronomeGetServicesV1(GetMetronomeGetServicesV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetServicesV1:getMetronomeGetServicesV1", TypeShape.of(GetMetronomeGetServicesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetServicesV1Result> getMetronomeGetServicesV1(GetMetronomeGetServicesV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetServicesV1:getMetronomeGetServicesV1", TypeShape.of(GetMetronomeGetServicesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetServicesV1Result> getMetronomeGetServicesV1Plain(GetMetronomeGetServicesV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetServicesV1:getMetronomeGetServicesV1", TypeShape.of(GetMetronomeGetServicesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetSubscriptionQuantityHistoryV1Result> getMetronomeGetSubscriptionQuantityHistoryV1() {
+        return getMetronomeGetSubscriptionQuantityHistoryV1(GetMetronomeGetSubscriptionQuantityHistoryV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetSubscriptionQuantityHistoryV1Result> getMetronomeGetSubscriptionQuantityHistoryV1Plain() {
+        return getMetronomeGetSubscriptionQuantityHistoryV1Plain(GetMetronomeGetSubscriptionQuantityHistoryV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetSubscriptionQuantityHistoryV1Result> getMetronomeGetSubscriptionQuantityHistoryV1(GetMetronomeGetSubscriptionQuantityHistoryV1Args args) {
+        return getMetronomeGetSubscriptionQuantityHistoryV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetSubscriptionQuantityHistoryV1Result> getMetronomeGetSubscriptionQuantityHistoryV1Plain(GetMetronomeGetSubscriptionQuantityHistoryV1PlainArgs args) {
+        return getMetronomeGetSubscriptionQuantityHistoryV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetSubscriptionQuantityHistoryV1Result> getMetronomeGetSubscriptionQuantityHistoryV1(GetMetronomeGetSubscriptionQuantityHistoryV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetSubscriptionQuantityHistoryV1:getMetronomeGetSubscriptionQuantityHistoryV1", TypeShape.of(GetMetronomeGetSubscriptionQuantityHistoryV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetSubscriptionQuantityHistoryV1Result> getMetronomeGetSubscriptionQuantityHistoryV1(GetMetronomeGetSubscriptionQuantityHistoryV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetSubscriptionQuantityHistoryV1:getMetronomeGetSubscriptionQuantityHistoryV1", TypeShape.of(GetMetronomeGetSubscriptionQuantityHistoryV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetSubscriptionQuantityHistoryV1Result> getMetronomeGetSubscriptionQuantityHistoryV1Plain(GetMetronomeGetSubscriptionQuantityHistoryV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetSubscriptionQuantityHistoryV1:getMetronomeGetSubscriptionQuantityHistoryV1", TypeShape.of(GetMetronomeGetSubscriptionQuantityHistoryV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetSubscriptionSeatsHistoryV1Result> getMetronomeGetSubscriptionSeatsHistoryV1() {
+        return getMetronomeGetSubscriptionSeatsHistoryV1(GetMetronomeGetSubscriptionSeatsHistoryV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetSubscriptionSeatsHistoryV1Result> getMetronomeGetSubscriptionSeatsHistoryV1Plain() {
+        return getMetronomeGetSubscriptionSeatsHistoryV1Plain(GetMetronomeGetSubscriptionSeatsHistoryV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetSubscriptionSeatsHistoryV1Result> getMetronomeGetSubscriptionSeatsHistoryV1(GetMetronomeGetSubscriptionSeatsHistoryV1Args args) {
+        return getMetronomeGetSubscriptionSeatsHistoryV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetSubscriptionSeatsHistoryV1Result> getMetronomeGetSubscriptionSeatsHistoryV1Plain(GetMetronomeGetSubscriptionSeatsHistoryV1PlainArgs args) {
+        return getMetronomeGetSubscriptionSeatsHistoryV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetSubscriptionSeatsHistoryV1Result> getMetronomeGetSubscriptionSeatsHistoryV1(GetMetronomeGetSubscriptionSeatsHistoryV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetSubscriptionSeatsHistoryV1:getMetronomeGetSubscriptionSeatsHistoryV1", TypeShape.of(GetMetronomeGetSubscriptionSeatsHistoryV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetSubscriptionSeatsHistoryV1Result> getMetronomeGetSubscriptionSeatsHistoryV1(GetMetronomeGetSubscriptionSeatsHistoryV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetSubscriptionSeatsHistoryV1:getMetronomeGetSubscriptionSeatsHistoryV1", TypeShape.of(GetMetronomeGetSubscriptionSeatsHistoryV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetSubscriptionSeatsHistoryV1Result> getMetronomeGetSubscriptionSeatsHistoryV1Plain(GetMetronomeGetSubscriptionSeatsHistoryV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetSubscriptionSeatsHistoryV1:getMetronomeGetSubscriptionSeatsHistoryV1", TypeShape.of(GetMetronomeGetSubscriptionSeatsHistoryV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetSubscriptionStatusV1Result> getMetronomeGetSubscriptionStatusV1() {
+        return getMetronomeGetSubscriptionStatusV1(GetMetronomeGetSubscriptionStatusV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetSubscriptionStatusV1Result> getMetronomeGetSubscriptionStatusV1Plain() {
+        return getMetronomeGetSubscriptionStatusV1Plain(GetMetronomeGetSubscriptionStatusV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetSubscriptionStatusV1Result> getMetronomeGetSubscriptionStatusV1(GetMetronomeGetSubscriptionStatusV1Args args) {
+        return getMetronomeGetSubscriptionStatusV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetSubscriptionStatusV1Result> getMetronomeGetSubscriptionStatusV1Plain(GetMetronomeGetSubscriptionStatusV1PlainArgs args) {
+        return getMetronomeGetSubscriptionStatusV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetSubscriptionStatusV1Result> getMetronomeGetSubscriptionStatusV1(GetMetronomeGetSubscriptionStatusV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetSubscriptionStatusV1:getMetronomeGetSubscriptionStatusV1", TypeShape.of(GetMetronomeGetSubscriptionStatusV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetSubscriptionStatusV1Result> getMetronomeGetSubscriptionStatusV1(GetMetronomeGetSubscriptionStatusV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetSubscriptionStatusV1:getMetronomeGetSubscriptionStatusV1", TypeShape.of(GetMetronomeGetSubscriptionStatusV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetSubscriptionStatusV1Result> getMetronomeGetSubscriptionStatusV1Plain(GetMetronomeGetSubscriptionStatusV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetSubscriptionStatusV1:getMetronomeGetSubscriptionStatusV1", TypeShape.of(GetMetronomeGetSubscriptionStatusV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetUsageBatchV1Result> getMetronomeGetUsageBatchV1() {
+        return getMetronomeGetUsageBatchV1(GetMetronomeGetUsageBatchV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetUsageBatchV1Result> getMetronomeGetUsageBatchV1Plain() {
+        return getMetronomeGetUsageBatchV1Plain(GetMetronomeGetUsageBatchV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetUsageBatchV1Result> getMetronomeGetUsageBatchV1(GetMetronomeGetUsageBatchV1Args args) {
+        return getMetronomeGetUsageBatchV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetUsageBatchV1Result> getMetronomeGetUsageBatchV1Plain(GetMetronomeGetUsageBatchV1PlainArgs args) {
+        return getMetronomeGetUsageBatchV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetUsageBatchV1Result> getMetronomeGetUsageBatchV1(GetMetronomeGetUsageBatchV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetUsageBatchV1:getMetronomeGetUsageBatchV1", TypeShape.of(GetMetronomeGetUsageBatchV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetUsageBatchV1Result> getMetronomeGetUsageBatchV1(GetMetronomeGetUsageBatchV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetUsageBatchV1:getMetronomeGetUsageBatchV1", TypeShape.of(GetMetronomeGetUsageBatchV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetUsageBatchV1Result> getMetronomeGetUsageBatchV1Plain(GetMetronomeGetUsageBatchV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetUsageBatchV1:getMetronomeGetUsageBatchV1", TypeShape.of(GetMetronomeGetUsageBatchV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetWebhookDeliveryV1Result> getMetronomeGetWebhookDeliveryV1() {
+        return getMetronomeGetWebhookDeliveryV1(GetMetronomeGetWebhookDeliveryV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetWebhookDeliveryV1Result> getMetronomeGetWebhookDeliveryV1Plain() {
+        return getMetronomeGetWebhookDeliveryV1Plain(GetMetronomeGetWebhookDeliveryV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetWebhookDeliveryV1Result> getMetronomeGetWebhookDeliveryV1(GetMetronomeGetWebhookDeliveryV1Args args) {
+        return getMetronomeGetWebhookDeliveryV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeGetWebhookDeliveryV1Result> getMetronomeGetWebhookDeliveryV1Plain(GetMetronomeGetWebhookDeliveryV1PlainArgs args) {
+        return getMetronomeGetWebhookDeliveryV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeGetWebhookDeliveryV1Result> getMetronomeGetWebhookDeliveryV1(GetMetronomeGetWebhookDeliveryV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetWebhookDeliveryV1:getMetronomeGetWebhookDeliveryV1", TypeShape.of(GetMetronomeGetWebhookDeliveryV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeGetWebhookDeliveryV1Result> getMetronomeGetWebhookDeliveryV1(GetMetronomeGetWebhookDeliveryV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeGetWebhookDeliveryV1:getMetronomeGetWebhookDeliveryV1", TypeShape.of(GetMetronomeGetWebhookDeliveryV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeGetWebhookDeliveryV1Result> getMetronomeGetWebhookDeliveryV1Plain(GetMetronomeGetWebhookDeliveryV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeGetWebhookDeliveryV1:getMetronomeGetWebhookDeliveryV1", TypeShape.of(GetMetronomeGetWebhookDeliveryV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListAllBillableMetricsV1Result> getMetronomeListAllBillableMetricsV1() {
+        return getMetronomeListAllBillableMetricsV1(GetMetronomeListAllBillableMetricsV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListAllBillableMetricsV1Result> getMetronomeListAllBillableMetricsV1Plain() {
+        return getMetronomeListAllBillableMetricsV1Plain(GetMetronomeListAllBillableMetricsV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListAllBillableMetricsV1Result> getMetronomeListAllBillableMetricsV1(GetMetronomeListAllBillableMetricsV1Args args) {
+        return getMetronomeListAllBillableMetricsV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListAllBillableMetricsV1Result> getMetronomeListAllBillableMetricsV1Plain(GetMetronomeListAllBillableMetricsV1PlainArgs args) {
+        return getMetronomeListAllBillableMetricsV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListAllBillableMetricsV1Result> getMetronomeListAllBillableMetricsV1(GetMetronomeListAllBillableMetricsV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListAllBillableMetricsV1:getMetronomeListAllBillableMetricsV1", TypeShape.of(GetMetronomeListAllBillableMetricsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListAllBillableMetricsV1Result> getMetronomeListAllBillableMetricsV1(GetMetronomeListAllBillableMetricsV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListAllBillableMetricsV1:getMetronomeListAllBillableMetricsV1", TypeShape.of(GetMetronomeListAllBillableMetricsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListAllBillableMetricsV1Result> getMetronomeListAllBillableMetricsV1Plain(GetMetronomeListAllBillableMetricsV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListAllBillableMetricsV1:getMetronomeListAllBillableMetricsV1", TypeShape.of(GetMetronomeListAllBillableMetricsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListApprovalRequestsV1Result> getMetronomeListApprovalRequestsV1() {
+        return getMetronomeListApprovalRequestsV1(GetMetronomeListApprovalRequestsV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListApprovalRequestsV1Result> getMetronomeListApprovalRequestsV1Plain() {
+        return getMetronomeListApprovalRequestsV1Plain(GetMetronomeListApprovalRequestsV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListApprovalRequestsV1Result> getMetronomeListApprovalRequestsV1(GetMetronomeListApprovalRequestsV1Args args) {
+        return getMetronomeListApprovalRequestsV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListApprovalRequestsV1Result> getMetronomeListApprovalRequestsV1Plain(GetMetronomeListApprovalRequestsV1PlainArgs args) {
+        return getMetronomeListApprovalRequestsV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListApprovalRequestsV1Result> getMetronomeListApprovalRequestsV1(GetMetronomeListApprovalRequestsV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListApprovalRequestsV1:getMetronomeListApprovalRequestsV1", TypeShape.of(GetMetronomeListApprovalRequestsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListApprovalRequestsV1Result> getMetronomeListApprovalRequestsV1(GetMetronomeListApprovalRequestsV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListApprovalRequestsV1:getMetronomeListApprovalRequestsV1", TypeShape.of(GetMetronomeListApprovalRequestsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListApprovalRequestsV1Result> getMetronomeListApprovalRequestsV1Plain(GetMetronomeListApprovalRequestsV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListApprovalRequestsV1:getMetronomeListApprovalRequestsV1", TypeShape.of(GetMetronomeListApprovalRequestsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListBillableMetricsV1Result> getMetronomeListBillableMetricsV1() {
+        return getMetronomeListBillableMetricsV1(GetMetronomeListBillableMetricsV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListBillableMetricsV1Result> getMetronomeListBillableMetricsV1Plain() {
+        return getMetronomeListBillableMetricsV1Plain(GetMetronomeListBillableMetricsV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListBillableMetricsV1Result> getMetronomeListBillableMetricsV1(GetMetronomeListBillableMetricsV1Args args) {
+        return getMetronomeListBillableMetricsV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListBillableMetricsV1Result> getMetronomeListBillableMetricsV1Plain(GetMetronomeListBillableMetricsV1PlainArgs args) {
+        return getMetronomeListBillableMetricsV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListBillableMetricsV1Result> getMetronomeListBillableMetricsV1(GetMetronomeListBillableMetricsV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListBillableMetricsV1:getMetronomeListBillableMetricsV1", TypeShape.of(GetMetronomeListBillableMetricsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListBillableMetricsV1Result> getMetronomeListBillableMetricsV1(GetMetronomeListBillableMetricsV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListBillableMetricsV1:getMetronomeListBillableMetricsV1", TypeShape.of(GetMetronomeListBillableMetricsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListBillableMetricsV1Result> getMetronomeListBillableMetricsV1Plain(GetMetronomeListBillableMetricsV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListBillableMetricsV1:getMetronomeListBillableMetricsV1", TypeShape.of(GetMetronomeListBillableMetricsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListBreakdownInvoicesV1Result> getMetronomeListBreakdownInvoicesV1() {
+        return getMetronomeListBreakdownInvoicesV1(GetMetronomeListBreakdownInvoicesV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListBreakdownInvoicesV1Result> getMetronomeListBreakdownInvoicesV1Plain() {
+        return getMetronomeListBreakdownInvoicesV1Plain(GetMetronomeListBreakdownInvoicesV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListBreakdownInvoicesV1Result> getMetronomeListBreakdownInvoicesV1(GetMetronomeListBreakdownInvoicesV1Args args) {
+        return getMetronomeListBreakdownInvoicesV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListBreakdownInvoicesV1Result> getMetronomeListBreakdownInvoicesV1Plain(GetMetronomeListBreakdownInvoicesV1PlainArgs args) {
+        return getMetronomeListBreakdownInvoicesV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListBreakdownInvoicesV1Result> getMetronomeListBreakdownInvoicesV1(GetMetronomeListBreakdownInvoicesV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListBreakdownInvoicesV1:getMetronomeListBreakdownInvoicesV1", TypeShape.of(GetMetronomeListBreakdownInvoicesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListBreakdownInvoicesV1Result> getMetronomeListBreakdownInvoicesV1(GetMetronomeListBreakdownInvoicesV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListBreakdownInvoicesV1:getMetronomeListBreakdownInvoicesV1", TypeShape.of(GetMetronomeListBreakdownInvoicesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListBreakdownInvoicesV1Result> getMetronomeListBreakdownInvoicesV1Plain(GetMetronomeListBreakdownInvoicesV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListBreakdownInvoicesV1:getMetronomeListBreakdownInvoicesV1", TypeShape.of(GetMetronomeListBreakdownInvoicesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListContractsNamedSchedulesV1Result> getMetronomeListContractsNamedSchedulesV1() {
+        return getMetronomeListContractsNamedSchedulesV1(GetMetronomeListContractsNamedSchedulesV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListContractsNamedSchedulesV1Result> getMetronomeListContractsNamedSchedulesV1Plain() {
+        return getMetronomeListContractsNamedSchedulesV1Plain(GetMetronomeListContractsNamedSchedulesV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListContractsNamedSchedulesV1Result> getMetronomeListContractsNamedSchedulesV1(GetMetronomeListContractsNamedSchedulesV1Args args) {
+        return getMetronomeListContractsNamedSchedulesV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListContractsNamedSchedulesV1Result> getMetronomeListContractsNamedSchedulesV1Plain(GetMetronomeListContractsNamedSchedulesV1PlainArgs args) {
+        return getMetronomeListContractsNamedSchedulesV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListContractsNamedSchedulesV1Result> getMetronomeListContractsNamedSchedulesV1(GetMetronomeListContractsNamedSchedulesV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListContractsNamedSchedulesV1:getMetronomeListContractsNamedSchedulesV1", TypeShape.of(GetMetronomeListContractsNamedSchedulesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListContractsNamedSchedulesV1Result> getMetronomeListContractsNamedSchedulesV1(GetMetronomeListContractsNamedSchedulesV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListContractsNamedSchedulesV1:getMetronomeListContractsNamedSchedulesV1", TypeShape.of(GetMetronomeListContractsNamedSchedulesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListContractsNamedSchedulesV1Result> getMetronomeListContractsNamedSchedulesV1Plain(GetMetronomeListContractsNamedSchedulesV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListContractsNamedSchedulesV1:getMetronomeListContractsNamedSchedulesV1", TypeShape.of(GetMetronomeListContractsNamedSchedulesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListContractsOnPackageV1Result> getMetronomeListContractsOnPackageV1() {
+        return getMetronomeListContractsOnPackageV1(GetMetronomeListContractsOnPackageV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListContractsOnPackageV1Result> getMetronomeListContractsOnPackageV1Plain() {
+        return getMetronomeListContractsOnPackageV1Plain(GetMetronomeListContractsOnPackageV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListContractsOnPackageV1Result> getMetronomeListContractsOnPackageV1(GetMetronomeListContractsOnPackageV1Args args) {
+        return getMetronomeListContractsOnPackageV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListContractsOnPackageV1Result> getMetronomeListContractsOnPackageV1Plain(GetMetronomeListContractsOnPackageV1PlainArgs args) {
+        return getMetronomeListContractsOnPackageV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListContractsOnPackageV1Result> getMetronomeListContractsOnPackageV1(GetMetronomeListContractsOnPackageV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListContractsOnPackageV1:getMetronomeListContractsOnPackageV1", TypeShape.of(GetMetronomeListContractsOnPackageV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListContractsOnPackageV1Result> getMetronomeListContractsOnPackageV1(GetMetronomeListContractsOnPackageV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListContractsOnPackageV1:getMetronomeListContractsOnPackageV1", TypeShape.of(GetMetronomeListContractsOnPackageV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListContractsOnPackageV1Result> getMetronomeListContractsOnPackageV1Plain(GetMetronomeListContractsOnPackageV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListContractsOnPackageV1:getMetronomeListContractsOnPackageV1", TypeShape.of(GetMetronomeListContractsOnPackageV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListContractsV1Result> getMetronomeListContractsV1() {
+        return getMetronomeListContractsV1(GetMetronomeListContractsV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListContractsV1Result> getMetronomeListContractsV1Plain() {
+        return getMetronomeListContractsV1Plain(GetMetronomeListContractsV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListContractsV1Result> getMetronomeListContractsV1(GetMetronomeListContractsV1Args args) {
+        return getMetronomeListContractsV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListContractsV1Result> getMetronomeListContractsV1Plain(GetMetronomeListContractsV1PlainArgs args) {
+        return getMetronomeListContractsV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListContractsV1Result> getMetronomeListContractsV1(GetMetronomeListContractsV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListContractsV1:getMetronomeListContractsV1", TypeShape.of(GetMetronomeListContractsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListContractsV1Result> getMetronomeListContractsV1(GetMetronomeListContractsV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListContractsV1:getMetronomeListContractsV1", TypeShape.of(GetMetronomeListContractsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListContractsV1Result> getMetronomeListContractsV1Plain(GetMetronomeListContractsV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListContractsV1:getMetronomeListContractsV1", TypeShape.of(GetMetronomeListContractsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListContractsV2Result> getMetronomeListContractsV2() {
+        return getMetronomeListContractsV2(GetMetronomeListContractsV2Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListContractsV2Result> getMetronomeListContractsV2Plain() {
+        return getMetronomeListContractsV2Plain(GetMetronomeListContractsV2PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListContractsV2Result> getMetronomeListContractsV2(GetMetronomeListContractsV2Args args) {
+        return getMetronomeListContractsV2(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListContractsV2Result> getMetronomeListContractsV2Plain(GetMetronomeListContractsV2PlainArgs args) {
+        return getMetronomeListContractsV2Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListContractsV2Result> getMetronomeListContractsV2(GetMetronomeListContractsV2Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListContractsV2:getMetronomeListContractsV2", TypeShape.of(GetMetronomeListContractsV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListContractsV2Result> getMetronomeListContractsV2(GetMetronomeListContractsV2Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListContractsV2:getMetronomeListContractsV2", TypeShape.of(GetMetronomeListContractsV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListContractsV2Result> getMetronomeListContractsV2Plain(GetMetronomeListContractsV2PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListContractsV2:getMetronomeListContractsV2", TypeShape.of(GetMetronomeListContractsV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListCreditTypesV1Result> getMetronomeListCreditTypesV1() {
+        return getMetronomeListCreditTypesV1(GetMetronomeListCreditTypesV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListCreditTypesV1Result> getMetronomeListCreditTypesV1Plain() {
+        return getMetronomeListCreditTypesV1Plain(GetMetronomeListCreditTypesV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListCreditTypesV1Result> getMetronomeListCreditTypesV1(GetMetronomeListCreditTypesV1Args args) {
+        return getMetronomeListCreditTypesV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListCreditTypesV1Result> getMetronomeListCreditTypesV1Plain(GetMetronomeListCreditTypesV1PlainArgs args) {
+        return getMetronomeListCreditTypesV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListCreditTypesV1Result> getMetronomeListCreditTypesV1(GetMetronomeListCreditTypesV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListCreditTypesV1:getMetronomeListCreditTypesV1", TypeShape.of(GetMetronomeListCreditTypesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListCreditTypesV1Result> getMetronomeListCreditTypesV1(GetMetronomeListCreditTypesV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListCreditTypesV1:getMetronomeListCreditTypesV1", TypeShape.of(GetMetronomeListCreditTypesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListCreditTypesV1Result> getMetronomeListCreditTypesV1Plain(GetMetronomeListCreditTypesV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListCreditTypesV1:getMetronomeListCreditTypesV1", TypeShape.of(GetMetronomeListCreditTypesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListCustomFieldKeysV1Result> getMetronomeListCustomFieldKeysV1() {
+        return getMetronomeListCustomFieldKeysV1(GetMetronomeListCustomFieldKeysV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListCustomFieldKeysV1Result> getMetronomeListCustomFieldKeysV1Plain() {
+        return getMetronomeListCustomFieldKeysV1Plain(GetMetronomeListCustomFieldKeysV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListCustomFieldKeysV1Result> getMetronomeListCustomFieldKeysV1(GetMetronomeListCustomFieldKeysV1Args args) {
+        return getMetronomeListCustomFieldKeysV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListCustomFieldKeysV1Result> getMetronomeListCustomFieldKeysV1Plain(GetMetronomeListCustomFieldKeysV1PlainArgs args) {
+        return getMetronomeListCustomFieldKeysV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListCustomFieldKeysV1Result> getMetronomeListCustomFieldKeysV1(GetMetronomeListCustomFieldKeysV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListCustomFieldKeysV1:getMetronomeListCustomFieldKeysV1", TypeShape.of(GetMetronomeListCustomFieldKeysV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListCustomFieldKeysV1Result> getMetronomeListCustomFieldKeysV1(GetMetronomeListCustomFieldKeysV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListCustomFieldKeysV1:getMetronomeListCustomFieldKeysV1", TypeShape.of(GetMetronomeListCustomFieldKeysV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListCustomFieldKeysV1Result> getMetronomeListCustomFieldKeysV1Plain(GetMetronomeListCustomFieldKeysV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListCustomFieldKeysV1:getMetronomeListCustomFieldKeysV1", TypeShape.of(GetMetronomeListCustomFieldKeysV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListCustomerAlertsV1Result> getMetronomeListCustomerAlertsV1() {
+        return getMetronomeListCustomerAlertsV1(GetMetronomeListCustomerAlertsV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListCustomerAlertsV1Result> getMetronomeListCustomerAlertsV1Plain() {
+        return getMetronomeListCustomerAlertsV1Plain(GetMetronomeListCustomerAlertsV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListCustomerAlertsV1Result> getMetronomeListCustomerAlertsV1(GetMetronomeListCustomerAlertsV1Args args) {
+        return getMetronomeListCustomerAlertsV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListCustomerAlertsV1Result> getMetronomeListCustomerAlertsV1Plain(GetMetronomeListCustomerAlertsV1PlainArgs args) {
+        return getMetronomeListCustomerAlertsV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListCustomerAlertsV1Result> getMetronomeListCustomerAlertsV1(GetMetronomeListCustomerAlertsV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListCustomerAlertsV1:getMetronomeListCustomerAlertsV1", TypeShape.of(GetMetronomeListCustomerAlertsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListCustomerAlertsV1Result> getMetronomeListCustomerAlertsV1(GetMetronomeListCustomerAlertsV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListCustomerAlertsV1:getMetronomeListCustomerAlertsV1", TypeShape.of(GetMetronomeListCustomerAlertsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListCustomerAlertsV1Result> getMetronomeListCustomerAlertsV1Plain(GetMetronomeListCustomerAlertsV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListCustomerAlertsV1:getMetronomeListCustomerAlertsV1", TypeShape.of(GetMetronomeListCustomerAlertsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListCustomerBalancesV1Result> getMetronomeListCustomerBalancesV1() {
+        return getMetronomeListCustomerBalancesV1(GetMetronomeListCustomerBalancesV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListCustomerBalancesV1Result> getMetronomeListCustomerBalancesV1Plain() {
+        return getMetronomeListCustomerBalancesV1Plain(GetMetronomeListCustomerBalancesV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListCustomerBalancesV1Result> getMetronomeListCustomerBalancesV1(GetMetronomeListCustomerBalancesV1Args args) {
+        return getMetronomeListCustomerBalancesV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListCustomerBalancesV1Result> getMetronomeListCustomerBalancesV1Plain(GetMetronomeListCustomerBalancesV1PlainArgs args) {
+        return getMetronomeListCustomerBalancesV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListCustomerBalancesV1Result> getMetronomeListCustomerBalancesV1(GetMetronomeListCustomerBalancesV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListCustomerBalancesV1:getMetronomeListCustomerBalancesV1", TypeShape.of(GetMetronomeListCustomerBalancesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListCustomerBalancesV1Result> getMetronomeListCustomerBalancesV1(GetMetronomeListCustomerBalancesV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListCustomerBalancesV1:getMetronomeListCustomerBalancesV1", TypeShape.of(GetMetronomeListCustomerBalancesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListCustomerBalancesV1Result> getMetronomeListCustomerBalancesV1Plain(GetMetronomeListCustomerBalancesV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListCustomerBalancesV1:getMetronomeListCustomerBalancesV1", TypeShape.of(GetMetronomeListCustomerBalancesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListCustomerCommitsV1Result> getMetronomeListCustomerCommitsV1() {
+        return getMetronomeListCustomerCommitsV1(GetMetronomeListCustomerCommitsV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListCustomerCommitsV1Result> getMetronomeListCustomerCommitsV1Plain() {
+        return getMetronomeListCustomerCommitsV1Plain(GetMetronomeListCustomerCommitsV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListCustomerCommitsV1Result> getMetronomeListCustomerCommitsV1(GetMetronomeListCustomerCommitsV1Args args) {
+        return getMetronomeListCustomerCommitsV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListCustomerCommitsV1Result> getMetronomeListCustomerCommitsV1Plain(GetMetronomeListCustomerCommitsV1PlainArgs args) {
+        return getMetronomeListCustomerCommitsV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListCustomerCommitsV1Result> getMetronomeListCustomerCommitsV1(GetMetronomeListCustomerCommitsV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListCustomerCommitsV1:getMetronomeListCustomerCommitsV1", TypeShape.of(GetMetronomeListCustomerCommitsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListCustomerCommitsV1Result> getMetronomeListCustomerCommitsV1(GetMetronomeListCustomerCommitsV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListCustomerCommitsV1:getMetronomeListCustomerCommitsV1", TypeShape.of(GetMetronomeListCustomerCommitsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListCustomerCommitsV1Result> getMetronomeListCustomerCommitsV1Plain(GetMetronomeListCustomerCommitsV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListCustomerCommitsV1:getMetronomeListCustomerCommitsV1", TypeShape.of(GetMetronomeListCustomerCommitsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListCustomerCreditsV1Result> getMetronomeListCustomerCreditsV1() {
+        return getMetronomeListCustomerCreditsV1(GetMetronomeListCustomerCreditsV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListCustomerCreditsV1Result> getMetronomeListCustomerCreditsV1Plain() {
+        return getMetronomeListCustomerCreditsV1Plain(GetMetronomeListCustomerCreditsV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListCustomerCreditsV1Result> getMetronomeListCustomerCreditsV1(GetMetronomeListCustomerCreditsV1Args args) {
+        return getMetronomeListCustomerCreditsV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListCustomerCreditsV1Result> getMetronomeListCustomerCreditsV1Plain(GetMetronomeListCustomerCreditsV1PlainArgs args) {
+        return getMetronomeListCustomerCreditsV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListCustomerCreditsV1Result> getMetronomeListCustomerCreditsV1(GetMetronomeListCustomerCreditsV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListCustomerCreditsV1:getMetronomeListCustomerCreditsV1", TypeShape.of(GetMetronomeListCustomerCreditsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListCustomerCreditsV1Result> getMetronomeListCustomerCreditsV1(GetMetronomeListCustomerCreditsV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListCustomerCreditsV1:getMetronomeListCustomerCreditsV1", TypeShape.of(GetMetronomeListCustomerCreditsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListCustomerCreditsV1Result> getMetronomeListCustomerCreditsV1Plain(GetMetronomeListCustomerCreditsV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListCustomerCreditsV1:getMetronomeListCustomerCreditsV1", TypeShape.of(GetMetronomeListCustomerCreditsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListCustomersV1Result> getMetronomeListCustomersV1() {
+        return getMetronomeListCustomersV1(GetMetronomeListCustomersV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListCustomersV1Result> getMetronomeListCustomersV1Plain() {
+        return getMetronomeListCustomersV1Plain(GetMetronomeListCustomersV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListCustomersV1Result> getMetronomeListCustomersV1(GetMetronomeListCustomersV1Args args) {
+        return getMetronomeListCustomersV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListCustomersV1Result> getMetronomeListCustomersV1Plain(GetMetronomeListCustomersV1PlainArgs args) {
+        return getMetronomeListCustomersV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListCustomersV1Result> getMetronomeListCustomersV1(GetMetronomeListCustomersV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListCustomersV1:getMetronomeListCustomersV1", TypeShape.of(GetMetronomeListCustomersV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListCustomersV1Result> getMetronomeListCustomersV1(GetMetronomeListCustomersV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListCustomersV1:getMetronomeListCustomersV1", TypeShape.of(GetMetronomeListCustomersV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListCustomersV1Result> getMetronomeListCustomersV1Plain(GetMetronomeListCustomersV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListCustomersV1:getMetronomeListCustomersV1", TypeShape.of(GetMetronomeListCustomersV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListHistoricalBalancesV1Result> getMetronomeListHistoricalBalancesV1() {
+        return getMetronomeListHistoricalBalancesV1(GetMetronomeListHistoricalBalancesV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListHistoricalBalancesV1Result> getMetronomeListHistoricalBalancesV1Plain() {
+        return getMetronomeListHistoricalBalancesV1Plain(GetMetronomeListHistoricalBalancesV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListHistoricalBalancesV1Result> getMetronomeListHistoricalBalancesV1(GetMetronomeListHistoricalBalancesV1Args args) {
+        return getMetronomeListHistoricalBalancesV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListHistoricalBalancesV1Result> getMetronomeListHistoricalBalancesV1Plain(GetMetronomeListHistoricalBalancesV1PlainArgs args) {
+        return getMetronomeListHistoricalBalancesV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListHistoricalBalancesV1Result> getMetronomeListHistoricalBalancesV1(GetMetronomeListHistoricalBalancesV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListHistoricalBalancesV1:getMetronomeListHistoricalBalancesV1", TypeShape.of(GetMetronomeListHistoricalBalancesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListHistoricalBalancesV1Result> getMetronomeListHistoricalBalancesV1(GetMetronomeListHistoricalBalancesV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListHistoricalBalancesV1:getMetronomeListHistoricalBalancesV1", TypeShape.of(GetMetronomeListHistoricalBalancesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListHistoricalBalancesV1Result> getMetronomeListHistoricalBalancesV1Plain(GetMetronomeListHistoricalBalancesV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListHistoricalBalancesV1:getMetronomeListHistoricalBalancesV1", TypeShape.of(GetMetronomeListHistoricalBalancesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListInvoicesV1Result> getMetronomeListInvoicesV1() {
+        return getMetronomeListInvoicesV1(GetMetronomeListInvoicesV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListInvoicesV1Result> getMetronomeListInvoicesV1Plain() {
+        return getMetronomeListInvoicesV1Plain(GetMetronomeListInvoicesV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListInvoicesV1Result> getMetronomeListInvoicesV1(GetMetronomeListInvoicesV1Args args) {
+        return getMetronomeListInvoicesV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListInvoicesV1Result> getMetronomeListInvoicesV1Plain(GetMetronomeListInvoicesV1PlainArgs args) {
+        return getMetronomeListInvoicesV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListInvoicesV1Result> getMetronomeListInvoicesV1(GetMetronomeListInvoicesV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListInvoicesV1:getMetronomeListInvoicesV1", TypeShape.of(GetMetronomeListInvoicesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListInvoicesV1Result> getMetronomeListInvoicesV1(GetMetronomeListInvoicesV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListInvoicesV1:getMetronomeListInvoicesV1", TypeShape.of(GetMetronomeListInvoicesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListInvoicesV1Result> getMetronomeListInvoicesV1Plain(GetMetronomeListInvoicesV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListInvoicesV1:getMetronomeListInvoicesV1", TypeShape.of(GetMetronomeListInvoicesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListOffsetNotificationConfigsV2Result> getMetronomeListOffsetNotificationConfigsV2() {
+        return getMetronomeListOffsetNotificationConfigsV2(GetMetronomeListOffsetNotificationConfigsV2Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListOffsetNotificationConfigsV2Result> getMetronomeListOffsetNotificationConfigsV2Plain() {
+        return getMetronomeListOffsetNotificationConfigsV2Plain(GetMetronomeListOffsetNotificationConfigsV2PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListOffsetNotificationConfigsV2Result> getMetronomeListOffsetNotificationConfigsV2(GetMetronomeListOffsetNotificationConfigsV2Args args) {
+        return getMetronomeListOffsetNotificationConfigsV2(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListOffsetNotificationConfigsV2Result> getMetronomeListOffsetNotificationConfigsV2Plain(GetMetronomeListOffsetNotificationConfigsV2PlainArgs args) {
+        return getMetronomeListOffsetNotificationConfigsV2Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListOffsetNotificationConfigsV2Result> getMetronomeListOffsetNotificationConfigsV2(GetMetronomeListOffsetNotificationConfigsV2Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListOffsetNotificationConfigsV2:getMetronomeListOffsetNotificationConfigsV2", TypeShape.of(GetMetronomeListOffsetNotificationConfigsV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListOffsetNotificationConfigsV2Result> getMetronomeListOffsetNotificationConfigsV2(GetMetronomeListOffsetNotificationConfigsV2Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListOffsetNotificationConfigsV2:getMetronomeListOffsetNotificationConfigsV2", TypeShape.of(GetMetronomeListOffsetNotificationConfigsV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListOffsetNotificationConfigsV2Result> getMetronomeListOffsetNotificationConfigsV2Plain(GetMetronomeListOffsetNotificationConfigsV2PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListOffsetNotificationConfigsV2:getMetronomeListOffsetNotificationConfigsV2", TypeShape.of(GetMetronomeListOffsetNotificationConfigsV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListPackagesV1Result> getMetronomeListPackagesV1() {
+        return getMetronomeListPackagesV1(GetMetronomeListPackagesV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListPackagesV1Result> getMetronomeListPackagesV1Plain() {
+        return getMetronomeListPackagesV1Plain(GetMetronomeListPackagesV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListPackagesV1Result> getMetronomeListPackagesV1(GetMetronomeListPackagesV1Args args) {
+        return getMetronomeListPackagesV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListPackagesV1Result> getMetronomeListPackagesV1Plain(GetMetronomeListPackagesV1PlainArgs args) {
+        return getMetronomeListPackagesV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListPackagesV1Result> getMetronomeListPackagesV1(GetMetronomeListPackagesV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListPackagesV1:getMetronomeListPackagesV1", TypeShape.of(GetMetronomeListPackagesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListPackagesV1Result> getMetronomeListPackagesV1(GetMetronomeListPackagesV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListPackagesV1:getMetronomeListPackagesV1", TypeShape.of(GetMetronomeListPackagesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListPackagesV1Result> getMetronomeListPackagesV1Plain(GetMetronomeListPackagesV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListPackagesV1:getMetronomeListPackagesV1", TypeShape.of(GetMetronomeListPackagesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListProductsV1Result> getMetronomeListProductsV1() {
+        return getMetronomeListProductsV1(GetMetronomeListProductsV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListProductsV1Result> getMetronomeListProductsV1Plain() {
+        return getMetronomeListProductsV1Plain(GetMetronomeListProductsV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListProductsV1Result> getMetronomeListProductsV1(GetMetronomeListProductsV1Args args) {
+        return getMetronomeListProductsV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListProductsV1Result> getMetronomeListProductsV1Plain(GetMetronomeListProductsV1PlainArgs args) {
+        return getMetronomeListProductsV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListProductsV1Result> getMetronomeListProductsV1(GetMetronomeListProductsV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListProductsV1:getMetronomeListProductsV1", TypeShape.of(GetMetronomeListProductsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListProductsV1Result> getMetronomeListProductsV1(GetMetronomeListProductsV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListProductsV1:getMetronomeListProductsV1", TypeShape.of(GetMetronomeListProductsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListProductsV1Result> getMetronomeListProductsV1Plain(GetMetronomeListProductsV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListProductsV1:getMetronomeListProductsV1", TypeShape.of(GetMetronomeListProductsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListRateCardsV1Result> getMetronomeListRateCardsV1() {
+        return getMetronomeListRateCardsV1(GetMetronomeListRateCardsV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListRateCardsV1Result> getMetronomeListRateCardsV1Plain() {
+        return getMetronomeListRateCardsV1Plain(GetMetronomeListRateCardsV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListRateCardsV1Result> getMetronomeListRateCardsV1(GetMetronomeListRateCardsV1Args args) {
+        return getMetronomeListRateCardsV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListRateCardsV1Result> getMetronomeListRateCardsV1Plain(GetMetronomeListRateCardsV1PlainArgs args) {
+        return getMetronomeListRateCardsV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListRateCardsV1Result> getMetronomeListRateCardsV1(GetMetronomeListRateCardsV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListRateCardsV1:getMetronomeListRateCardsV1", TypeShape.of(GetMetronomeListRateCardsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListRateCardsV1Result> getMetronomeListRateCardsV1(GetMetronomeListRateCardsV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListRateCardsV1:getMetronomeListRateCardsV1", TypeShape.of(GetMetronomeListRateCardsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListRateCardsV1Result> getMetronomeListRateCardsV1Plain(GetMetronomeListRateCardsV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListRateCardsV1:getMetronomeListRateCardsV1", TypeShape.of(GetMetronomeListRateCardsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListSeatBalancesV1Result> getMetronomeListSeatBalancesV1() {
+        return getMetronomeListSeatBalancesV1(GetMetronomeListSeatBalancesV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListSeatBalancesV1Result> getMetronomeListSeatBalancesV1Plain() {
+        return getMetronomeListSeatBalancesV1Plain(GetMetronomeListSeatBalancesV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListSeatBalancesV1Result> getMetronomeListSeatBalancesV1(GetMetronomeListSeatBalancesV1Args args) {
+        return getMetronomeListSeatBalancesV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListSeatBalancesV1Result> getMetronomeListSeatBalancesV1Plain(GetMetronomeListSeatBalancesV1PlainArgs args) {
+        return getMetronomeListSeatBalancesV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListSeatBalancesV1Result> getMetronomeListSeatBalancesV1(GetMetronomeListSeatBalancesV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListSeatBalancesV1:getMetronomeListSeatBalancesV1", TypeShape.of(GetMetronomeListSeatBalancesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListSeatBalancesV1Result> getMetronomeListSeatBalancesV1(GetMetronomeListSeatBalancesV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListSeatBalancesV1:getMetronomeListSeatBalancesV1", TypeShape.of(GetMetronomeListSeatBalancesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListSeatBalancesV1Result> getMetronomeListSeatBalancesV1Plain(GetMetronomeListSeatBalancesV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListSeatBalancesV1:getMetronomeListSeatBalancesV1", TypeShape.of(GetMetronomeListSeatBalancesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListSpendBreakdownInvoicesV1Result> getMetronomeListSpendBreakdownInvoicesV1() {
+        return getMetronomeListSpendBreakdownInvoicesV1(GetMetronomeListSpendBreakdownInvoicesV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListSpendBreakdownInvoicesV1Result> getMetronomeListSpendBreakdownInvoicesV1Plain() {
+        return getMetronomeListSpendBreakdownInvoicesV1Plain(GetMetronomeListSpendBreakdownInvoicesV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListSpendBreakdownInvoicesV1Result> getMetronomeListSpendBreakdownInvoicesV1(GetMetronomeListSpendBreakdownInvoicesV1Args args) {
+        return getMetronomeListSpendBreakdownInvoicesV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListSpendBreakdownInvoicesV1Result> getMetronomeListSpendBreakdownInvoicesV1Plain(GetMetronomeListSpendBreakdownInvoicesV1PlainArgs args) {
+        return getMetronomeListSpendBreakdownInvoicesV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListSpendBreakdownInvoicesV1Result> getMetronomeListSpendBreakdownInvoicesV1(GetMetronomeListSpendBreakdownInvoicesV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListSpendBreakdownInvoicesV1:getMetronomeListSpendBreakdownInvoicesV1", TypeShape.of(GetMetronomeListSpendBreakdownInvoicesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListSpendBreakdownInvoicesV1Result> getMetronomeListSpendBreakdownInvoicesV1(GetMetronomeListSpendBreakdownInvoicesV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListSpendBreakdownInvoicesV1:getMetronomeListSpendBreakdownInvoicesV1", TypeShape.of(GetMetronomeListSpendBreakdownInvoicesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListSpendBreakdownInvoicesV1Result> getMetronomeListSpendBreakdownInvoicesV1Plain(GetMetronomeListSpendBreakdownInvoicesV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListSpendBreakdownInvoicesV1:getMetronomeListSpendBreakdownInvoicesV1", TypeShape.of(GetMetronomeListSpendBreakdownInvoicesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListSystemNotificationConfigsV2Result> getMetronomeListSystemNotificationConfigsV2() {
+        return getMetronomeListSystemNotificationConfigsV2(GetMetronomeListSystemNotificationConfigsV2Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListSystemNotificationConfigsV2Result> getMetronomeListSystemNotificationConfigsV2Plain() {
+        return getMetronomeListSystemNotificationConfigsV2Plain(GetMetronomeListSystemNotificationConfigsV2PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListSystemNotificationConfigsV2Result> getMetronomeListSystemNotificationConfigsV2(GetMetronomeListSystemNotificationConfigsV2Args args) {
+        return getMetronomeListSystemNotificationConfigsV2(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListSystemNotificationConfigsV2Result> getMetronomeListSystemNotificationConfigsV2Plain(GetMetronomeListSystemNotificationConfigsV2PlainArgs args) {
+        return getMetronomeListSystemNotificationConfigsV2Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListSystemNotificationConfigsV2Result> getMetronomeListSystemNotificationConfigsV2(GetMetronomeListSystemNotificationConfigsV2Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListSystemNotificationConfigsV2:getMetronomeListSystemNotificationConfigsV2", TypeShape.of(GetMetronomeListSystemNotificationConfigsV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListSystemNotificationConfigsV2Result> getMetronomeListSystemNotificationConfigsV2(GetMetronomeListSystemNotificationConfigsV2Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListSystemNotificationConfigsV2:getMetronomeListSystemNotificationConfigsV2", TypeShape.of(GetMetronomeListSystemNotificationConfigsV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListSystemNotificationConfigsV2Result> getMetronomeListSystemNotificationConfigsV2Plain(GetMetronomeListSystemNotificationConfigsV2PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListSystemNotificationConfigsV2:getMetronomeListSystemNotificationConfigsV2", TypeShape.of(GetMetronomeListSystemNotificationConfigsV2Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListWebhookDeliveriesV1Result> getMetronomeListWebhookDeliveriesV1() {
+        return getMetronomeListWebhookDeliveriesV1(GetMetronomeListWebhookDeliveriesV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListWebhookDeliveriesV1Result> getMetronomeListWebhookDeliveriesV1Plain() {
+        return getMetronomeListWebhookDeliveriesV1Plain(GetMetronomeListWebhookDeliveriesV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListWebhookDeliveriesV1Result> getMetronomeListWebhookDeliveriesV1(GetMetronomeListWebhookDeliveriesV1Args args) {
+        return getMetronomeListWebhookDeliveriesV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeListWebhookDeliveriesV1Result> getMetronomeListWebhookDeliveriesV1Plain(GetMetronomeListWebhookDeliveriesV1PlainArgs args) {
+        return getMetronomeListWebhookDeliveriesV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeListWebhookDeliveriesV1Result> getMetronomeListWebhookDeliveriesV1(GetMetronomeListWebhookDeliveriesV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListWebhookDeliveriesV1:getMetronomeListWebhookDeliveriesV1", TypeShape.of(GetMetronomeListWebhookDeliveriesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeListWebhookDeliveriesV1Result> getMetronomeListWebhookDeliveriesV1(GetMetronomeListWebhookDeliveriesV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeListWebhookDeliveriesV1:getMetronomeListWebhookDeliveriesV1", TypeShape.of(GetMetronomeListWebhookDeliveriesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeListWebhookDeliveriesV1Result> getMetronomeListWebhookDeliveriesV1Plain(GetMetronomeListWebhookDeliveriesV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeListWebhookDeliveriesV1:getMetronomeListWebhookDeliveriesV1", TypeShape.of(GetMetronomeListWebhookDeliveriesV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomePreviewCustomerEventsV1Result> getMetronomePreviewCustomerEventsV1() {
+        return getMetronomePreviewCustomerEventsV1(GetMetronomePreviewCustomerEventsV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomePreviewCustomerEventsV1Result> getMetronomePreviewCustomerEventsV1Plain() {
+        return getMetronomePreviewCustomerEventsV1Plain(GetMetronomePreviewCustomerEventsV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomePreviewCustomerEventsV1Result> getMetronomePreviewCustomerEventsV1(GetMetronomePreviewCustomerEventsV1Args args) {
+        return getMetronomePreviewCustomerEventsV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomePreviewCustomerEventsV1Result> getMetronomePreviewCustomerEventsV1Plain(GetMetronomePreviewCustomerEventsV1PlainArgs args) {
+        return getMetronomePreviewCustomerEventsV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomePreviewCustomerEventsV1Result> getMetronomePreviewCustomerEventsV1(GetMetronomePreviewCustomerEventsV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomePreviewCustomerEventsV1:getMetronomePreviewCustomerEventsV1", TypeShape.of(GetMetronomePreviewCustomerEventsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomePreviewCustomerEventsV1Result> getMetronomePreviewCustomerEventsV1(GetMetronomePreviewCustomerEventsV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomePreviewCustomerEventsV1:getMetronomePreviewCustomerEventsV1", TypeShape.of(GetMetronomePreviewCustomerEventsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomePreviewCustomerEventsV1Result> getMetronomePreviewCustomerEventsV1Plain(GetMetronomePreviewCustomerEventsV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomePreviewCustomerEventsV1:getMetronomePreviewCustomerEventsV1", TypeShape.of(GetMetronomePreviewCustomerEventsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeSearchEventsV1Result> getMetronomeSearchEventsV1() {
+        return getMetronomeSearchEventsV1(GetMetronomeSearchEventsV1Args.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeSearchEventsV1Result> getMetronomeSearchEventsV1Plain() {
+        return getMetronomeSearchEventsV1Plain(GetMetronomeSearchEventsV1PlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeSearchEventsV1Result> getMetronomeSearchEventsV1(GetMetronomeSearchEventsV1Args args) {
+        return getMetronomeSearchEventsV1(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeSearchEventsV1Result> getMetronomeSearchEventsV1Plain(GetMetronomeSearchEventsV1PlainArgs args) {
+        return getMetronomeSearchEventsV1Plain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeSearchEventsV1Result> getMetronomeSearchEventsV1(GetMetronomeSearchEventsV1Args args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeSearchEventsV1:getMetronomeSearchEventsV1", TypeShape.of(GetMetronomeSearchEventsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeSearchEventsV1Result> getMetronomeSearchEventsV1(GetMetronomeSearchEventsV1Args args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeSearchEventsV1:getMetronomeSearchEventsV1", TypeShape.of(GetMetronomeSearchEventsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeSearchEventsV1Result> getMetronomeSearchEventsV1Plain(GetMetronomeSearchEventsV1PlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeSearchEventsV1:getMetronomeSearchEventsV1", TypeShape.of(GetMetronomeSearchEventsV1Result.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeStripeBillingProviderResult> getMetronomeStripeBillingProvider() {
+        return getMetronomeStripeBillingProvider(GetMetronomeStripeBillingProviderArgs.Empty, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeStripeBillingProviderResult> getMetronomeStripeBillingProviderPlain() {
+        return getMetronomeStripeBillingProviderPlain(GetMetronomeStripeBillingProviderPlainArgs.Empty, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeStripeBillingProviderResult> getMetronomeStripeBillingProvider(GetMetronomeStripeBillingProviderArgs args) {
+        return getMetronomeStripeBillingProvider(args, InvokeOptions.Empty);
+    }
+    public static CompletableFuture<GetMetronomeStripeBillingProviderResult> getMetronomeStripeBillingProviderPlain(GetMetronomeStripeBillingProviderPlainArgs args) {
+        return getMetronomeStripeBillingProviderPlain(args, InvokeOptions.Empty);
+    }
+    public static Output<GetMetronomeStripeBillingProviderResult> getMetronomeStripeBillingProvider(GetMetronomeStripeBillingProviderArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeStripeBillingProvider:getMetronomeStripeBillingProvider", TypeShape.of(GetMetronomeStripeBillingProviderResult.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static Output<GetMetronomeStripeBillingProviderResult> getMetronomeStripeBillingProvider(GetMetronomeStripeBillingProviderArgs args, InvokeOutputOptions options) {
+        return Deployment.getInstance().invoke("stripe:index/getMetronomeStripeBillingProvider:getMetronomeStripeBillingProvider", TypeShape.of(GetMetronomeStripeBillingProviderResult.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
+    public static CompletableFuture<GetMetronomeStripeBillingProviderResult> getMetronomeStripeBillingProviderPlain(GetMetronomeStripeBillingProviderPlainArgs args, InvokeOptions options) {
+        return Deployment.getInstance().invokeAsync("stripe:index/getMetronomeStripeBillingProvider:getMetronomeStripeBillingProvider", TypeShape.of(GetMetronomeStripeBillingProviderResult.class), args, Utilities.withVersion(options), Utilities.getPackageRef());
+    }
 }

@@ -2,6 +2,8 @@
 // *** Do not edit by hand unless you're certain you know what you are doing! ***
 
 import * as pulumi from "@pulumi/pulumi";
+import * as inputs from "../types/input";
+import * as outputs from "../types/output";
 import * as utilities from "../utilities";
 
 declare var exports: any;
@@ -14,6 +16,17 @@ export declare const apiKey: string | undefined;
 Object.defineProperty(exports, "apiKey", {
     get() {
         return __config.get("apiKey");
+    },
+    enumerable: true,
+});
+
+/**
+ * Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
+ */
+export declare const metronome: outputs.config.Metronome | undefined;
+Object.defineProperty(exports, "metronome", {
+    get() {
+        return __config.getObject<outputs.config.Metronome>("metronome");
     },
     enumerable: true,
 });

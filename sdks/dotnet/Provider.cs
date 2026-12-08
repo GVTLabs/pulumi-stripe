@@ -85,6 +85,12 @@ namespace Pulumi.Stripe
         }
 
         /// <summary>
+        /// Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
+        /// </summary>
+        [Input("metronome", json: true)]
+        public Input<Inputs.ProviderMetronomeArgs>? Metronome { get; set; }
+
+        /// <summary>
         /// Connected account context for Connect-scoped requests. Can also be set via the STRIPE_ACCOUNT environment variable.
         /// </summary>
         [Input("stripeAccount")]

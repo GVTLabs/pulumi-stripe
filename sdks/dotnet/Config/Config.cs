@@ -42,6 +42,16 @@ namespace Pulumi.Stripe
             set => _apiKey.Set(value);
         }
 
+        private static readonly __Value<Pulumi.Stripe.Config.Types.Metronome?> _metronome = new __Value<Pulumi.Stripe.Config.Types.Metronome?>(() => __config.GetObject<Pulumi.Stripe.Config.Types.Metronome>("metronome"));
+        /// <summary>
+        /// Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
+        /// </summary>
+        public static Pulumi.Stripe.Config.Types.Metronome? Metronome
+        {
+            get => _metronome.Get();
+            set => _metronome.Set(value);
+        }
+
         private static readonly __Value<string?> _stripeAccount = new __Value<string?>(() => __config.Get("stripeAccount"));
         /// <summary>
         /// Connected account context for Connect-scoped requests. Can also be set via the STRIPE_ACCOUNT environment variable.
@@ -52,5 +62,20 @@ namespace Pulumi.Stripe
             set => _stripeAccount.Set(value);
         }
 
+        public static class Types
+        {
+
+             public class Metronome
+             {
+            /// <summary>
+            /// HTTPS API origin; defaults to METRONOME_BASE_URL, then https://api.metronome.com.
+            /// </summary>
+                public string? BaseUrl { get; set; } = null!;
+            /// <summary>
+            /// PEM CA file; defaults to METRONOME_CA_CERT_FILE.
+            /// </summary>
+                public string? CaCertFile { get; set; } = null!;
+            }
+        }
     }
 }

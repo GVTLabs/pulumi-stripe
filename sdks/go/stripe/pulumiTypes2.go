@@ -13,6 +13,15641 @@ import (
 
 var _ = internal.GetEnvOrDefault
 
+type SubscriptionScheduleBillingModeFlexible struct {
+	// Controls how invoices and invoice items display proration amounts and discount amounts.
+	ProrationDiscounts *string `pulumi:"prorationDiscounts"`
+}
+
+// SubscriptionScheduleBillingModeFlexibleInput is an input type that accepts SubscriptionScheduleBillingModeFlexibleArgs and SubscriptionScheduleBillingModeFlexibleOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleBillingModeFlexibleInput` via:
+//
+//	SubscriptionScheduleBillingModeFlexibleArgs{...}
+type SubscriptionScheduleBillingModeFlexibleInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleBillingModeFlexibleOutput() SubscriptionScheduleBillingModeFlexibleOutput
+	ToSubscriptionScheduleBillingModeFlexibleOutputWithContext(context.Context) SubscriptionScheduleBillingModeFlexibleOutput
+}
+
+type SubscriptionScheduleBillingModeFlexibleArgs struct {
+	// Controls how invoices and invoice items display proration amounts and discount amounts.
+	ProrationDiscounts pulumi.StringPtrInput `pulumi:"prorationDiscounts"`
+}
+
+func (SubscriptionScheduleBillingModeFlexibleArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleBillingModeFlexible)(nil)).Elem()
+}
+
+func (i SubscriptionScheduleBillingModeFlexibleArgs) ToSubscriptionScheduleBillingModeFlexibleOutput() SubscriptionScheduleBillingModeFlexibleOutput {
+	return i.ToSubscriptionScheduleBillingModeFlexibleOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleBillingModeFlexibleArgs) ToSubscriptionScheduleBillingModeFlexibleOutputWithContext(ctx context.Context) SubscriptionScheduleBillingModeFlexibleOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleBillingModeFlexibleOutput)
+}
+
+func (i SubscriptionScheduleBillingModeFlexibleArgs) ToSubscriptionScheduleBillingModeFlexiblePtrOutput() SubscriptionScheduleBillingModeFlexiblePtrOutput {
+	return i.ToSubscriptionScheduleBillingModeFlexiblePtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleBillingModeFlexibleArgs) ToSubscriptionScheduleBillingModeFlexiblePtrOutputWithContext(ctx context.Context) SubscriptionScheduleBillingModeFlexiblePtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleBillingModeFlexibleOutput).ToSubscriptionScheduleBillingModeFlexiblePtrOutputWithContext(ctx)
+}
+
+// SubscriptionScheduleBillingModeFlexiblePtrInput is an input type that accepts SubscriptionScheduleBillingModeFlexibleArgs, SubscriptionScheduleBillingModeFlexiblePtr and SubscriptionScheduleBillingModeFlexiblePtrOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleBillingModeFlexiblePtrInput` via:
+//
+//	        SubscriptionScheduleBillingModeFlexibleArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionScheduleBillingModeFlexiblePtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleBillingModeFlexiblePtrOutput() SubscriptionScheduleBillingModeFlexiblePtrOutput
+	ToSubscriptionScheduleBillingModeFlexiblePtrOutputWithContext(context.Context) SubscriptionScheduleBillingModeFlexiblePtrOutput
+}
+
+type subscriptionScheduleBillingModeFlexiblePtrType SubscriptionScheduleBillingModeFlexibleArgs
+
+func SubscriptionScheduleBillingModeFlexiblePtr(v *SubscriptionScheduleBillingModeFlexibleArgs) SubscriptionScheduleBillingModeFlexiblePtrInput {
+	return (*subscriptionScheduleBillingModeFlexiblePtrType)(v)
+}
+
+func (*subscriptionScheduleBillingModeFlexiblePtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleBillingModeFlexible)(nil)).Elem()
+}
+
+func (i *subscriptionScheduleBillingModeFlexiblePtrType) ToSubscriptionScheduleBillingModeFlexiblePtrOutput() SubscriptionScheduleBillingModeFlexiblePtrOutput {
+	return i.ToSubscriptionScheduleBillingModeFlexiblePtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionScheduleBillingModeFlexiblePtrType) ToSubscriptionScheduleBillingModeFlexiblePtrOutputWithContext(ctx context.Context) SubscriptionScheduleBillingModeFlexiblePtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleBillingModeFlexiblePtrOutput)
+}
+
+type SubscriptionScheduleBillingModeFlexibleOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleBillingModeFlexibleOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleBillingModeFlexible)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleBillingModeFlexibleOutput) ToSubscriptionScheduleBillingModeFlexibleOutput() SubscriptionScheduleBillingModeFlexibleOutput {
+	return o
+}
+
+func (o SubscriptionScheduleBillingModeFlexibleOutput) ToSubscriptionScheduleBillingModeFlexibleOutputWithContext(ctx context.Context) SubscriptionScheduleBillingModeFlexibleOutput {
+	return o
+}
+
+func (o SubscriptionScheduleBillingModeFlexibleOutput) ToSubscriptionScheduleBillingModeFlexiblePtrOutput() SubscriptionScheduleBillingModeFlexiblePtrOutput {
+	return o.ToSubscriptionScheduleBillingModeFlexiblePtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionScheduleBillingModeFlexibleOutput) ToSubscriptionScheduleBillingModeFlexiblePtrOutputWithContext(ctx context.Context) SubscriptionScheduleBillingModeFlexiblePtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionScheduleBillingModeFlexible) *SubscriptionScheduleBillingModeFlexible {
+		return &v
+	}).(SubscriptionScheduleBillingModeFlexiblePtrOutput)
+}
+
+// Controls how invoices and invoice items display proration amounts and discount amounts.
+func (o SubscriptionScheduleBillingModeFlexibleOutput) ProrationDiscounts() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleBillingModeFlexible) *string { return v.ProrationDiscounts }).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionScheduleBillingModeFlexiblePtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleBillingModeFlexiblePtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleBillingModeFlexible)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleBillingModeFlexiblePtrOutput) ToSubscriptionScheduleBillingModeFlexiblePtrOutput() SubscriptionScheduleBillingModeFlexiblePtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleBillingModeFlexiblePtrOutput) ToSubscriptionScheduleBillingModeFlexiblePtrOutputWithContext(ctx context.Context) SubscriptionScheduleBillingModeFlexiblePtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleBillingModeFlexiblePtrOutput) Elem() SubscriptionScheduleBillingModeFlexibleOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleBillingModeFlexible) SubscriptionScheduleBillingModeFlexible {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionScheduleBillingModeFlexible
+		return ret
+	}).(SubscriptionScheduleBillingModeFlexibleOutput)
+}
+
+// Controls how invoices and invoice items display proration amounts and discount amounts.
+func (o SubscriptionScheduleBillingModeFlexiblePtrOutput) ProrationDiscounts() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleBillingModeFlexible) *string {
+		if v == nil {
+			return nil
+		}
+		return v.ProrationDiscounts
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionScheduleCurrentPhase struct {
+	// The end of this phase of the subscription schedule.
+	EndDate *float64 `pulumi:"endDate"`
+	// The start of this phase of the subscription schedule.
+	StartDate *float64 `pulumi:"startDate"`
+}
+
+// SubscriptionScheduleCurrentPhaseInput is an input type that accepts SubscriptionScheduleCurrentPhaseArgs and SubscriptionScheduleCurrentPhaseOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleCurrentPhaseInput` via:
+//
+//	SubscriptionScheduleCurrentPhaseArgs{...}
+type SubscriptionScheduleCurrentPhaseInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleCurrentPhaseOutput() SubscriptionScheduleCurrentPhaseOutput
+	ToSubscriptionScheduleCurrentPhaseOutputWithContext(context.Context) SubscriptionScheduleCurrentPhaseOutput
+}
+
+type SubscriptionScheduleCurrentPhaseArgs struct {
+	// The end of this phase of the subscription schedule.
+	EndDate pulumi.Float64PtrInput `pulumi:"endDate"`
+	// The start of this phase of the subscription schedule.
+	StartDate pulumi.Float64PtrInput `pulumi:"startDate"`
+}
+
+func (SubscriptionScheduleCurrentPhaseArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleCurrentPhase)(nil)).Elem()
+}
+
+func (i SubscriptionScheduleCurrentPhaseArgs) ToSubscriptionScheduleCurrentPhaseOutput() SubscriptionScheduleCurrentPhaseOutput {
+	return i.ToSubscriptionScheduleCurrentPhaseOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleCurrentPhaseArgs) ToSubscriptionScheduleCurrentPhaseOutputWithContext(ctx context.Context) SubscriptionScheduleCurrentPhaseOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleCurrentPhaseOutput)
+}
+
+func (i SubscriptionScheduleCurrentPhaseArgs) ToSubscriptionScheduleCurrentPhasePtrOutput() SubscriptionScheduleCurrentPhasePtrOutput {
+	return i.ToSubscriptionScheduleCurrentPhasePtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleCurrentPhaseArgs) ToSubscriptionScheduleCurrentPhasePtrOutputWithContext(ctx context.Context) SubscriptionScheduleCurrentPhasePtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleCurrentPhaseOutput).ToSubscriptionScheduleCurrentPhasePtrOutputWithContext(ctx)
+}
+
+// SubscriptionScheduleCurrentPhasePtrInput is an input type that accepts SubscriptionScheduleCurrentPhaseArgs, SubscriptionScheduleCurrentPhasePtr and SubscriptionScheduleCurrentPhasePtrOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleCurrentPhasePtrInput` via:
+//
+//	        SubscriptionScheduleCurrentPhaseArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionScheduleCurrentPhasePtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleCurrentPhasePtrOutput() SubscriptionScheduleCurrentPhasePtrOutput
+	ToSubscriptionScheduleCurrentPhasePtrOutputWithContext(context.Context) SubscriptionScheduleCurrentPhasePtrOutput
+}
+
+type subscriptionScheduleCurrentPhasePtrType SubscriptionScheduleCurrentPhaseArgs
+
+func SubscriptionScheduleCurrentPhasePtr(v *SubscriptionScheduleCurrentPhaseArgs) SubscriptionScheduleCurrentPhasePtrInput {
+	return (*subscriptionScheduleCurrentPhasePtrType)(v)
+}
+
+func (*subscriptionScheduleCurrentPhasePtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleCurrentPhase)(nil)).Elem()
+}
+
+func (i *subscriptionScheduleCurrentPhasePtrType) ToSubscriptionScheduleCurrentPhasePtrOutput() SubscriptionScheduleCurrentPhasePtrOutput {
+	return i.ToSubscriptionScheduleCurrentPhasePtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionScheduleCurrentPhasePtrType) ToSubscriptionScheduleCurrentPhasePtrOutputWithContext(ctx context.Context) SubscriptionScheduleCurrentPhasePtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleCurrentPhasePtrOutput)
+}
+
+type SubscriptionScheduleCurrentPhaseOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleCurrentPhaseOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleCurrentPhase)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleCurrentPhaseOutput) ToSubscriptionScheduleCurrentPhaseOutput() SubscriptionScheduleCurrentPhaseOutput {
+	return o
+}
+
+func (o SubscriptionScheduleCurrentPhaseOutput) ToSubscriptionScheduleCurrentPhaseOutputWithContext(ctx context.Context) SubscriptionScheduleCurrentPhaseOutput {
+	return o
+}
+
+func (o SubscriptionScheduleCurrentPhaseOutput) ToSubscriptionScheduleCurrentPhasePtrOutput() SubscriptionScheduleCurrentPhasePtrOutput {
+	return o.ToSubscriptionScheduleCurrentPhasePtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionScheduleCurrentPhaseOutput) ToSubscriptionScheduleCurrentPhasePtrOutputWithContext(ctx context.Context) SubscriptionScheduleCurrentPhasePtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionScheduleCurrentPhase) *SubscriptionScheduleCurrentPhase {
+		return &v
+	}).(SubscriptionScheduleCurrentPhasePtrOutput)
+}
+
+// The end of this phase of the subscription schedule.
+func (o SubscriptionScheduleCurrentPhaseOutput) EndDate() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleCurrentPhase) *float64 { return v.EndDate }).(pulumi.Float64PtrOutput)
+}
+
+// The start of this phase of the subscription schedule.
+func (o SubscriptionScheduleCurrentPhaseOutput) StartDate() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleCurrentPhase) *float64 { return v.StartDate }).(pulumi.Float64PtrOutput)
+}
+
+type SubscriptionScheduleCurrentPhasePtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleCurrentPhasePtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleCurrentPhase)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleCurrentPhasePtrOutput) ToSubscriptionScheduleCurrentPhasePtrOutput() SubscriptionScheduleCurrentPhasePtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleCurrentPhasePtrOutput) ToSubscriptionScheduleCurrentPhasePtrOutputWithContext(ctx context.Context) SubscriptionScheduleCurrentPhasePtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleCurrentPhasePtrOutput) Elem() SubscriptionScheduleCurrentPhaseOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleCurrentPhase) SubscriptionScheduleCurrentPhase {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionScheduleCurrentPhase
+		return ret
+	}).(SubscriptionScheduleCurrentPhaseOutput)
+}
+
+// The end of this phase of the subscription schedule.
+func (o SubscriptionScheduleCurrentPhasePtrOutput) EndDate() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleCurrentPhase) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.EndDate
+	}).(pulumi.Float64PtrOutput)
+}
+
+// The start of this phase of the subscription schedule.
+func (o SubscriptionScheduleCurrentPhasePtrOutput) StartDate() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleCurrentPhase) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.StartDate
+	}).(pulumi.Float64PtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettings struct {
+	// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the application owner's Stripe account during this phase of the schedule.
+	ApplicationFeePercent *float64                                         `pulumi:"applicationFeePercent"`
+	AutomaticTax          *SubscriptionScheduleDefaultSettingsAutomaticTax `pulumi:"automaticTax"`
+	// Possible values are <span pulumi-lang-nodejs="`phaseStart`" pulumi-lang-dotnet="`PhaseStart`" pulumi-lang-go="`phaseStart`" pulumi-lang-python="`phase_start`" pulumi-lang-yaml="`phaseStart`" pulumi-lang-java="`phaseStart`" pulumi-lang-hcl="`phase_start`">`phaseStart`</span> or <span pulumi-lang-nodejs="`automatic`" pulumi-lang-dotnet="`Automatic`" pulumi-lang-go="`automatic`" pulumi-lang-python="`automatic`" pulumi-lang-yaml="`automatic`" pulumi-lang-java="`automatic`" pulumi-lang-hcl="`automatic`">`automatic`</span>. If <span pulumi-lang-nodejs="`phaseStart`" pulumi-lang-dotnet="`PhaseStart`" pulumi-lang-go="`phaseStart`" pulumi-lang-python="`phase_start`" pulumi-lang-yaml="`phaseStart`" pulumi-lang-java="`phaseStart`" pulumi-lang-hcl="`phase_start`">`phaseStart`</span> then billing cycle anchor of the subscription is set to the start of the phase when entering the phase. If <span pulumi-lang-nodejs="`automatic`" pulumi-lang-dotnet="`Automatic`" pulumi-lang-go="`automatic`" pulumi-lang-python="`automatic`" pulumi-lang-yaml="`automatic`" pulumi-lang-java="`automatic`" pulumi-lang-hcl="`automatic`">`automatic`</span> then the billing cycle anchor is automatically modified as needed when entering the phase. For more information, see the billing cycle [documentation](https://docs.stripe.com/billing/subscriptions/billing-cycle).
+	BillingCycleAnchor *string `pulumi:"billingCycleAnchor"`
+	// Define thresholds at which an invoice will be sent, and the subscription advanced to a new billing period
+	BillingThresholds *SubscriptionScheduleDefaultSettingsBillingThresholds `pulumi:"billingThresholds"`
+	// Either <span pulumi-lang-nodejs="`chargeAutomatically`" pulumi-lang-dotnet="`ChargeAutomatically`" pulumi-lang-go="`chargeAutomatically`" pulumi-lang-python="`charge_automatically`" pulumi-lang-yaml="`chargeAutomatically`" pulumi-lang-java="`chargeAutomatically`" pulumi-lang-hcl="`charge_automatically`">`chargeAutomatically`</span>, or <span pulumi-lang-nodejs="`sendInvoice`" pulumi-lang-dotnet="`SendInvoice`" pulumi-lang-go="`sendInvoice`" pulumi-lang-python="`send_invoice`" pulumi-lang-yaml="`sendInvoice`" pulumi-lang-java="`sendInvoice`" pulumi-lang-hcl="`send_invoice`">`sendInvoice`</span>. When charging automatically, Stripe will attempt to pay the underlying subscription at the end of each billing cycle using the default source attached to the customer. When sending an invoice, Stripe will email your customer an invoice with payment instructions and mark the subscription as <span pulumi-lang-nodejs="`active`" pulumi-lang-dotnet="`Active`" pulumi-lang-go="`active`" pulumi-lang-python="`active`" pulumi-lang-yaml="`active`" pulumi-lang-java="`active`" pulumi-lang-hcl="`active`">`active`</span>.
+	CollectionMethod *string `pulumi:"collectionMethod"`
+	// ID of the default payment method for the subscription schedule. If not set, invoices will use the default payment method in the customer's invoice settings.
+	DefaultPaymentMethod *string `pulumi:"defaultPaymentMethod"`
+	// Subscription description, meant to be displayable to the customer. Use this field to optionally store an explanation of the subscription for rendering in Stripe surfaces and certain local payment methods UIs.
+	Description     *string                                             `pulumi:"description"`
+	InvoiceSettings *SubscriptionScheduleDefaultSettingsInvoiceSettings `pulumi:"invoiceSettings"`
+	// The account (if any) the charge was made on behalf of for charges associated with the schedule's subscription. See the Connect documentation for details.
+	OnBehalfOf *string `pulumi:"onBehalfOf"`
+	// The account (if any) the associated subscription's payments will be attributed to for tax reporting, and where funds from each payment will be transferred to for each of the subscription's invoices.
+	TransferData *SubscriptionScheduleDefaultSettingsTransferData `pulumi:"transferData"`
+}
+
+// SubscriptionScheduleDefaultSettingsInput is an input type that accepts SubscriptionScheduleDefaultSettingsArgs and SubscriptionScheduleDefaultSettingsOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsInput` via:
+//
+//	SubscriptionScheduleDefaultSettingsArgs{...}
+type SubscriptionScheduleDefaultSettingsInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsOutput() SubscriptionScheduleDefaultSettingsOutput
+	ToSubscriptionScheduleDefaultSettingsOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsOutput
+}
+
+type SubscriptionScheduleDefaultSettingsArgs struct {
+	// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the application owner's Stripe account during this phase of the schedule.
+	ApplicationFeePercent pulumi.Float64PtrInput                                  `pulumi:"applicationFeePercent"`
+	AutomaticTax          SubscriptionScheduleDefaultSettingsAutomaticTaxPtrInput `pulumi:"automaticTax"`
+	// Possible values are <span pulumi-lang-nodejs="`phaseStart`" pulumi-lang-dotnet="`PhaseStart`" pulumi-lang-go="`phaseStart`" pulumi-lang-python="`phase_start`" pulumi-lang-yaml="`phaseStart`" pulumi-lang-java="`phaseStart`" pulumi-lang-hcl="`phase_start`">`phaseStart`</span> or <span pulumi-lang-nodejs="`automatic`" pulumi-lang-dotnet="`Automatic`" pulumi-lang-go="`automatic`" pulumi-lang-python="`automatic`" pulumi-lang-yaml="`automatic`" pulumi-lang-java="`automatic`" pulumi-lang-hcl="`automatic`">`automatic`</span>. If <span pulumi-lang-nodejs="`phaseStart`" pulumi-lang-dotnet="`PhaseStart`" pulumi-lang-go="`phaseStart`" pulumi-lang-python="`phase_start`" pulumi-lang-yaml="`phaseStart`" pulumi-lang-java="`phaseStart`" pulumi-lang-hcl="`phase_start`">`phaseStart`</span> then billing cycle anchor of the subscription is set to the start of the phase when entering the phase. If <span pulumi-lang-nodejs="`automatic`" pulumi-lang-dotnet="`Automatic`" pulumi-lang-go="`automatic`" pulumi-lang-python="`automatic`" pulumi-lang-yaml="`automatic`" pulumi-lang-java="`automatic`" pulumi-lang-hcl="`automatic`">`automatic`</span> then the billing cycle anchor is automatically modified as needed when entering the phase. For more information, see the billing cycle [documentation](https://docs.stripe.com/billing/subscriptions/billing-cycle).
+	BillingCycleAnchor pulumi.StringPtrInput `pulumi:"billingCycleAnchor"`
+	// Define thresholds at which an invoice will be sent, and the subscription advanced to a new billing period
+	BillingThresholds SubscriptionScheduleDefaultSettingsBillingThresholdsPtrInput `pulumi:"billingThresholds"`
+	// Either <span pulumi-lang-nodejs="`chargeAutomatically`" pulumi-lang-dotnet="`ChargeAutomatically`" pulumi-lang-go="`chargeAutomatically`" pulumi-lang-python="`charge_automatically`" pulumi-lang-yaml="`chargeAutomatically`" pulumi-lang-java="`chargeAutomatically`" pulumi-lang-hcl="`charge_automatically`">`chargeAutomatically`</span>, or <span pulumi-lang-nodejs="`sendInvoice`" pulumi-lang-dotnet="`SendInvoice`" pulumi-lang-go="`sendInvoice`" pulumi-lang-python="`send_invoice`" pulumi-lang-yaml="`sendInvoice`" pulumi-lang-java="`sendInvoice`" pulumi-lang-hcl="`send_invoice`">`sendInvoice`</span>. When charging automatically, Stripe will attempt to pay the underlying subscription at the end of each billing cycle using the default source attached to the customer. When sending an invoice, Stripe will email your customer an invoice with payment instructions and mark the subscription as <span pulumi-lang-nodejs="`active`" pulumi-lang-dotnet="`Active`" pulumi-lang-go="`active`" pulumi-lang-python="`active`" pulumi-lang-yaml="`active`" pulumi-lang-java="`active`" pulumi-lang-hcl="`active`">`active`</span>.
+	CollectionMethod pulumi.StringPtrInput `pulumi:"collectionMethod"`
+	// ID of the default payment method for the subscription schedule. If not set, invoices will use the default payment method in the customer's invoice settings.
+	DefaultPaymentMethod pulumi.StringPtrInput `pulumi:"defaultPaymentMethod"`
+	// Subscription description, meant to be displayable to the customer. Use this field to optionally store an explanation of the subscription for rendering in Stripe surfaces and certain local payment methods UIs.
+	Description     pulumi.StringPtrInput                                      `pulumi:"description"`
+	InvoiceSettings SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrInput `pulumi:"invoiceSettings"`
+	// The account (if any) the charge was made on behalf of for charges associated with the schedule's subscription. See the Connect documentation for details.
+	OnBehalfOf pulumi.StringPtrInput `pulumi:"onBehalfOf"`
+	// The account (if any) the associated subscription's payments will be attributed to for tax reporting, and where funds from each payment will be transferred to for each of the subscription's invoices.
+	TransferData SubscriptionScheduleDefaultSettingsTransferDataPtrInput `pulumi:"transferData"`
+}
+
+func (SubscriptionScheduleDefaultSettingsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettings)(nil)).Elem()
+}
+
+func (i SubscriptionScheduleDefaultSettingsArgs) ToSubscriptionScheduleDefaultSettingsOutput() SubscriptionScheduleDefaultSettingsOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsArgs) ToSubscriptionScheduleDefaultSettingsOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsOutput)
+}
+
+func (i SubscriptionScheduleDefaultSettingsArgs) ToSubscriptionScheduleDefaultSettingsPtrOutput() SubscriptionScheduleDefaultSettingsPtrOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsArgs) ToSubscriptionScheduleDefaultSettingsPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsOutput).ToSubscriptionScheduleDefaultSettingsPtrOutputWithContext(ctx)
+}
+
+// SubscriptionScheduleDefaultSettingsPtrInput is an input type that accepts SubscriptionScheduleDefaultSettingsArgs, SubscriptionScheduleDefaultSettingsPtr and SubscriptionScheduleDefaultSettingsPtrOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsPtrInput` via:
+//
+//	        SubscriptionScheduleDefaultSettingsArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionScheduleDefaultSettingsPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsPtrOutput() SubscriptionScheduleDefaultSettingsPtrOutput
+	ToSubscriptionScheduleDefaultSettingsPtrOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsPtrOutput
+}
+
+type subscriptionScheduleDefaultSettingsPtrType SubscriptionScheduleDefaultSettingsArgs
+
+func SubscriptionScheduleDefaultSettingsPtr(v *SubscriptionScheduleDefaultSettingsArgs) SubscriptionScheduleDefaultSettingsPtrInput {
+	return (*subscriptionScheduleDefaultSettingsPtrType)(v)
+}
+
+func (*subscriptionScheduleDefaultSettingsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleDefaultSettings)(nil)).Elem()
+}
+
+func (i *subscriptionScheduleDefaultSettingsPtrType) ToSubscriptionScheduleDefaultSettingsPtrOutput() SubscriptionScheduleDefaultSettingsPtrOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionScheduleDefaultSettingsPtrType) ToSubscriptionScheduleDefaultSettingsPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettings)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsOutput) ToSubscriptionScheduleDefaultSettingsOutput() SubscriptionScheduleDefaultSettingsOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsOutput) ToSubscriptionScheduleDefaultSettingsOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsOutput) ToSubscriptionScheduleDefaultSettingsPtrOutput() SubscriptionScheduleDefaultSettingsPtrOutput {
+	return o.ToSubscriptionScheduleDefaultSettingsPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionScheduleDefaultSettingsOutput) ToSubscriptionScheduleDefaultSettingsPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionScheduleDefaultSettings) *SubscriptionScheduleDefaultSettings {
+		return &v
+	}).(SubscriptionScheduleDefaultSettingsPtrOutput)
+}
+
+// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the application owner's Stripe account during this phase of the schedule.
+func (o SubscriptionScheduleDefaultSettingsOutput) ApplicationFeePercent() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettings) *float64 { return v.ApplicationFeePercent }).(pulumi.Float64PtrOutput)
+}
+
+func (o SubscriptionScheduleDefaultSettingsOutput) AutomaticTax() SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettings) *SubscriptionScheduleDefaultSettingsAutomaticTax {
+		return v.AutomaticTax
+	}).(SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput)
+}
+
+// Possible values are <span pulumi-lang-nodejs="`phaseStart`" pulumi-lang-dotnet="`PhaseStart`" pulumi-lang-go="`phaseStart`" pulumi-lang-python="`phase_start`" pulumi-lang-yaml="`phaseStart`" pulumi-lang-java="`phaseStart`" pulumi-lang-hcl="`phase_start`">`phaseStart`</span> or <span pulumi-lang-nodejs="`automatic`" pulumi-lang-dotnet="`Automatic`" pulumi-lang-go="`automatic`" pulumi-lang-python="`automatic`" pulumi-lang-yaml="`automatic`" pulumi-lang-java="`automatic`" pulumi-lang-hcl="`automatic`">`automatic`</span>. If <span pulumi-lang-nodejs="`phaseStart`" pulumi-lang-dotnet="`PhaseStart`" pulumi-lang-go="`phaseStart`" pulumi-lang-python="`phase_start`" pulumi-lang-yaml="`phaseStart`" pulumi-lang-java="`phaseStart`" pulumi-lang-hcl="`phase_start`">`phaseStart`</span> then billing cycle anchor of the subscription is set to the start of the phase when entering the phase. If <span pulumi-lang-nodejs="`automatic`" pulumi-lang-dotnet="`Automatic`" pulumi-lang-go="`automatic`" pulumi-lang-python="`automatic`" pulumi-lang-yaml="`automatic`" pulumi-lang-java="`automatic`" pulumi-lang-hcl="`automatic`">`automatic`</span> then the billing cycle anchor is automatically modified as needed when entering the phase. For more information, see the billing cycle [documentation](https://docs.stripe.com/billing/subscriptions/billing-cycle).
+func (o SubscriptionScheduleDefaultSettingsOutput) BillingCycleAnchor() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettings) *string { return v.BillingCycleAnchor }).(pulumi.StringPtrOutput)
+}
+
+// Define thresholds at which an invoice will be sent, and the subscription advanced to a new billing period
+func (o SubscriptionScheduleDefaultSettingsOutput) BillingThresholds() SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettings) *SubscriptionScheduleDefaultSettingsBillingThresholds {
+		return v.BillingThresholds
+	}).(SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput)
+}
+
+// Either <span pulumi-lang-nodejs="`chargeAutomatically`" pulumi-lang-dotnet="`ChargeAutomatically`" pulumi-lang-go="`chargeAutomatically`" pulumi-lang-python="`charge_automatically`" pulumi-lang-yaml="`chargeAutomatically`" pulumi-lang-java="`chargeAutomatically`" pulumi-lang-hcl="`charge_automatically`">`chargeAutomatically`</span>, or <span pulumi-lang-nodejs="`sendInvoice`" pulumi-lang-dotnet="`SendInvoice`" pulumi-lang-go="`sendInvoice`" pulumi-lang-python="`send_invoice`" pulumi-lang-yaml="`sendInvoice`" pulumi-lang-java="`sendInvoice`" pulumi-lang-hcl="`send_invoice`">`sendInvoice`</span>. When charging automatically, Stripe will attempt to pay the underlying subscription at the end of each billing cycle using the default source attached to the customer. When sending an invoice, Stripe will email your customer an invoice with payment instructions and mark the subscription as <span pulumi-lang-nodejs="`active`" pulumi-lang-dotnet="`Active`" pulumi-lang-go="`active`" pulumi-lang-python="`active`" pulumi-lang-yaml="`active`" pulumi-lang-java="`active`" pulumi-lang-hcl="`active`">`active`</span>.
+func (o SubscriptionScheduleDefaultSettingsOutput) CollectionMethod() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettings) *string { return v.CollectionMethod }).(pulumi.StringPtrOutput)
+}
+
+// ID of the default payment method for the subscription schedule. If not set, invoices will use the default payment method in the customer's invoice settings.
+func (o SubscriptionScheduleDefaultSettingsOutput) DefaultPaymentMethod() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettings) *string { return v.DefaultPaymentMethod }).(pulumi.StringPtrOutput)
+}
+
+// Subscription description, meant to be displayable to the customer. Use this field to optionally store an explanation of the subscription for rendering in Stripe surfaces and certain local payment methods UIs.
+func (o SubscriptionScheduleDefaultSettingsOutput) Description() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettings) *string { return v.Description }).(pulumi.StringPtrOutput)
+}
+
+func (o SubscriptionScheduleDefaultSettingsOutput) InvoiceSettings() SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettings) *SubscriptionScheduleDefaultSettingsInvoiceSettings {
+		return v.InvoiceSettings
+	}).(SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput)
+}
+
+// The account (if any) the charge was made on behalf of for charges associated with the schedule's subscription. See the Connect documentation for details.
+func (o SubscriptionScheduleDefaultSettingsOutput) OnBehalfOf() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettings) *string { return v.OnBehalfOf }).(pulumi.StringPtrOutput)
+}
+
+// The account (if any) the associated subscription's payments will be attributed to for tax reporting, and where funds from each payment will be transferred to for each of the subscription's invoices.
+func (o SubscriptionScheduleDefaultSettingsOutput) TransferData() SubscriptionScheduleDefaultSettingsTransferDataPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettings) *SubscriptionScheduleDefaultSettingsTransferData {
+		return v.TransferData
+	}).(SubscriptionScheduleDefaultSettingsTransferDataPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleDefaultSettings)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsPtrOutput) ToSubscriptionScheduleDefaultSettingsPtrOutput() SubscriptionScheduleDefaultSettingsPtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsPtrOutput) ToSubscriptionScheduleDefaultSettingsPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsPtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsPtrOutput) Elem() SubscriptionScheduleDefaultSettingsOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettings) SubscriptionScheduleDefaultSettings {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionScheduleDefaultSettings
+		return ret
+	}).(SubscriptionScheduleDefaultSettingsOutput)
+}
+
+// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the application owner's Stripe account during this phase of the schedule.
+func (o SubscriptionScheduleDefaultSettingsPtrOutput) ApplicationFeePercent() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettings) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.ApplicationFeePercent
+	}).(pulumi.Float64PtrOutput)
+}
+
+func (o SubscriptionScheduleDefaultSettingsPtrOutput) AutomaticTax() SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettings) *SubscriptionScheduleDefaultSettingsAutomaticTax {
+		if v == nil {
+			return nil
+		}
+		return v.AutomaticTax
+	}).(SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput)
+}
+
+// Possible values are <span pulumi-lang-nodejs="`phaseStart`" pulumi-lang-dotnet="`PhaseStart`" pulumi-lang-go="`phaseStart`" pulumi-lang-python="`phase_start`" pulumi-lang-yaml="`phaseStart`" pulumi-lang-java="`phaseStart`" pulumi-lang-hcl="`phase_start`">`phaseStart`</span> or <span pulumi-lang-nodejs="`automatic`" pulumi-lang-dotnet="`Automatic`" pulumi-lang-go="`automatic`" pulumi-lang-python="`automatic`" pulumi-lang-yaml="`automatic`" pulumi-lang-java="`automatic`" pulumi-lang-hcl="`automatic`">`automatic`</span>. If <span pulumi-lang-nodejs="`phaseStart`" pulumi-lang-dotnet="`PhaseStart`" pulumi-lang-go="`phaseStart`" pulumi-lang-python="`phase_start`" pulumi-lang-yaml="`phaseStart`" pulumi-lang-java="`phaseStart`" pulumi-lang-hcl="`phase_start`">`phaseStart`</span> then billing cycle anchor of the subscription is set to the start of the phase when entering the phase. If <span pulumi-lang-nodejs="`automatic`" pulumi-lang-dotnet="`Automatic`" pulumi-lang-go="`automatic`" pulumi-lang-python="`automatic`" pulumi-lang-yaml="`automatic`" pulumi-lang-java="`automatic`" pulumi-lang-hcl="`automatic`">`automatic`</span> then the billing cycle anchor is automatically modified as needed when entering the phase. For more information, see the billing cycle [documentation](https://docs.stripe.com/billing/subscriptions/billing-cycle).
+func (o SubscriptionScheduleDefaultSettingsPtrOutput) BillingCycleAnchor() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettings) *string {
+		if v == nil {
+			return nil
+		}
+		return v.BillingCycleAnchor
+	}).(pulumi.StringPtrOutput)
+}
+
+// Define thresholds at which an invoice will be sent, and the subscription advanced to a new billing period
+func (o SubscriptionScheduleDefaultSettingsPtrOutput) BillingThresholds() SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettings) *SubscriptionScheduleDefaultSettingsBillingThresholds {
+		if v == nil {
+			return nil
+		}
+		return v.BillingThresholds
+	}).(SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput)
+}
+
+// Either <span pulumi-lang-nodejs="`chargeAutomatically`" pulumi-lang-dotnet="`ChargeAutomatically`" pulumi-lang-go="`chargeAutomatically`" pulumi-lang-python="`charge_automatically`" pulumi-lang-yaml="`chargeAutomatically`" pulumi-lang-java="`chargeAutomatically`" pulumi-lang-hcl="`charge_automatically`">`chargeAutomatically`</span>, or <span pulumi-lang-nodejs="`sendInvoice`" pulumi-lang-dotnet="`SendInvoice`" pulumi-lang-go="`sendInvoice`" pulumi-lang-python="`send_invoice`" pulumi-lang-yaml="`sendInvoice`" pulumi-lang-java="`sendInvoice`" pulumi-lang-hcl="`send_invoice`">`sendInvoice`</span>. When charging automatically, Stripe will attempt to pay the underlying subscription at the end of each billing cycle using the default source attached to the customer. When sending an invoice, Stripe will email your customer an invoice with payment instructions and mark the subscription as <span pulumi-lang-nodejs="`active`" pulumi-lang-dotnet="`Active`" pulumi-lang-go="`active`" pulumi-lang-python="`active`" pulumi-lang-yaml="`active`" pulumi-lang-java="`active`" pulumi-lang-hcl="`active`">`active`</span>.
+func (o SubscriptionScheduleDefaultSettingsPtrOutput) CollectionMethod() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettings) *string {
+		if v == nil {
+			return nil
+		}
+		return v.CollectionMethod
+	}).(pulumi.StringPtrOutput)
+}
+
+// ID of the default payment method for the subscription schedule. If not set, invoices will use the default payment method in the customer's invoice settings.
+func (o SubscriptionScheduleDefaultSettingsPtrOutput) DefaultPaymentMethod() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettings) *string {
+		if v == nil {
+			return nil
+		}
+		return v.DefaultPaymentMethod
+	}).(pulumi.StringPtrOutput)
+}
+
+// Subscription description, meant to be displayable to the customer. Use this field to optionally store an explanation of the subscription for rendering in Stripe surfaces and certain local payment methods UIs.
+func (o SubscriptionScheduleDefaultSettingsPtrOutput) Description() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettings) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Description
+	}).(pulumi.StringPtrOutput)
+}
+
+func (o SubscriptionScheduleDefaultSettingsPtrOutput) InvoiceSettings() SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettings) *SubscriptionScheduleDefaultSettingsInvoiceSettings {
+		if v == nil {
+			return nil
+		}
+		return v.InvoiceSettings
+	}).(SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput)
+}
+
+// The account (if any) the charge was made on behalf of for charges associated with the schedule's subscription. See the Connect documentation for details.
+func (o SubscriptionScheduleDefaultSettingsPtrOutput) OnBehalfOf() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettings) *string {
+		if v == nil {
+			return nil
+		}
+		return v.OnBehalfOf
+	}).(pulumi.StringPtrOutput)
+}
+
+// The account (if any) the associated subscription's payments will be attributed to for tax reporting, and where funds from each payment will be transferred to for each of the subscription's invoices.
+func (o SubscriptionScheduleDefaultSettingsPtrOutput) TransferData() SubscriptionScheduleDefaultSettingsTransferDataPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettings) *SubscriptionScheduleDefaultSettingsTransferData {
+		if v == nil {
+			return nil
+		}
+		return v.TransferData
+	}).(SubscriptionScheduleDefaultSettingsTransferDataPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsAutomaticTax struct {
+	// If Stripe disabled automatic tax, this enum describes why.
+	DisabledReason *string `pulumi:"disabledReason"`
+	// Whether Stripe automatically computes tax on invoices created during this phase.
+	Enabled bool `pulumi:"enabled"`
+	// The account that's liable for tax. If set, the business address and tax registrations required to perform the tax calculation are loaded from this account. The tax transaction is returned in the report of the connected account.
+	Liability *SubscriptionScheduleDefaultSettingsAutomaticTaxLiability `pulumi:"liability"`
+}
+
+// SubscriptionScheduleDefaultSettingsAutomaticTaxInput is an input type that accepts SubscriptionScheduleDefaultSettingsAutomaticTaxArgs and SubscriptionScheduleDefaultSettingsAutomaticTaxOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsAutomaticTaxInput` via:
+//
+//	SubscriptionScheduleDefaultSettingsAutomaticTaxArgs{...}
+type SubscriptionScheduleDefaultSettingsAutomaticTaxInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsAutomaticTaxOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxOutput
+	ToSubscriptionScheduleDefaultSettingsAutomaticTaxOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxOutput
+}
+
+type SubscriptionScheduleDefaultSettingsAutomaticTaxArgs struct {
+	// If Stripe disabled automatic tax, this enum describes why.
+	DisabledReason pulumi.StringPtrInput `pulumi:"disabledReason"`
+	// Whether Stripe automatically computes tax on invoices created during this phase.
+	Enabled pulumi.BoolInput `pulumi:"enabled"`
+	// The account that's liable for tax. If set, the business address and tax registrations required to perform the tax calculation are loaded from this account. The tax transaction is returned in the report of the connected account.
+	Liability SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrInput `pulumi:"liability"`
+}
+
+func (SubscriptionScheduleDefaultSettingsAutomaticTaxArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettingsAutomaticTax)(nil)).Elem()
+}
+
+func (i SubscriptionScheduleDefaultSettingsAutomaticTaxArgs) ToSubscriptionScheduleDefaultSettingsAutomaticTaxOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsAutomaticTaxOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsAutomaticTaxArgs) ToSubscriptionScheduleDefaultSettingsAutomaticTaxOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsAutomaticTaxOutput)
+}
+
+func (i SubscriptionScheduleDefaultSettingsAutomaticTaxArgs) ToSubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsAutomaticTaxArgs) ToSubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsAutomaticTaxOutput).ToSubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutputWithContext(ctx)
+}
+
+// SubscriptionScheduleDefaultSettingsAutomaticTaxPtrInput is an input type that accepts SubscriptionScheduleDefaultSettingsAutomaticTaxArgs, SubscriptionScheduleDefaultSettingsAutomaticTaxPtr and SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsAutomaticTaxPtrInput` via:
+//
+//	        SubscriptionScheduleDefaultSettingsAutomaticTaxArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionScheduleDefaultSettingsAutomaticTaxPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput
+	ToSubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput
+}
+
+type subscriptionScheduleDefaultSettingsAutomaticTaxPtrType SubscriptionScheduleDefaultSettingsAutomaticTaxArgs
+
+func SubscriptionScheduleDefaultSettingsAutomaticTaxPtr(v *SubscriptionScheduleDefaultSettingsAutomaticTaxArgs) SubscriptionScheduleDefaultSettingsAutomaticTaxPtrInput {
+	return (*subscriptionScheduleDefaultSettingsAutomaticTaxPtrType)(v)
+}
+
+func (*subscriptionScheduleDefaultSettingsAutomaticTaxPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleDefaultSettingsAutomaticTax)(nil)).Elem()
+}
+
+func (i *subscriptionScheduleDefaultSettingsAutomaticTaxPtrType) ToSubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionScheduleDefaultSettingsAutomaticTaxPtrType) ToSubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsAutomaticTaxOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsAutomaticTaxOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettingsAutomaticTax)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxOutput) ToSubscriptionScheduleDefaultSettingsAutomaticTaxOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxOutput) ToSubscriptionScheduleDefaultSettingsAutomaticTaxOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxOutput) ToSubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput {
+	return o.ToSubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxOutput) ToSubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionScheduleDefaultSettingsAutomaticTax) *SubscriptionScheduleDefaultSettingsAutomaticTax {
+		return &v
+	}).(SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput)
+}
+
+// If Stripe disabled automatic tax, this enum describes why.
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxOutput) DisabledReason() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsAutomaticTax) *string { return v.DisabledReason }).(pulumi.StringPtrOutput)
+}
+
+// Whether Stripe automatically computes tax on invoices created during this phase.
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxOutput) Enabled() pulumi.BoolOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsAutomaticTax) bool { return v.Enabled }).(pulumi.BoolOutput)
+}
+
+// The account that's liable for tax. If set, the business address and tax registrations required to perform the tax calculation are loaded from this account. The tax transaction is returned in the report of the connected account.
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxOutput) Liability() SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsAutomaticTax) *SubscriptionScheduleDefaultSettingsAutomaticTaxLiability {
+		return v.Liability
+	}).(SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleDefaultSettingsAutomaticTax)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput) ToSubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput) ToSubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput) Elem() SubscriptionScheduleDefaultSettingsAutomaticTaxOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsAutomaticTax) SubscriptionScheduleDefaultSettingsAutomaticTax {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionScheduleDefaultSettingsAutomaticTax
+		return ret
+	}).(SubscriptionScheduleDefaultSettingsAutomaticTaxOutput)
+}
+
+// If Stripe disabled automatic tax, this enum describes why.
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput) DisabledReason() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsAutomaticTax) *string {
+		if v == nil {
+			return nil
+		}
+		return v.DisabledReason
+	}).(pulumi.StringPtrOutput)
+}
+
+// Whether Stripe automatically computes tax on invoices created during this phase.
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput) Enabled() pulumi.BoolPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsAutomaticTax) *bool {
+		if v == nil {
+			return nil
+		}
+		return &v.Enabled
+	}).(pulumi.BoolPtrOutput)
+}
+
+// The account that's liable for tax. If set, the business address and tax registrations required to perform the tax calculation are loaded from this account. The tax transaction is returned in the report of the connected account.
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput) Liability() SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsAutomaticTax) *SubscriptionScheduleDefaultSettingsAutomaticTaxLiability {
+		if v == nil {
+			return nil
+		}
+		return v.Liability
+	}).(SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsAutomaticTaxLiability struct {
+	// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+	Account *string `pulumi:"account"`
+	// Type of the account referenced.
+	Type string `pulumi:"type"`
+}
+
+// SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityInput is an input type that accepts SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityArgs and SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityInput` via:
+//
+//	SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityArgs{...}
+type SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput
+	ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput
+}
+
+type SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityArgs struct {
+	// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+	Account pulumi.StringPtrInput `pulumi:"account"`
+	// Type of the account referenced.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettingsAutomaticTaxLiability)(nil)).Elem()
+}
+
+func (i SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityArgs) ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityArgs) ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput)
+}
+
+func (i SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityArgs) ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityArgs) ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput).ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutputWithContext(ctx)
+}
+
+// SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrInput is an input type that accepts SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityArgs, SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtr and SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrInput` via:
+//
+//	        SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput
+	ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput
+}
+
+type subscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrType SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityArgs
+
+func SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtr(v *SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityArgs) SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrInput {
+	return (*subscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrType)(v)
+}
+
+func (*subscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleDefaultSettingsAutomaticTaxLiability)(nil)).Elem()
+}
+
+func (i *subscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrType) ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrType) ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettingsAutomaticTaxLiability)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput) ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput) ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput) ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput {
+	return o.ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput) ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionScheduleDefaultSettingsAutomaticTaxLiability) *SubscriptionScheduleDefaultSettingsAutomaticTaxLiability {
+		return &v
+	}).(SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput)
+}
+
+// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput) Account() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsAutomaticTaxLiability) *string { return v.Account }).(pulumi.StringPtrOutput)
+}
+
+// Type of the account referenced.
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsAutomaticTaxLiability) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleDefaultSettingsAutomaticTaxLiability)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput) ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput() SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput) ToSubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput) Elem() SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsAutomaticTaxLiability) SubscriptionScheduleDefaultSettingsAutomaticTaxLiability {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionScheduleDefaultSettingsAutomaticTaxLiability
+		return ret
+	}).(SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput)
+}
+
+// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput) Account() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsAutomaticTaxLiability) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Account
+	}).(pulumi.StringPtrOutput)
+}
+
+// Type of the account referenced.
+func (o SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsAutomaticTaxLiability) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsBillingThresholds struct {
+	// Monetary threshold that triggers the subscription to create an invoice
+	AmountGte *float64 `pulumi:"amountGte"`
+	// Indicates if the <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> should be reset when a threshold is reached. If true, <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> will be updated to the date/time the threshold was last reached; otherwise, the value will remain unchanged. This value may not be <span pulumi-lang-nodejs="`true`" pulumi-lang-dotnet="`True`" pulumi-lang-go="`true`" pulumi-lang-python="`true`" pulumi-lang-yaml="`true`" pulumi-lang-java="`true`" pulumi-lang-hcl="`true`">`true`</span> if the subscription contains items with plans that have `aggregate_usage=last_ever`.
+	ResetBillingCycleAnchor *bool `pulumi:"resetBillingCycleAnchor"`
+}
+
+// SubscriptionScheduleDefaultSettingsBillingThresholdsInput is an input type that accepts SubscriptionScheduleDefaultSettingsBillingThresholdsArgs and SubscriptionScheduleDefaultSettingsBillingThresholdsOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsBillingThresholdsInput` via:
+//
+//	SubscriptionScheduleDefaultSettingsBillingThresholdsArgs{...}
+type SubscriptionScheduleDefaultSettingsBillingThresholdsInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsBillingThresholdsOutput() SubscriptionScheduleDefaultSettingsBillingThresholdsOutput
+	ToSubscriptionScheduleDefaultSettingsBillingThresholdsOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsBillingThresholdsOutput
+}
+
+type SubscriptionScheduleDefaultSettingsBillingThresholdsArgs struct {
+	// Monetary threshold that triggers the subscription to create an invoice
+	AmountGte pulumi.Float64PtrInput `pulumi:"amountGte"`
+	// Indicates if the <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> should be reset when a threshold is reached. If true, <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> will be updated to the date/time the threshold was last reached; otherwise, the value will remain unchanged. This value may not be <span pulumi-lang-nodejs="`true`" pulumi-lang-dotnet="`True`" pulumi-lang-go="`true`" pulumi-lang-python="`true`" pulumi-lang-yaml="`true`" pulumi-lang-java="`true`" pulumi-lang-hcl="`true`">`true`</span> if the subscription contains items with plans that have `aggregate_usage=last_ever`.
+	ResetBillingCycleAnchor pulumi.BoolPtrInput `pulumi:"resetBillingCycleAnchor"`
+}
+
+func (SubscriptionScheduleDefaultSettingsBillingThresholdsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettingsBillingThresholds)(nil)).Elem()
+}
+
+func (i SubscriptionScheduleDefaultSettingsBillingThresholdsArgs) ToSubscriptionScheduleDefaultSettingsBillingThresholdsOutput() SubscriptionScheduleDefaultSettingsBillingThresholdsOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsBillingThresholdsOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsBillingThresholdsArgs) ToSubscriptionScheduleDefaultSettingsBillingThresholdsOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsBillingThresholdsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsBillingThresholdsOutput)
+}
+
+func (i SubscriptionScheduleDefaultSettingsBillingThresholdsArgs) ToSubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput() SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsBillingThresholdsArgs) ToSubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsBillingThresholdsOutput).ToSubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutputWithContext(ctx)
+}
+
+// SubscriptionScheduleDefaultSettingsBillingThresholdsPtrInput is an input type that accepts SubscriptionScheduleDefaultSettingsBillingThresholdsArgs, SubscriptionScheduleDefaultSettingsBillingThresholdsPtr and SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsBillingThresholdsPtrInput` via:
+//
+//	        SubscriptionScheduleDefaultSettingsBillingThresholdsArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionScheduleDefaultSettingsBillingThresholdsPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput() SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput
+	ToSubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput
+}
+
+type subscriptionScheduleDefaultSettingsBillingThresholdsPtrType SubscriptionScheduleDefaultSettingsBillingThresholdsArgs
+
+func SubscriptionScheduleDefaultSettingsBillingThresholdsPtr(v *SubscriptionScheduleDefaultSettingsBillingThresholdsArgs) SubscriptionScheduleDefaultSettingsBillingThresholdsPtrInput {
+	return (*subscriptionScheduleDefaultSettingsBillingThresholdsPtrType)(v)
+}
+
+func (*subscriptionScheduleDefaultSettingsBillingThresholdsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleDefaultSettingsBillingThresholds)(nil)).Elem()
+}
+
+func (i *subscriptionScheduleDefaultSettingsBillingThresholdsPtrType) ToSubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput() SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionScheduleDefaultSettingsBillingThresholdsPtrType) ToSubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsBillingThresholdsOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsBillingThresholdsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettingsBillingThresholds)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsBillingThresholdsOutput) ToSubscriptionScheduleDefaultSettingsBillingThresholdsOutput() SubscriptionScheduleDefaultSettingsBillingThresholdsOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsBillingThresholdsOutput) ToSubscriptionScheduleDefaultSettingsBillingThresholdsOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsBillingThresholdsOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsBillingThresholdsOutput) ToSubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput() SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput {
+	return o.ToSubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionScheduleDefaultSettingsBillingThresholdsOutput) ToSubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionScheduleDefaultSettingsBillingThresholds) *SubscriptionScheduleDefaultSettingsBillingThresholds {
+		return &v
+	}).(SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput)
+}
+
+// Monetary threshold that triggers the subscription to create an invoice
+func (o SubscriptionScheduleDefaultSettingsBillingThresholdsOutput) AmountGte() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsBillingThresholds) *float64 { return v.AmountGte }).(pulumi.Float64PtrOutput)
+}
+
+// Indicates if the <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> should be reset when a threshold is reached. If true, <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> will be updated to the date/time the threshold was last reached; otherwise, the value will remain unchanged. This value may not be <span pulumi-lang-nodejs="`true`" pulumi-lang-dotnet="`True`" pulumi-lang-go="`true`" pulumi-lang-python="`true`" pulumi-lang-yaml="`true`" pulumi-lang-java="`true`" pulumi-lang-hcl="`true`">`true`</span> if the subscription contains items with plans that have `aggregate_usage=last_ever`.
+func (o SubscriptionScheduleDefaultSettingsBillingThresholdsOutput) ResetBillingCycleAnchor() pulumi.BoolPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsBillingThresholds) *bool { return v.ResetBillingCycleAnchor }).(pulumi.BoolPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleDefaultSettingsBillingThresholds)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput) ToSubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput() SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput) ToSubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput) Elem() SubscriptionScheduleDefaultSettingsBillingThresholdsOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsBillingThresholds) SubscriptionScheduleDefaultSettingsBillingThresholds {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionScheduleDefaultSettingsBillingThresholds
+		return ret
+	}).(SubscriptionScheduleDefaultSettingsBillingThresholdsOutput)
+}
+
+// Monetary threshold that triggers the subscription to create an invoice
+func (o SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput) AmountGte() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsBillingThresholds) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.AmountGte
+	}).(pulumi.Float64PtrOutput)
+}
+
+// Indicates if the <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> should be reset when a threshold is reached. If true, <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> will be updated to the date/time the threshold was last reached; otherwise, the value will remain unchanged. This value may not be <span pulumi-lang-nodejs="`true`" pulumi-lang-dotnet="`True`" pulumi-lang-go="`true`" pulumi-lang-python="`true`" pulumi-lang-yaml="`true`" pulumi-lang-java="`true`" pulumi-lang-hcl="`true`">`true`</span> if the subscription contains items with plans that have `aggregate_usage=last_ever`.
+func (o SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput) ResetBillingCycleAnchor() pulumi.BoolPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsBillingThresholds) *bool {
+		if v == nil {
+			return nil
+		}
+		return v.ResetBillingCycleAnchor
+	}).(pulumi.BoolPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsInvoiceSettings struct {
+	// The account tax IDs associated with the subscription schedule. Will be set on invoices generated by the subscription schedule.
+	AccountTaxIds []string `pulumi:"accountTaxIds"`
+	// A list of up to 4 custom fields to be displayed on the invoice.
+	CustomFields []SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomField `pulumi:"customFields"`
+	// Number of days within which a customer must pay invoices generated by this subscription schedule. This value will be <span pulumi-lang-nodejs="`null`" pulumi-lang-dotnet="`Null`" pulumi-lang-go="`null`" pulumi-lang-python="`null`" pulumi-lang-yaml="`null`" pulumi-lang-java="`null`" pulumi-lang-hcl="`null`">`null`</span> for subscription schedules where `billing=charge_automatically`.
+	DaysUntilDue *float64 `pulumi:"daysUntilDue"`
+	// An arbitrary string attached to the object. Often useful for displaying to users.
+	Description *string `pulumi:"description"`
+	// Footer to be displayed on the invoice.
+	Footer *string                                                   `pulumi:"footer"`
+	Issuer *SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer `pulumi:"issuer"`
+}
+
+// SubscriptionScheduleDefaultSettingsInvoiceSettingsInput is an input type that accepts SubscriptionScheduleDefaultSettingsInvoiceSettingsArgs and SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsInvoiceSettingsInput` via:
+//
+//	SubscriptionScheduleDefaultSettingsInvoiceSettingsArgs{...}
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsInvoiceSettingsOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput
+	ToSubscriptionScheduleDefaultSettingsInvoiceSettingsOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput
+}
+
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsArgs struct {
+	// The account tax IDs associated with the subscription schedule. Will be set on invoices generated by the subscription schedule.
+	AccountTaxIds pulumi.StringArrayInput `pulumi:"accountTaxIds"`
+	// A list of up to 4 custom fields to be displayed on the invoice.
+	CustomFields SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayInput `pulumi:"customFields"`
+	// Number of days within which a customer must pay invoices generated by this subscription schedule. This value will be <span pulumi-lang-nodejs="`null`" pulumi-lang-dotnet="`Null`" pulumi-lang-go="`null`" pulumi-lang-python="`null`" pulumi-lang-yaml="`null`" pulumi-lang-java="`null`" pulumi-lang-hcl="`null`">`null`</span> for subscription schedules where `billing=charge_automatically`.
+	DaysUntilDue pulumi.Float64PtrInput `pulumi:"daysUntilDue"`
+	// An arbitrary string attached to the object. Often useful for displaying to users.
+	Description pulumi.StringPtrInput `pulumi:"description"`
+	// Footer to be displayed on the invoice.
+	Footer pulumi.StringPtrInput                                            `pulumi:"footer"`
+	Issuer SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrInput `pulumi:"issuer"`
+}
+
+func (SubscriptionScheduleDefaultSettingsInvoiceSettingsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettingsInvoiceSettings)(nil)).Elem()
+}
+
+func (i SubscriptionScheduleDefaultSettingsInvoiceSettingsArgs) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsInvoiceSettingsOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsInvoiceSettingsArgs) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput)
+}
+
+func (i SubscriptionScheduleDefaultSettingsInvoiceSettingsArgs) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsInvoiceSettingsArgs) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput).ToSubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutputWithContext(ctx)
+}
+
+// SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrInput is an input type that accepts SubscriptionScheduleDefaultSettingsInvoiceSettingsArgs, SubscriptionScheduleDefaultSettingsInvoiceSettingsPtr and SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrInput` via:
+//
+//	        SubscriptionScheduleDefaultSettingsInvoiceSettingsArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput
+	ToSubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput
+}
+
+type subscriptionScheduleDefaultSettingsInvoiceSettingsPtrType SubscriptionScheduleDefaultSettingsInvoiceSettingsArgs
+
+func SubscriptionScheduleDefaultSettingsInvoiceSettingsPtr(v *SubscriptionScheduleDefaultSettingsInvoiceSettingsArgs) SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrInput {
+	return (*subscriptionScheduleDefaultSettingsInvoiceSettingsPtrType)(v)
+}
+
+func (*subscriptionScheduleDefaultSettingsInvoiceSettingsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleDefaultSettingsInvoiceSettings)(nil)).Elem()
+}
+
+func (i *subscriptionScheduleDefaultSettingsInvoiceSettingsPtrType) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionScheduleDefaultSettingsInvoiceSettingsPtrType) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettingsInvoiceSettings)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput {
+	return o.ToSubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionScheduleDefaultSettingsInvoiceSettings) *SubscriptionScheduleDefaultSettingsInvoiceSettings {
+		return &v
+	}).(SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput)
+}
+
+// The account tax IDs associated with the subscription schedule. Will be set on invoices generated by the subscription schedule.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput) AccountTaxIds() pulumi.StringArrayOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsInvoiceSettings) []string { return v.AccountTaxIds }).(pulumi.StringArrayOutput)
+}
+
+// A list of up to 4 custom fields to be displayed on the invoice.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput) CustomFields() SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsInvoiceSettings) []SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomField {
+		return v.CustomFields
+	}).(SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput)
+}
+
+// Number of days within which a customer must pay invoices generated by this subscription schedule. This value will be <span pulumi-lang-nodejs="`null`" pulumi-lang-dotnet="`Null`" pulumi-lang-go="`null`" pulumi-lang-python="`null`" pulumi-lang-yaml="`null`" pulumi-lang-java="`null`" pulumi-lang-hcl="`null`">`null`</span> for subscription schedules where `billing=charge_automatically`.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput) DaysUntilDue() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsInvoiceSettings) *float64 { return v.DaysUntilDue }).(pulumi.Float64PtrOutput)
+}
+
+// An arbitrary string attached to the object. Often useful for displaying to users.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput) Description() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsInvoiceSettings) *string { return v.Description }).(pulumi.StringPtrOutput)
+}
+
+// Footer to be displayed on the invoice.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput) Footer() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsInvoiceSettings) *string { return v.Footer }).(pulumi.StringPtrOutput)
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput) Issuer() SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsInvoiceSettings) *SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer {
+		return v.Issuer
+	}).(SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleDefaultSettingsInvoiceSettings)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput) Elem() SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsInvoiceSettings) SubscriptionScheduleDefaultSettingsInvoiceSettings {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionScheduleDefaultSettingsInvoiceSettings
+		return ret
+	}).(SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput)
+}
+
+// The account tax IDs associated with the subscription schedule. Will be set on invoices generated by the subscription schedule.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput) AccountTaxIds() pulumi.StringArrayOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsInvoiceSettings) []string {
+		if v == nil {
+			return nil
+		}
+		return v.AccountTaxIds
+	}).(pulumi.StringArrayOutput)
+}
+
+// A list of up to 4 custom fields to be displayed on the invoice.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput) CustomFields() SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsInvoiceSettings) []SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomField {
+		if v == nil {
+			return nil
+		}
+		return v.CustomFields
+	}).(SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput)
+}
+
+// Number of days within which a customer must pay invoices generated by this subscription schedule. This value will be <span pulumi-lang-nodejs="`null`" pulumi-lang-dotnet="`Null`" pulumi-lang-go="`null`" pulumi-lang-python="`null`" pulumi-lang-yaml="`null`" pulumi-lang-java="`null`" pulumi-lang-hcl="`null`">`null`</span> for subscription schedules where `billing=charge_automatically`.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput) DaysUntilDue() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsInvoiceSettings) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.DaysUntilDue
+	}).(pulumi.Float64PtrOutput)
+}
+
+// An arbitrary string attached to the object. Often useful for displaying to users.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput) Description() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsInvoiceSettings) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Description
+	}).(pulumi.StringPtrOutput)
+}
+
+// Footer to be displayed on the invoice.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput) Footer() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsInvoiceSettings) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Footer
+	}).(pulumi.StringPtrOutput)
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput) Issuer() SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsInvoiceSettings) *SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer {
+		if v == nil {
+			return nil
+		}
+		return v.Issuer
+	}).(SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomField struct {
+	// The name of the custom field.
+	Name string `pulumi:"name"`
+	// The value of the custom field.
+	Value string `pulumi:"value"`
+}
+
+// SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldInput is an input type that accepts SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArgs and SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldInput` via:
+//
+//	SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArgs{...}
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput
+	ToSubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput
+}
+
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArgs struct {
+	// The name of the custom field.
+	Name pulumi.StringInput `pulumi:"name"`
+	// The value of the custom field.
+	Value pulumi.StringInput `pulumi:"value"`
+}
+
+func (SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomField)(nil)).Elem()
+}
+
+func (i SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArgs) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArgs) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput)
+}
+
+// SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayInput is an input type that accepts SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArray and SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayInput` via:
+//
+//	SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArray{ SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArgs{...} }
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput
+	ToSubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput
+}
+
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArray []SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldInput
+
+func (SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomField)(nil)).Elem()
+}
+
+func (i SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArray) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArray) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomField)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput {
+	return o
+}
+
+// The name of the custom field.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput) Name() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomField) string { return v.Name }).(pulumi.StringOutput)
+}
+
+// The value of the custom field.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput) Value() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomField) string { return v.Value }).(pulumi.StringOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomField)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput) Index(i pulumi.IntInput) SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomField {
+		return vs[0].([]SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomField)[vs[1].(int)]
+	}).(SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer struct {
+	// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+	Account *string `pulumi:"account"`
+	// Type of the account referenced.
+	Type string `pulumi:"type"`
+}
+
+// SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerInput is an input type that accepts SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerArgs and SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerInput` via:
+//
+//	SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerArgs{...}
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput
+	ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput
+}
+
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerArgs struct {
+	// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+	Account pulumi.StringPtrInput `pulumi:"account"`
+	// Type of the account referenced.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer)(nil)).Elem()
+}
+
+func (i SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerArgs) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerArgs) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput)
+}
+
+func (i SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerArgs) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerArgs) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput).ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutputWithContext(ctx)
+}
+
+// SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrInput is an input type that accepts SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerArgs, SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtr and SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrInput` via:
+//
+//	        SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput
+	ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput
+}
+
+type subscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrType SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerArgs
+
+func SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtr(v *SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerArgs) SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrInput {
+	return (*subscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrType)(v)
+}
+
+func (*subscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer)(nil)).Elem()
+}
+
+func (i *subscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrType) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrType) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput {
+	return o.ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer) *SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer {
+		return &v
+	}).(SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput)
+}
+
+// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput) Account() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer) *string { return v.Account }).(pulumi.StringPtrOutput)
+}
+
+// Type of the account referenced.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput() SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput) ToSubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput) Elem() SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer) SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer
+		return ret
+	}).(SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput)
+}
+
+// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput) Account() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Account
+	}).(pulumi.StringPtrOutput)
+}
+
+// Type of the account referenced.
+func (o SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuer) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsTransferData struct {
+	// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the destination account. By default, the entire amount is transferred to the destination.
+	AmountPercent *float64 `pulumi:"amountPercent"`
+	// The account where funds from the payment will be transferred to upon payment success.
+	Destination string `pulumi:"destination"`
+}
+
+// SubscriptionScheduleDefaultSettingsTransferDataInput is an input type that accepts SubscriptionScheduleDefaultSettingsTransferDataArgs and SubscriptionScheduleDefaultSettingsTransferDataOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsTransferDataInput` via:
+//
+//	SubscriptionScheduleDefaultSettingsTransferDataArgs{...}
+type SubscriptionScheduleDefaultSettingsTransferDataInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsTransferDataOutput() SubscriptionScheduleDefaultSettingsTransferDataOutput
+	ToSubscriptionScheduleDefaultSettingsTransferDataOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsTransferDataOutput
+}
+
+type SubscriptionScheduleDefaultSettingsTransferDataArgs struct {
+	// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the destination account. By default, the entire amount is transferred to the destination.
+	AmountPercent pulumi.Float64PtrInput `pulumi:"amountPercent"`
+	// The account where funds from the payment will be transferred to upon payment success.
+	Destination pulumi.StringInput `pulumi:"destination"`
+}
+
+func (SubscriptionScheduleDefaultSettingsTransferDataArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettingsTransferData)(nil)).Elem()
+}
+
+func (i SubscriptionScheduleDefaultSettingsTransferDataArgs) ToSubscriptionScheduleDefaultSettingsTransferDataOutput() SubscriptionScheduleDefaultSettingsTransferDataOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsTransferDataOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsTransferDataArgs) ToSubscriptionScheduleDefaultSettingsTransferDataOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsTransferDataOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsTransferDataOutput)
+}
+
+func (i SubscriptionScheduleDefaultSettingsTransferDataArgs) ToSubscriptionScheduleDefaultSettingsTransferDataPtrOutput() SubscriptionScheduleDefaultSettingsTransferDataPtrOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsTransferDataPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionScheduleDefaultSettingsTransferDataArgs) ToSubscriptionScheduleDefaultSettingsTransferDataPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsTransferDataPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsTransferDataOutput).ToSubscriptionScheduleDefaultSettingsTransferDataPtrOutputWithContext(ctx)
+}
+
+// SubscriptionScheduleDefaultSettingsTransferDataPtrInput is an input type that accepts SubscriptionScheduleDefaultSettingsTransferDataArgs, SubscriptionScheduleDefaultSettingsTransferDataPtr and SubscriptionScheduleDefaultSettingsTransferDataPtrOutput values.
+// You can construct a concrete instance of `SubscriptionScheduleDefaultSettingsTransferDataPtrInput` via:
+//
+//	        SubscriptionScheduleDefaultSettingsTransferDataArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionScheduleDefaultSettingsTransferDataPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionScheduleDefaultSettingsTransferDataPtrOutput() SubscriptionScheduleDefaultSettingsTransferDataPtrOutput
+	ToSubscriptionScheduleDefaultSettingsTransferDataPtrOutputWithContext(context.Context) SubscriptionScheduleDefaultSettingsTransferDataPtrOutput
+}
+
+type subscriptionScheduleDefaultSettingsTransferDataPtrType SubscriptionScheduleDefaultSettingsTransferDataArgs
+
+func SubscriptionScheduleDefaultSettingsTransferDataPtr(v *SubscriptionScheduleDefaultSettingsTransferDataArgs) SubscriptionScheduleDefaultSettingsTransferDataPtrInput {
+	return (*subscriptionScheduleDefaultSettingsTransferDataPtrType)(v)
+}
+
+func (*subscriptionScheduleDefaultSettingsTransferDataPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleDefaultSettingsTransferData)(nil)).Elem()
+}
+
+func (i *subscriptionScheduleDefaultSettingsTransferDataPtrType) ToSubscriptionScheduleDefaultSettingsTransferDataPtrOutput() SubscriptionScheduleDefaultSettingsTransferDataPtrOutput {
+	return i.ToSubscriptionScheduleDefaultSettingsTransferDataPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionScheduleDefaultSettingsTransferDataPtrType) ToSubscriptionScheduleDefaultSettingsTransferDataPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsTransferDataPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionScheduleDefaultSettingsTransferDataPtrOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsTransferDataOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsTransferDataOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionScheduleDefaultSettingsTransferData)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsTransferDataOutput) ToSubscriptionScheduleDefaultSettingsTransferDataOutput() SubscriptionScheduleDefaultSettingsTransferDataOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsTransferDataOutput) ToSubscriptionScheduleDefaultSettingsTransferDataOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsTransferDataOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsTransferDataOutput) ToSubscriptionScheduleDefaultSettingsTransferDataPtrOutput() SubscriptionScheduleDefaultSettingsTransferDataPtrOutput {
+	return o.ToSubscriptionScheduleDefaultSettingsTransferDataPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionScheduleDefaultSettingsTransferDataOutput) ToSubscriptionScheduleDefaultSettingsTransferDataPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsTransferDataPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionScheduleDefaultSettingsTransferData) *SubscriptionScheduleDefaultSettingsTransferData {
+		return &v
+	}).(SubscriptionScheduleDefaultSettingsTransferDataPtrOutput)
+}
+
+// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the destination account. By default, the entire amount is transferred to the destination.
+func (o SubscriptionScheduleDefaultSettingsTransferDataOutput) AmountPercent() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsTransferData) *float64 { return v.AmountPercent }).(pulumi.Float64PtrOutput)
+}
+
+// The account where funds from the payment will be transferred to upon payment success.
+func (o SubscriptionScheduleDefaultSettingsTransferDataOutput) Destination() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionScheduleDefaultSettingsTransferData) string { return v.Destination }).(pulumi.StringOutput)
+}
+
+type SubscriptionScheduleDefaultSettingsTransferDataPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionScheduleDefaultSettingsTransferDataPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionScheduleDefaultSettingsTransferData)(nil)).Elem()
+}
+
+func (o SubscriptionScheduleDefaultSettingsTransferDataPtrOutput) ToSubscriptionScheduleDefaultSettingsTransferDataPtrOutput() SubscriptionScheduleDefaultSettingsTransferDataPtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsTransferDataPtrOutput) ToSubscriptionScheduleDefaultSettingsTransferDataPtrOutputWithContext(ctx context.Context) SubscriptionScheduleDefaultSettingsTransferDataPtrOutput {
+	return o
+}
+
+func (o SubscriptionScheduleDefaultSettingsTransferDataPtrOutput) Elem() SubscriptionScheduleDefaultSettingsTransferDataOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsTransferData) SubscriptionScheduleDefaultSettingsTransferData {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionScheduleDefaultSettingsTransferData
+		return ret
+	}).(SubscriptionScheduleDefaultSettingsTransferDataOutput)
+}
+
+// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the destination account. By default, the entire amount is transferred to the destination.
+func (o SubscriptionScheduleDefaultSettingsTransferDataPtrOutput) AmountPercent() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsTransferData) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.AmountPercent
+	}).(pulumi.Float64PtrOutput)
+}
+
+// The account where funds from the payment will be transferred to upon payment success.
+func (o SubscriptionScheduleDefaultSettingsTransferDataPtrOutput) Destination() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionScheduleDefaultSettingsTransferData) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Destination
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedule struct {
+	// A unique identifier for this pause schedule.
+	Key   *string                                 `pulumi:"key"`
+	Pause *SubscriptionSchedulePauseSchedulePause `pulumi:"pause"`
+	// Details about when and how the subscription resumes.
+	Resume *SubscriptionSchedulePauseScheduleResume `pulumi:"resume"`
+}
+
+// SubscriptionSchedulePauseScheduleInput is an input type that accepts SubscriptionSchedulePauseScheduleArgs and SubscriptionSchedulePauseScheduleOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseScheduleInput` via:
+//
+//	SubscriptionSchedulePauseScheduleArgs{...}
+type SubscriptionSchedulePauseScheduleInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseScheduleOutput() SubscriptionSchedulePauseScheduleOutput
+	ToSubscriptionSchedulePauseScheduleOutputWithContext(context.Context) SubscriptionSchedulePauseScheduleOutput
+}
+
+type SubscriptionSchedulePauseScheduleArgs struct {
+	// A unique identifier for this pause schedule.
+	Key   pulumi.StringPtrInput                          `pulumi:"key"`
+	Pause SubscriptionSchedulePauseSchedulePausePtrInput `pulumi:"pause"`
+	// Details about when and how the subscription resumes.
+	Resume SubscriptionSchedulePauseScheduleResumePtrInput `pulumi:"resume"`
+}
+
+func (SubscriptionSchedulePauseScheduleArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedule)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePauseScheduleArgs) ToSubscriptionSchedulePauseScheduleOutput() SubscriptionSchedulePauseScheduleOutput {
+	return i.ToSubscriptionSchedulePauseScheduleOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseScheduleArgs) ToSubscriptionSchedulePauseScheduleOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseScheduleOutput)
+}
+
+// SubscriptionSchedulePauseScheduleArrayInput is an input type that accepts SubscriptionSchedulePauseScheduleArray and SubscriptionSchedulePauseScheduleArrayOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseScheduleArrayInput` via:
+//
+//	SubscriptionSchedulePauseScheduleArray{ SubscriptionSchedulePauseScheduleArgs{...} }
+type SubscriptionSchedulePauseScheduleArrayInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseScheduleArrayOutput() SubscriptionSchedulePauseScheduleArrayOutput
+	ToSubscriptionSchedulePauseScheduleArrayOutputWithContext(context.Context) SubscriptionSchedulePauseScheduleArrayOutput
+}
+
+type SubscriptionSchedulePauseScheduleArray []SubscriptionSchedulePauseScheduleInput
+
+func (SubscriptionSchedulePauseScheduleArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePauseSchedule)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePauseScheduleArray) ToSubscriptionSchedulePauseScheduleArrayOutput() SubscriptionSchedulePauseScheduleArrayOutput {
+	return i.ToSubscriptionSchedulePauseScheduleArrayOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseScheduleArray) ToSubscriptionSchedulePauseScheduleArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseScheduleArrayOutput)
+}
+
+type SubscriptionSchedulePauseScheduleOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseScheduleOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedule)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseScheduleOutput) ToSubscriptionSchedulePauseScheduleOutput() SubscriptionSchedulePauseScheduleOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleOutput) ToSubscriptionSchedulePauseScheduleOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleOutput {
+	return o
+}
+
+// A unique identifier for this pause schedule.
+func (o SubscriptionSchedulePauseScheduleOutput) Key() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedule) *string { return v.Key }).(pulumi.StringPtrOutput)
+}
+
+func (o SubscriptionSchedulePauseScheduleOutput) Pause() SubscriptionSchedulePauseSchedulePausePtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedule) *SubscriptionSchedulePauseSchedulePause { return v.Pause }).(SubscriptionSchedulePauseSchedulePausePtrOutput)
+}
+
+// Details about when and how the subscription resumes.
+func (o SubscriptionSchedulePauseScheduleOutput) Resume() SubscriptionSchedulePauseScheduleResumePtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedule) *SubscriptionSchedulePauseScheduleResume { return v.Resume }).(SubscriptionSchedulePauseScheduleResumePtrOutput)
+}
+
+type SubscriptionSchedulePauseScheduleArrayOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseScheduleArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePauseSchedule)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseScheduleArrayOutput) ToSubscriptionSchedulePauseScheduleArrayOutput() SubscriptionSchedulePauseScheduleArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleArrayOutput) ToSubscriptionSchedulePauseScheduleArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleArrayOutput) Index(i pulumi.IntInput) SubscriptionSchedulePauseScheduleOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) SubscriptionSchedulePauseSchedule {
+		return vs[0].([]SubscriptionSchedulePauseSchedule)[vs[1].(int)]
+	}).(SubscriptionSchedulePauseScheduleOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePause struct {
+	// Time at which the subscription pauses.
+	PauseAt float64 `pulumi:"pauseAt"`
+	// Settings controlling billing behavior during the pause.
+	Settings *SubscriptionSchedulePauseSchedulePauseSettings `pulumi:"settings"`
+	Status   *SubscriptionSchedulePauseSchedulePauseStatus   `pulumi:"status"`
+}
+
+// SubscriptionSchedulePauseSchedulePauseInput is an input type that accepts SubscriptionSchedulePauseSchedulePauseArgs and SubscriptionSchedulePauseSchedulePauseOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseSchedulePauseInput` via:
+//
+//	SubscriptionSchedulePauseSchedulePauseArgs{...}
+type SubscriptionSchedulePauseSchedulePauseInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseSchedulePauseOutput() SubscriptionSchedulePauseSchedulePauseOutput
+	ToSubscriptionSchedulePauseSchedulePauseOutputWithContext(context.Context) SubscriptionSchedulePauseSchedulePauseOutput
+}
+
+type SubscriptionSchedulePauseSchedulePauseArgs struct {
+	// Time at which the subscription pauses.
+	PauseAt pulumi.Float64Input `pulumi:"pauseAt"`
+	// Settings controlling billing behavior during the pause.
+	Settings SubscriptionSchedulePauseSchedulePauseSettingsPtrInput `pulumi:"settings"`
+	Status   SubscriptionSchedulePauseSchedulePauseStatusPtrInput   `pulumi:"status"`
+}
+
+func (SubscriptionSchedulePauseSchedulePauseArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedulePause)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseArgs) ToSubscriptionSchedulePauseSchedulePauseOutput() SubscriptionSchedulePauseSchedulePauseOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseArgs) ToSubscriptionSchedulePauseSchedulePauseOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseOutput)
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseArgs) ToSubscriptionSchedulePauseSchedulePausePtrOutput() SubscriptionSchedulePauseSchedulePausePtrOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePausePtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseArgs) ToSubscriptionSchedulePauseSchedulePausePtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePausePtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseOutput).ToSubscriptionSchedulePauseSchedulePausePtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePauseSchedulePausePtrInput is an input type that accepts SubscriptionSchedulePauseSchedulePauseArgs, SubscriptionSchedulePauseSchedulePausePtr and SubscriptionSchedulePauseSchedulePausePtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseSchedulePausePtrInput` via:
+//
+//	        SubscriptionSchedulePauseSchedulePauseArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePauseSchedulePausePtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseSchedulePausePtrOutput() SubscriptionSchedulePauseSchedulePausePtrOutput
+	ToSubscriptionSchedulePauseSchedulePausePtrOutputWithContext(context.Context) SubscriptionSchedulePauseSchedulePausePtrOutput
+}
+
+type subscriptionSchedulePauseSchedulePausePtrType SubscriptionSchedulePauseSchedulePauseArgs
+
+func SubscriptionSchedulePauseSchedulePausePtr(v *SubscriptionSchedulePauseSchedulePauseArgs) SubscriptionSchedulePauseSchedulePausePtrInput {
+	return (*subscriptionSchedulePauseSchedulePausePtrType)(v)
+}
+
+func (*subscriptionSchedulePauseSchedulePausePtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseSchedulePause)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePauseSchedulePausePtrType) ToSubscriptionSchedulePauseSchedulePausePtrOutput() SubscriptionSchedulePauseSchedulePausePtrOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePausePtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePauseSchedulePausePtrType) ToSubscriptionSchedulePauseSchedulePausePtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePausePtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePausePtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseSchedulePauseOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedulePause)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseOutput) ToSubscriptionSchedulePauseSchedulePauseOutput() SubscriptionSchedulePauseSchedulePauseOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseOutput) ToSubscriptionSchedulePauseSchedulePauseOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseOutput) ToSubscriptionSchedulePauseSchedulePausePtrOutput() SubscriptionSchedulePauseSchedulePausePtrOutput {
+	return o.ToSubscriptionSchedulePauseSchedulePausePtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseOutput) ToSubscriptionSchedulePauseSchedulePausePtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePausePtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePauseSchedulePause) *SubscriptionSchedulePauseSchedulePause {
+		return &v
+	}).(SubscriptionSchedulePauseSchedulePausePtrOutput)
+}
+
+// Time at which the subscription pauses.
+func (o SubscriptionSchedulePauseSchedulePauseOutput) PauseAt() pulumi.Float64Output {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedulePause) float64 { return v.PauseAt }).(pulumi.Float64Output)
+}
+
+// Settings controlling billing behavior during the pause.
+func (o SubscriptionSchedulePauseSchedulePauseOutput) Settings() SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedulePause) *SubscriptionSchedulePauseSchedulePauseSettings {
+		return v.Settings
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput)
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseOutput) Status() SubscriptionSchedulePauseSchedulePauseStatusPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedulePause) *SubscriptionSchedulePauseSchedulePauseStatus {
+		return v.Status
+	}).(SubscriptionSchedulePauseSchedulePauseStatusPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePausePtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseSchedulePausePtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseSchedulePause)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseSchedulePausePtrOutput) ToSubscriptionSchedulePauseSchedulePausePtrOutput() SubscriptionSchedulePauseSchedulePausePtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePausePtrOutput) ToSubscriptionSchedulePauseSchedulePausePtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePausePtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePausePtrOutput) Elem() SubscriptionSchedulePauseSchedulePauseOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePause) SubscriptionSchedulePauseSchedulePause {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePauseSchedulePause
+		return ret
+	}).(SubscriptionSchedulePauseSchedulePauseOutput)
+}
+
+// Time at which the subscription pauses.
+func (o SubscriptionSchedulePauseSchedulePausePtrOutput) PauseAt() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePause) *float64 {
+		if v == nil {
+			return nil
+		}
+		return &v.PauseAt
+	}).(pulumi.Float64PtrOutput)
+}
+
+// Settings controlling billing behavior during the pause.
+func (o SubscriptionSchedulePauseSchedulePausePtrOutput) Settings() SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePause) *SubscriptionSchedulePauseSchedulePauseSettings {
+		if v == nil {
+			return nil
+		}
+		return v.Settings
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput)
+}
+
+func (o SubscriptionSchedulePauseSchedulePausePtrOutput) Status() SubscriptionSchedulePauseSchedulePauseStatusPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePause) *SubscriptionSchedulePauseSchedulePauseStatus {
+		if v == nil {
+			return nil
+		}
+		return v.Status
+	}).(SubscriptionSchedulePauseSchedulePauseStatusPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettings struct {
+	BillFor *SubscriptionSchedulePauseSchedulePauseSettingsBillFor `pulumi:"billFor"`
+	// Determines how to handle debits and credits when pausing.
+	InvoicingBehavior *string `pulumi:"invoicingBehavior"`
+	// The type of pause settings.
+	Type *string `pulumi:"type"`
+}
+
+// SubscriptionSchedulePauseSchedulePauseSettingsInput is an input type that accepts SubscriptionSchedulePauseSchedulePauseSettingsArgs and SubscriptionSchedulePauseSchedulePauseSettingsOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseSchedulePauseSettingsInput` via:
+//
+//	SubscriptionSchedulePauseSchedulePauseSettingsArgs{...}
+type SubscriptionSchedulePauseSchedulePauseSettingsInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseSchedulePauseSettingsOutput() SubscriptionSchedulePauseSchedulePauseSettingsOutput
+	ToSubscriptionSchedulePauseSchedulePauseSettingsOutputWithContext(context.Context) SubscriptionSchedulePauseSchedulePauseSettingsOutput
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsArgs struct {
+	BillFor SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrInput `pulumi:"billFor"`
+	// Determines how to handle debits and credits when pausing.
+	InvoicingBehavior pulumi.StringPtrInput `pulumi:"invoicingBehavior"`
+	// The type of pause settings.
+	Type pulumi.StringPtrInput `pulumi:"type"`
+}
+
+func (SubscriptionSchedulePauseSchedulePauseSettingsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettings)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsOutput() SubscriptionSchedulePauseSchedulePauseSettingsOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseSettingsOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseSettingsOutput)
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseSettingsPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseSettingsOutput).ToSubscriptionSchedulePauseSchedulePauseSettingsPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePauseSchedulePauseSettingsPtrInput is an input type that accepts SubscriptionSchedulePauseSchedulePauseSettingsArgs, SubscriptionSchedulePauseSchedulePauseSettingsPtr and SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseSchedulePauseSettingsPtrInput` via:
+//
+//	        SubscriptionSchedulePauseSchedulePauseSettingsArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePauseSchedulePauseSettingsPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseSchedulePauseSettingsPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput
+	ToSubscriptionSchedulePauseSchedulePauseSettingsPtrOutputWithContext(context.Context) SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput
+}
+
+type subscriptionSchedulePauseSchedulePauseSettingsPtrType SubscriptionSchedulePauseSchedulePauseSettingsArgs
+
+func SubscriptionSchedulePauseSchedulePauseSettingsPtr(v *SubscriptionSchedulePauseSchedulePauseSettingsArgs) SubscriptionSchedulePauseSchedulePauseSettingsPtrInput {
+	return (*subscriptionSchedulePauseSchedulePauseSettingsPtrType)(v)
+}
+
+func (*subscriptionSchedulePauseSchedulePauseSettingsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseSchedulePauseSettings)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePauseSchedulePauseSettingsPtrType) ToSubscriptionSchedulePauseSchedulePauseSettingsPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseSettingsPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePauseSchedulePauseSettingsPtrType) ToSubscriptionSchedulePauseSchedulePauseSettingsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseSchedulePauseSettingsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettings)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsOutput() SubscriptionSchedulePauseSchedulePauseSettingsOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput {
+	return o.ToSubscriptionSchedulePauseSchedulePauseSettingsPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePauseSchedulePauseSettings) *SubscriptionSchedulePauseSchedulePauseSettings {
+		return &v
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput)
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsOutput) BillFor() SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedulePauseSettings) *SubscriptionSchedulePauseSchedulePauseSettingsBillFor {
+		return v.BillFor
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput)
+}
+
+// Determines how to handle debits and credits when pausing.
+func (o SubscriptionSchedulePauseSchedulePauseSettingsOutput) InvoicingBehavior() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedulePauseSettings) *string { return v.InvoicingBehavior }).(pulumi.StringPtrOutput)
+}
+
+// The type of pause settings.
+func (o SubscriptionSchedulePauseSchedulePauseSettingsOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedulePauseSettings) *string { return v.Type }).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseSchedulePauseSettings)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput) Elem() SubscriptionSchedulePauseSchedulePauseSettingsOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseSettings) SubscriptionSchedulePauseSchedulePauseSettings {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePauseSchedulePauseSettings
+		return ret
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsOutput)
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput) BillFor() SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseSettings) *SubscriptionSchedulePauseSchedulePauseSettingsBillFor {
+		if v == nil {
+			return nil
+		}
+		return v.BillFor
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput)
+}
+
+// Determines how to handle debits and credits when pausing.
+func (o SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput) InvoicingBehavior() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseSettings) *string {
+		if v == nil {
+			return nil
+		}
+		return v.InvoicingBehavior
+	}).(pulumi.StringPtrOutput)
+}
+
+// The type of pause settings.
+func (o SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseSettings) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsBillFor struct {
+	OutstandingUsageThrough *SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough `pulumi:"outstandingUsageThrough"`
+	UnusedTimeFrom          *SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom          `pulumi:"unusedTimeFrom"`
+}
+
+// SubscriptionSchedulePauseSchedulePauseSettingsBillForInput is an input type that accepts SubscriptionSchedulePauseSchedulePauseSettingsBillForArgs and SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseSchedulePauseSettingsBillForInput` via:
+//
+//	SubscriptionSchedulePauseSchedulePauseSettingsBillForArgs{...}
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput
+	ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutputWithContext(context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForArgs struct {
+	OutstandingUsageThrough SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrInput `pulumi:"outstandingUsageThrough"`
+	UnusedTimeFrom          SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrInput          `pulumi:"unusedTimeFrom"`
+}
+
+func (SubscriptionSchedulePauseSchedulePauseSettingsBillForArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettingsBillFor)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsBillForArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsBillForArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput)
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsBillForArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsBillForArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput).ToSubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrInput is an input type that accepts SubscriptionSchedulePauseSchedulePauseSettingsBillForArgs, SubscriptionSchedulePauseSchedulePauseSettingsBillForPtr and SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrInput` via:
+//
+//	        SubscriptionSchedulePauseSchedulePauseSettingsBillForArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput
+	ToSubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutputWithContext(context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput
+}
+
+type subscriptionSchedulePauseSchedulePauseSettingsBillForPtrType SubscriptionSchedulePauseSchedulePauseSettingsBillForArgs
+
+func SubscriptionSchedulePauseSchedulePauseSettingsBillForPtr(v *SubscriptionSchedulePauseSchedulePauseSettingsBillForArgs) SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrInput {
+	return (*subscriptionSchedulePauseSchedulePauseSettingsBillForPtrType)(v)
+}
+
+func (*subscriptionSchedulePauseSchedulePauseSettingsBillForPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseSchedulePauseSettingsBillFor)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePauseSchedulePauseSettingsBillForPtrType) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePauseSchedulePauseSettingsBillForPtrType) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettingsBillFor)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput {
+	return o.ToSubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePauseSchedulePauseSettingsBillFor) *SubscriptionSchedulePauseSchedulePauseSettingsBillFor {
+		return &v
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput)
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput) OutstandingUsageThrough() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedulePauseSettingsBillFor) *SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough {
+		return v.OutstandingUsageThrough
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput)
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput) UnusedTimeFrom() SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedulePauseSettingsBillFor) *SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom {
+		return v.UnusedTimeFrom
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseSchedulePauseSettingsBillFor)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput) Elem() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseSettingsBillFor) SubscriptionSchedulePauseSchedulePauseSettingsBillFor {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePauseSchedulePauseSettingsBillFor
+		return ret
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput)
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput) OutstandingUsageThrough() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseSettingsBillFor) *SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough {
+		if v == nil {
+			return nil
+		}
+		return v.OutstandingUsageThrough
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput)
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput) UnusedTimeFrom() SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseSettingsBillFor) *SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom {
+		if v == nil {
+			return nil
+		}
+		return v.UnusedTimeFrom
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough struct {
+	// The type of outstanding usage billing behavior.
+	Type *string `pulumi:"type"`
+}
+
+// SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughInput is an input type that accepts SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughArgs and SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughInput` via:
+//
+//	SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughArgs{...}
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput
+	ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutputWithContext(context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughArgs struct {
+	// The type of outstanding usage billing behavior.
+	Type pulumi.StringPtrInput `pulumi:"type"`
+}
+
+func (SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput)
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput).ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrInput is an input type that accepts SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughArgs, SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtr and SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrInput` via:
+//
+//	        SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput
+	ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutputWithContext(context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput
+}
+
+type subscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrType SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughArgs
+
+func SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtr(v *SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughArgs) SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrInput {
+	return (*subscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrType)(v)
+}
+
+func (*subscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrType) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrType) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput {
+	return o.ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough) *SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough {
+		return &v
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput)
+}
+
+// The type of outstanding usage billing behavior.
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough) *string {
+		return v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput) Elem() SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough) SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough
+		return ret
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput)
+}
+
+// The type of outstanding usage billing behavior.
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThrough) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom struct {
+	// The type of unused time credit behavior.
+	Type *string `pulumi:"type"`
+}
+
+// SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromInput is an input type that accepts SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromArgs and SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromInput` via:
+//
+//	SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromArgs{...}
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput
+	ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutputWithContext(context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromArgs struct {
+	// The type of unused time credit behavior.
+	Type pulumi.StringPtrInput `pulumi:"type"`
+}
+
+func (SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput)
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromArgs) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput).ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrInput is an input type that accepts SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromArgs, SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtr and SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrInput` via:
+//
+//	        SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput
+	ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutputWithContext(context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput
+}
+
+type subscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrType SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromArgs
+
+func SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtr(v *SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromArgs) SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrInput {
+	return (*subscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrType)(v)
+}
+
+func (*subscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrType) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrType) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput {
+	return o.ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom) *SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom {
+		return &v
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput)
+}
+
+// The type of unused time credit behavior.
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom) *string { return v.Type }).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput() SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput) ToSubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput) Elem() SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom) SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom
+		return ret
+	}).(SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput)
+}
+
+// The type of unused time credit behavior.
+func (o SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFrom) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseStatus struct {
+	Error *SubscriptionSchedulePauseSchedulePauseStatusError `pulumi:"error"`
+	// The lifecycle state of the pause operation.
+	Type *string `pulumi:"type"`
+}
+
+// SubscriptionSchedulePauseSchedulePauseStatusInput is an input type that accepts SubscriptionSchedulePauseSchedulePauseStatusArgs and SubscriptionSchedulePauseSchedulePauseStatusOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseSchedulePauseStatusInput` via:
+//
+//	SubscriptionSchedulePauseSchedulePauseStatusArgs{...}
+type SubscriptionSchedulePauseSchedulePauseStatusInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseSchedulePauseStatusOutput() SubscriptionSchedulePauseSchedulePauseStatusOutput
+	ToSubscriptionSchedulePauseSchedulePauseStatusOutputWithContext(context.Context) SubscriptionSchedulePauseSchedulePauseStatusOutput
+}
+
+type SubscriptionSchedulePauseSchedulePauseStatusArgs struct {
+	Error SubscriptionSchedulePauseSchedulePauseStatusErrorPtrInput `pulumi:"error"`
+	// The lifecycle state of the pause operation.
+	Type pulumi.StringPtrInput `pulumi:"type"`
+}
+
+func (SubscriptionSchedulePauseSchedulePauseStatusArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseStatus)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseStatusArgs) ToSubscriptionSchedulePauseSchedulePauseStatusOutput() SubscriptionSchedulePauseSchedulePauseStatusOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseStatusOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseStatusArgs) ToSubscriptionSchedulePauseSchedulePauseStatusOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseStatusOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseStatusOutput)
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseStatusArgs) ToSubscriptionSchedulePauseSchedulePauseStatusPtrOutput() SubscriptionSchedulePauseSchedulePauseStatusPtrOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseStatusPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseStatusArgs) ToSubscriptionSchedulePauseSchedulePauseStatusPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseStatusPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseStatusOutput).ToSubscriptionSchedulePauseSchedulePauseStatusPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePauseSchedulePauseStatusPtrInput is an input type that accepts SubscriptionSchedulePauseSchedulePauseStatusArgs, SubscriptionSchedulePauseSchedulePauseStatusPtr and SubscriptionSchedulePauseSchedulePauseStatusPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseSchedulePauseStatusPtrInput` via:
+//
+//	        SubscriptionSchedulePauseSchedulePauseStatusArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePauseSchedulePauseStatusPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseSchedulePauseStatusPtrOutput() SubscriptionSchedulePauseSchedulePauseStatusPtrOutput
+	ToSubscriptionSchedulePauseSchedulePauseStatusPtrOutputWithContext(context.Context) SubscriptionSchedulePauseSchedulePauseStatusPtrOutput
+}
+
+type subscriptionSchedulePauseSchedulePauseStatusPtrType SubscriptionSchedulePauseSchedulePauseStatusArgs
+
+func SubscriptionSchedulePauseSchedulePauseStatusPtr(v *SubscriptionSchedulePauseSchedulePauseStatusArgs) SubscriptionSchedulePauseSchedulePauseStatusPtrInput {
+	return (*subscriptionSchedulePauseSchedulePauseStatusPtrType)(v)
+}
+
+func (*subscriptionSchedulePauseSchedulePauseStatusPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseSchedulePauseStatus)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePauseSchedulePauseStatusPtrType) ToSubscriptionSchedulePauseSchedulePauseStatusPtrOutput() SubscriptionSchedulePauseSchedulePauseStatusPtrOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseStatusPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePauseSchedulePauseStatusPtrType) ToSubscriptionSchedulePauseSchedulePauseStatusPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseStatusPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseStatusPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseStatusOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseSchedulePauseStatusOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseStatus)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusOutput) ToSubscriptionSchedulePauseSchedulePauseStatusOutput() SubscriptionSchedulePauseSchedulePauseStatusOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusOutput) ToSubscriptionSchedulePauseSchedulePauseStatusOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseStatusOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusOutput) ToSubscriptionSchedulePauseSchedulePauseStatusPtrOutput() SubscriptionSchedulePauseSchedulePauseStatusPtrOutput {
+	return o.ToSubscriptionSchedulePauseSchedulePauseStatusPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusOutput) ToSubscriptionSchedulePauseSchedulePauseStatusPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseStatusPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePauseSchedulePauseStatus) *SubscriptionSchedulePauseSchedulePauseStatus {
+		return &v
+	}).(SubscriptionSchedulePauseSchedulePauseStatusPtrOutput)
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusOutput) Error() SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedulePauseStatus) *SubscriptionSchedulePauseSchedulePauseStatusError {
+		return v.Error
+	}).(SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput)
+}
+
+// The lifecycle state of the pause operation.
+func (o SubscriptionSchedulePauseSchedulePauseStatusOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedulePauseStatus) *string { return v.Type }).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseStatusPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseSchedulePauseStatusPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseSchedulePauseStatus)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusPtrOutput) ToSubscriptionSchedulePauseSchedulePauseStatusPtrOutput() SubscriptionSchedulePauseSchedulePauseStatusPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusPtrOutput) ToSubscriptionSchedulePauseSchedulePauseStatusPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseStatusPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusPtrOutput) Elem() SubscriptionSchedulePauseSchedulePauseStatusOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseStatus) SubscriptionSchedulePauseSchedulePauseStatus {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePauseSchedulePauseStatus
+		return ret
+	}).(SubscriptionSchedulePauseSchedulePauseStatusOutput)
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusPtrOutput) Error() SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseStatus) *SubscriptionSchedulePauseSchedulePauseStatusError {
+		if v == nil {
+			return nil
+		}
+		return v.Error
+	}).(SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput)
+}
+
+// The lifecycle state of the pause operation.
+func (o SubscriptionSchedulePauseSchedulePauseStatusPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseStatus) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseStatusError struct {
+	// A machine-readable error code.
+	Code *string `pulumi:"code"`
+	// A description of the error.
+	Message *string `pulumi:"message"`
+}
+
+// SubscriptionSchedulePauseSchedulePauseStatusErrorInput is an input type that accepts SubscriptionSchedulePauseSchedulePauseStatusErrorArgs and SubscriptionSchedulePauseSchedulePauseStatusErrorOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseSchedulePauseStatusErrorInput` via:
+//
+//	SubscriptionSchedulePauseSchedulePauseStatusErrorArgs{...}
+type SubscriptionSchedulePauseSchedulePauseStatusErrorInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseSchedulePauseStatusErrorOutput() SubscriptionSchedulePauseSchedulePauseStatusErrorOutput
+	ToSubscriptionSchedulePauseSchedulePauseStatusErrorOutputWithContext(context.Context) SubscriptionSchedulePauseSchedulePauseStatusErrorOutput
+}
+
+type SubscriptionSchedulePauseSchedulePauseStatusErrorArgs struct {
+	// A machine-readable error code.
+	Code pulumi.StringPtrInput `pulumi:"code"`
+	// A description of the error.
+	Message pulumi.StringPtrInput `pulumi:"message"`
+}
+
+func (SubscriptionSchedulePauseSchedulePauseStatusErrorArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseStatusError)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseStatusErrorArgs) ToSubscriptionSchedulePauseSchedulePauseStatusErrorOutput() SubscriptionSchedulePauseSchedulePauseStatusErrorOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseStatusErrorOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseStatusErrorArgs) ToSubscriptionSchedulePauseSchedulePauseStatusErrorOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseStatusErrorOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseStatusErrorOutput)
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseStatusErrorArgs) ToSubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput() SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseSchedulePauseStatusErrorArgs) ToSubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseStatusErrorOutput).ToSubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePauseSchedulePauseStatusErrorPtrInput is an input type that accepts SubscriptionSchedulePauseSchedulePauseStatusErrorArgs, SubscriptionSchedulePauseSchedulePauseStatusErrorPtr and SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseSchedulePauseStatusErrorPtrInput` via:
+//
+//	        SubscriptionSchedulePauseSchedulePauseStatusErrorArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePauseSchedulePauseStatusErrorPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput() SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput
+	ToSubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutputWithContext(context.Context) SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput
+}
+
+type subscriptionSchedulePauseSchedulePauseStatusErrorPtrType SubscriptionSchedulePauseSchedulePauseStatusErrorArgs
+
+func SubscriptionSchedulePauseSchedulePauseStatusErrorPtr(v *SubscriptionSchedulePauseSchedulePauseStatusErrorArgs) SubscriptionSchedulePauseSchedulePauseStatusErrorPtrInput {
+	return (*subscriptionSchedulePauseSchedulePauseStatusErrorPtrType)(v)
+}
+
+func (*subscriptionSchedulePauseSchedulePauseStatusErrorPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseSchedulePauseStatusError)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePauseSchedulePauseStatusErrorPtrType) ToSubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput() SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput {
+	return i.ToSubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePauseSchedulePauseStatusErrorPtrType) ToSubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseStatusErrorOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseSchedulePauseStatusErrorOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseStatusError)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusErrorOutput) ToSubscriptionSchedulePauseSchedulePauseStatusErrorOutput() SubscriptionSchedulePauseSchedulePauseStatusErrorOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusErrorOutput) ToSubscriptionSchedulePauseSchedulePauseStatusErrorOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseStatusErrorOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusErrorOutput) ToSubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput() SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput {
+	return o.ToSubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusErrorOutput) ToSubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePauseSchedulePauseStatusError) *SubscriptionSchedulePauseSchedulePauseStatusError {
+		return &v
+	}).(SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput)
+}
+
+// A machine-readable error code.
+func (o SubscriptionSchedulePauseSchedulePauseStatusErrorOutput) Code() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedulePauseStatusError) *string { return v.Code }).(pulumi.StringPtrOutput)
+}
+
+// A description of the error.
+func (o SubscriptionSchedulePauseSchedulePauseStatusErrorOutput) Message() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseSchedulePauseStatusError) *string { return v.Message }).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseSchedulePauseStatusError)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput) ToSubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput() SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput) ToSubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput) Elem() SubscriptionSchedulePauseSchedulePauseStatusErrorOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseStatusError) SubscriptionSchedulePauseSchedulePauseStatusError {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePauseSchedulePauseStatusError
+		return ret
+	}).(SubscriptionSchedulePauseSchedulePauseStatusErrorOutput)
+}
+
+// A machine-readable error code.
+func (o SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput) Code() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseStatusError) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Code
+	}).(pulumi.StringPtrOutput)
+}
+
+// A description of the error.
+func (o SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput) Message() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseSchedulePauseStatusError) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Message
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseScheduleResume struct {
+	// Time at which the subscription resumes.
+	ResumeAt float64                                          `pulumi:"resumeAt"`
+	Settings *SubscriptionSchedulePauseScheduleResumeSettings `pulumi:"settings"`
+	Status   *SubscriptionSchedulePauseScheduleResumeStatus   `pulumi:"status"`
+}
+
+// SubscriptionSchedulePauseScheduleResumeInput is an input type that accepts SubscriptionSchedulePauseScheduleResumeArgs and SubscriptionSchedulePauseScheduleResumeOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseScheduleResumeInput` via:
+//
+//	SubscriptionSchedulePauseScheduleResumeArgs{...}
+type SubscriptionSchedulePauseScheduleResumeInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseScheduleResumeOutput() SubscriptionSchedulePauseScheduleResumeOutput
+	ToSubscriptionSchedulePauseScheduleResumeOutputWithContext(context.Context) SubscriptionSchedulePauseScheduleResumeOutput
+}
+
+type SubscriptionSchedulePauseScheduleResumeArgs struct {
+	// Time at which the subscription resumes.
+	ResumeAt pulumi.Float64Input                                     `pulumi:"resumeAt"`
+	Settings SubscriptionSchedulePauseScheduleResumeSettingsPtrInput `pulumi:"settings"`
+	Status   SubscriptionSchedulePauseScheduleResumeStatusPtrInput   `pulumi:"status"`
+}
+
+func (SubscriptionSchedulePauseScheduleResumeArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseScheduleResume)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeArgs) ToSubscriptionSchedulePauseScheduleResumeOutput() SubscriptionSchedulePauseScheduleResumeOutput {
+	return i.ToSubscriptionSchedulePauseScheduleResumeOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeArgs) ToSubscriptionSchedulePauseScheduleResumeOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseScheduleResumeOutput)
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeArgs) ToSubscriptionSchedulePauseScheduleResumePtrOutput() SubscriptionSchedulePauseScheduleResumePtrOutput {
+	return i.ToSubscriptionSchedulePauseScheduleResumePtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeArgs) ToSubscriptionSchedulePauseScheduleResumePtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumePtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseScheduleResumeOutput).ToSubscriptionSchedulePauseScheduleResumePtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePauseScheduleResumePtrInput is an input type that accepts SubscriptionSchedulePauseScheduleResumeArgs, SubscriptionSchedulePauseScheduleResumePtr and SubscriptionSchedulePauseScheduleResumePtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseScheduleResumePtrInput` via:
+//
+//	        SubscriptionSchedulePauseScheduleResumeArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePauseScheduleResumePtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseScheduleResumePtrOutput() SubscriptionSchedulePauseScheduleResumePtrOutput
+	ToSubscriptionSchedulePauseScheduleResumePtrOutputWithContext(context.Context) SubscriptionSchedulePauseScheduleResumePtrOutput
+}
+
+type subscriptionSchedulePauseScheduleResumePtrType SubscriptionSchedulePauseScheduleResumeArgs
+
+func SubscriptionSchedulePauseScheduleResumePtr(v *SubscriptionSchedulePauseScheduleResumeArgs) SubscriptionSchedulePauseScheduleResumePtrInput {
+	return (*subscriptionSchedulePauseScheduleResumePtrType)(v)
+}
+
+func (*subscriptionSchedulePauseScheduleResumePtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseScheduleResume)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePauseScheduleResumePtrType) ToSubscriptionSchedulePauseScheduleResumePtrOutput() SubscriptionSchedulePauseScheduleResumePtrOutput {
+	return i.ToSubscriptionSchedulePauseScheduleResumePtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePauseScheduleResumePtrType) ToSubscriptionSchedulePauseScheduleResumePtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumePtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseScheduleResumePtrOutput)
+}
+
+type SubscriptionSchedulePauseScheduleResumeOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseScheduleResumeOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseScheduleResume)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeOutput) ToSubscriptionSchedulePauseScheduleResumeOutput() SubscriptionSchedulePauseScheduleResumeOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeOutput) ToSubscriptionSchedulePauseScheduleResumeOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeOutput) ToSubscriptionSchedulePauseScheduleResumePtrOutput() SubscriptionSchedulePauseScheduleResumePtrOutput {
+	return o.ToSubscriptionSchedulePauseScheduleResumePtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeOutput) ToSubscriptionSchedulePauseScheduleResumePtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumePtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePauseScheduleResume) *SubscriptionSchedulePauseScheduleResume {
+		return &v
+	}).(SubscriptionSchedulePauseScheduleResumePtrOutput)
+}
+
+// Time at which the subscription resumes.
+func (o SubscriptionSchedulePauseScheduleResumeOutput) ResumeAt() pulumi.Float64Output {
+	return o.ApplyT(func(v SubscriptionSchedulePauseScheduleResume) float64 { return v.ResumeAt }).(pulumi.Float64Output)
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeOutput) Settings() SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseScheduleResume) *SubscriptionSchedulePauseScheduleResumeSettings {
+		return v.Settings
+	}).(SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput)
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeOutput) Status() SubscriptionSchedulePauseScheduleResumeStatusPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseScheduleResume) *SubscriptionSchedulePauseScheduleResumeStatus {
+		return v.Status
+	}).(SubscriptionSchedulePauseScheduleResumeStatusPtrOutput)
+}
+
+type SubscriptionSchedulePauseScheduleResumePtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseScheduleResumePtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseScheduleResume)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseScheduleResumePtrOutput) ToSubscriptionSchedulePauseScheduleResumePtrOutput() SubscriptionSchedulePauseScheduleResumePtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumePtrOutput) ToSubscriptionSchedulePauseScheduleResumePtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumePtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumePtrOutput) Elem() SubscriptionSchedulePauseScheduleResumeOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseScheduleResume) SubscriptionSchedulePauseScheduleResume {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePauseScheduleResume
+		return ret
+	}).(SubscriptionSchedulePauseScheduleResumeOutput)
+}
+
+// Time at which the subscription resumes.
+func (o SubscriptionSchedulePauseScheduleResumePtrOutput) ResumeAt() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseScheduleResume) *float64 {
+		if v == nil {
+			return nil
+		}
+		return &v.ResumeAt
+	}).(pulumi.Float64PtrOutput)
+}
+
+func (o SubscriptionSchedulePauseScheduleResumePtrOutput) Settings() SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseScheduleResume) *SubscriptionSchedulePauseScheduleResumeSettings {
+		if v == nil {
+			return nil
+		}
+		return v.Settings
+	}).(SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput)
+}
+
+func (o SubscriptionSchedulePauseScheduleResumePtrOutput) Status() SubscriptionSchedulePauseScheduleResumeStatusPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseScheduleResume) *SubscriptionSchedulePauseScheduleResumeStatus {
+		if v == nil {
+			return nil
+		}
+		return v.Status
+	}).(SubscriptionSchedulePauseScheduleResumeStatusPtrOutput)
+}
+
+type SubscriptionSchedulePauseScheduleResumeSettings struct {
+	// The billing cycle anchor that applies when the subscription is resumed.
+	BillingCycleAnchor *string `pulumi:"billingCycleAnchor"`
+	// Controls whether Stripe attempts payment on the resumption invoice and how that affects the subscription's status.
+	PaymentBehavior *string `pulumi:"paymentBehavior"`
+	// Determines how to handle prorations resulting from the<span pulumi-lang-nodejs=" billingCycleAnchor " pulumi-lang-dotnet=" BillingCycleAnchor " pulumi-lang-go=" billingCycleAnchor " pulumi-lang-python=" billing_cycle_anchor " pulumi-lang-yaml=" billingCycleAnchor " pulumi-lang-java=" billingCycleAnchor " pulumi-lang-hcl=" billing_cycle_anchor "> billingCycleAnchor </span>change on resume.
+	ProrationBehavior *string `pulumi:"prorationBehavior"`
+}
+
+// SubscriptionSchedulePauseScheduleResumeSettingsInput is an input type that accepts SubscriptionSchedulePauseScheduleResumeSettingsArgs and SubscriptionSchedulePauseScheduleResumeSettingsOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseScheduleResumeSettingsInput` via:
+//
+//	SubscriptionSchedulePauseScheduleResumeSettingsArgs{...}
+type SubscriptionSchedulePauseScheduleResumeSettingsInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseScheduleResumeSettingsOutput() SubscriptionSchedulePauseScheduleResumeSettingsOutput
+	ToSubscriptionSchedulePauseScheduleResumeSettingsOutputWithContext(context.Context) SubscriptionSchedulePauseScheduleResumeSettingsOutput
+}
+
+type SubscriptionSchedulePauseScheduleResumeSettingsArgs struct {
+	// The billing cycle anchor that applies when the subscription is resumed.
+	BillingCycleAnchor pulumi.StringPtrInput `pulumi:"billingCycleAnchor"`
+	// Controls whether Stripe attempts payment on the resumption invoice and how that affects the subscription's status.
+	PaymentBehavior pulumi.StringPtrInput `pulumi:"paymentBehavior"`
+	// Determines how to handle prorations resulting from the<span pulumi-lang-nodejs=" billingCycleAnchor " pulumi-lang-dotnet=" BillingCycleAnchor " pulumi-lang-go=" billingCycleAnchor " pulumi-lang-python=" billing_cycle_anchor " pulumi-lang-yaml=" billingCycleAnchor " pulumi-lang-java=" billingCycleAnchor " pulumi-lang-hcl=" billing_cycle_anchor "> billingCycleAnchor </span>change on resume.
+	ProrationBehavior pulumi.StringPtrInput `pulumi:"prorationBehavior"`
+}
+
+func (SubscriptionSchedulePauseScheduleResumeSettingsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseScheduleResumeSettings)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeSettingsArgs) ToSubscriptionSchedulePauseScheduleResumeSettingsOutput() SubscriptionSchedulePauseScheduleResumeSettingsOutput {
+	return i.ToSubscriptionSchedulePauseScheduleResumeSettingsOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeSettingsArgs) ToSubscriptionSchedulePauseScheduleResumeSettingsOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeSettingsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseScheduleResumeSettingsOutput)
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeSettingsArgs) ToSubscriptionSchedulePauseScheduleResumeSettingsPtrOutput() SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput {
+	return i.ToSubscriptionSchedulePauseScheduleResumeSettingsPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeSettingsArgs) ToSubscriptionSchedulePauseScheduleResumeSettingsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseScheduleResumeSettingsOutput).ToSubscriptionSchedulePauseScheduleResumeSettingsPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePauseScheduleResumeSettingsPtrInput is an input type that accepts SubscriptionSchedulePauseScheduleResumeSettingsArgs, SubscriptionSchedulePauseScheduleResumeSettingsPtr and SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseScheduleResumeSettingsPtrInput` via:
+//
+//	        SubscriptionSchedulePauseScheduleResumeSettingsArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePauseScheduleResumeSettingsPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseScheduleResumeSettingsPtrOutput() SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput
+	ToSubscriptionSchedulePauseScheduleResumeSettingsPtrOutputWithContext(context.Context) SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput
+}
+
+type subscriptionSchedulePauseScheduleResumeSettingsPtrType SubscriptionSchedulePauseScheduleResumeSettingsArgs
+
+func SubscriptionSchedulePauseScheduleResumeSettingsPtr(v *SubscriptionSchedulePauseScheduleResumeSettingsArgs) SubscriptionSchedulePauseScheduleResumeSettingsPtrInput {
+	return (*subscriptionSchedulePauseScheduleResumeSettingsPtrType)(v)
+}
+
+func (*subscriptionSchedulePauseScheduleResumeSettingsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseScheduleResumeSettings)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePauseScheduleResumeSettingsPtrType) ToSubscriptionSchedulePauseScheduleResumeSettingsPtrOutput() SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput {
+	return i.ToSubscriptionSchedulePauseScheduleResumeSettingsPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePauseScheduleResumeSettingsPtrType) ToSubscriptionSchedulePauseScheduleResumeSettingsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput)
+}
+
+type SubscriptionSchedulePauseScheduleResumeSettingsOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseScheduleResumeSettingsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseScheduleResumeSettings)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeSettingsOutput) ToSubscriptionSchedulePauseScheduleResumeSettingsOutput() SubscriptionSchedulePauseScheduleResumeSettingsOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeSettingsOutput) ToSubscriptionSchedulePauseScheduleResumeSettingsOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeSettingsOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeSettingsOutput) ToSubscriptionSchedulePauseScheduleResumeSettingsPtrOutput() SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput {
+	return o.ToSubscriptionSchedulePauseScheduleResumeSettingsPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeSettingsOutput) ToSubscriptionSchedulePauseScheduleResumeSettingsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePauseScheduleResumeSettings) *SubscriptionSchedulePauseScheduleResumeSettings {
+		return &v
+	}).(SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput)
+}
+
+// The billing cycle anchor that applies when the subscription is resumed.
+func (o SubscriptionSchedulePauseScheduleResumeSettingsOutput) BillingCycleAnchor() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseScheduleResumeSettings) *string { return v.BillingCycleAnchor }).(pulumi.StringPtrOutput)
+}
+
+// Controls whether Stripe attempts payment on the resumption invoice and how that affects the subscription's status.
+func (o SubscriptionSchedulePauseScheduleResumeSettingsOutput) PaymentBehavior() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseScheduleResumeSettings) *string { return v.PaymentBehavior }).(pulumi.StringPtrOutput)
+}
+
+// Determines how to handle prorations resulting from the<span pulumi-lang-nodejs=" billingCycleAnchor " pulumi-lang-dotnet=" BillingCycleAnchor " pulumi-lang-go=" billingCycleAnchor " pulumi-lang-python=" billing_cycle_anchor " pulumi-lang-yaml=" billingCycleAnchor " pulumi-lang-java=" billingCycleAnchor " pulumi-lang-hcl=" billing_cycle_anchor "> billingCycleAnchor </span>change on resume.
+func (o SubscriptionSchedulePauseScheduleResumeSettingsOutput) ProrationBehavior() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseScheduleResumeSettings) *string { return v.ProrationBehavior }).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseScheduleResumeSettings)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput) ToSubscriptionSchedulePauseScheduleResumeSettingsPtrOutput() SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput) ToSubscriptionSchedulePauseScheduleResumeSettingsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput) Elem() SubscriptionSchedulePauseScheduleResumeSettingsOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseScheduleResumeSettings) SubscriptionSchedulePauseScheduleResumeSettings {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePauseScheduleResumeSettings
+		return ret
+	}).(SubscriptionSchedulePauseScheduleResumeSettingsOutput)
+}
+
+// The billing cycle anchor that applies when the subscription is resumed.
+func (o SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput) BillingCycleAnchor() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseScheduleResumeSettings) *string {
+		if v == nil {
+			return nil
+		}
+		return v.BillingCycleAnchor
+	}).(pulumi.StringPtrOutput)
+}
+
+// Controls whether Stripe attempts payment on the resumption invoice and how that affects the subscription's status.
+func (o SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput) PaymentBehavior() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseScheduleResumeSettings) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PaymentBehavior
+	}).(pulumi.StringPtrOutput)
+}
+
+// Determines how to handle prorations resulting from the<span pulumi-lang-nodejs=" billingCycleAnchor " pulumi-lang-dotnet=" BillingCycleAnchor " pulumi-lang-go=" billingCycleAnchor " pulumi-lang-python=" billing_cycle_anchor " pulumi-lang-yaml=" billingCycleAnchor " pulumi-lang-java=" billingCycleAnchor " pulumi-lang-hcl=" billing_cycle_anchor "> billingCycleAnchor </span>change on resume.
+func (o SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput) ProrationBehavior() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseScheduleResumeSettings) *string {
+		if v == nil {
+			return nil
+		}
+		return v.ProrationBehavior
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseScheduleResumeStatus struct {
+	Error *SubscriptionSchedulePauseScheduleResumeStatusError `pulumi:"error"`
+	// The lifecycle state of the resume operation.
+	Type *string `pulumi:"type"`
+}
+
+// SubscriptionSchedulePauseScheduleResumeStatusInput is an input type that accepts SubscriptionSchedulePauseScheduleResumeStatusArgs and SubscriptionSchedulePauseScheduleResumeStatusOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseScheduleResumeStatusInput` via:
+//
+//	SubscriptionSchedulePauseScheduleResumeStatusArgs{...}
+type SubscriptionSchedulePauseScheduleResumeStatusInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseScheduleResumeStatusOutput() SubscriptionSchedulePauseScheduleResumeStatusOutput
+	ToSubscriptionSchedulePauseScheduleResumeStatusOutputWithContext(context.Context) SubscriptionSchedulePauseScheduleResumeStatusOutput
+}
+
+type SubscriptionSchedulePauseScheduleResumeStatusArgs struct {
+	Error SubscriptionSchedulePauseScheduleResumeStatusErrorPtrInput `pulumi:"error"`
+	// The lifecycle state of the resume operation.
+	Type pulumi.StringPtrInput `pulumi:"type"`
+}
+
+func (SubscriptionSchedulePauseScheduleResumeStatusArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseScheduleResumeStatus)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeStatusArgs) ToSubscriptionSchedulePauseScheduleResumeStatusOutput() SubscriptionSchedulePauseScheduleResumeStatusOutput {
+	return i.ToSubscriptionSchedulePauseScheduleResumeStatusOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeStatusArgs) ToSubscriptionSchedulePauseScheduleResumeStatusOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeStatusOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseScheduleResumeStatusOutput)
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeStatusArgs) ToSubscriptionSchedulePauseScheduleResumeStatusPtrOutput() SubscriptionSchedulePauseScheduleResumeStatusPtrOutput {
+	return i.ToSubscriptionSchedulePauseScheduleResumeStatusPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeStatusArgs) ToSubscriptionSchedulePauseScheduleResumeStatusPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeStatusPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseScheduleResumeStatusOutput).ToSubscriptionSchedulePauseScheduleResumeStatusPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePauseScheduleResumeStatusPtrInput is an input type that accepts SubscriptionSchedulePauseScheduleResumeStatusArgs, SubscriptionSchedulePauseScheduleResumeStatusPtr and SubscriptionSchedulePauseScheduleResumeStatusPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseScheduleResumeStatusPtrInput` via:
+//
+//	        SubscriptionSchedulePauseScheduleResumeStatusArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePauseScheduleResumeStatusPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseScheduleResumeStatusPtrOutput() SubscriptionSchedulePauseScheduleResumeStatusPtrOutput
+	ToSubscriptionSchedulePauseScheduleResumeStatusPtrOutputWithContext(context.Context) SubscriptionSchedulePauseScheduleResumeStatusPtrOutput
+}
+
+type subscriptionSchedulePauseScheduleResumeStatusPtrType SubscriptionSchedulePauseScheduleResumeStatusArgs
+
+func SubscriptionSchedulePauseScheduleResumeStatusPtr(v *SubscriptionSchedulePauseScheduleResumeStatusArgs) SubscriptionSchedulePauseScheduleResumeStatusPtrInput {
+	return (*subscriptionSchedulePauseScheduleResumeStatusPtrType)(v)
+}
+
+func (*subscriptionSchedulePauseScheduleResumeStatusPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseScheduleResumeStatus)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePauseScheduleResumeStatusPtrType) ToSubscriptionSchedulePauseScheduleResumeStatusPtrOutput() SubscriptionSchedulePauseScheduleResumeStatusPtrOutput {
+	return i.ToSubscriptionSchedulePauseScheduleResumeStatusPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePauseScheduleResumeStatusPtrType) ToSubscriptionSchedulePauseScheduleResumeStatusPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeStatusPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseScheduleResumeStatusPtrOutput)
+}
+
+type SubscriptionSchedulePauseScheduleResumeStatusOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseScheduleResumeStatusOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseScheduleResumeStatus)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusOutput) ToSubscriptionSchedulePauseScheduleResumeStatusOutput() SubscriptionSchedulePauseScheduleResumeStatusOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusOutput) ToSubscriptionSchedulePauseScheduleResumeStatusOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeStatusOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusOutput) ToSubscriptionSchedulePauseScheduleResumeStatusPtrOutput() SubscriptionSchedulePauseScheduleResumeStatusPtrOutput {
+	return o.ToSubscriptionSchedulePauseScheduleResumeStatusPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusOutput) ToSubscriptionSchedulePauseScheduleResumeStatusPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeStatusPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePauseScheduleResumeStatus) *SubscriptionSchedulePauseScheduleResumeStatus {
+		return &v
+	}).(SubscriptionSchedulePauseScheduleResumeStatusPtrOutput)
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusOutput) Error() SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseScheduleResumeStatus) *SubscriptionSchedulePauseScheduleResumeStatusError {
+		return v.Error
+	}).(SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput)
+}
+
+// The lifecycle state of the resume operation.
+func (o SubscriptionSchedulePauseScheduleResumeStatusOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseScheduleResumeStatus) *string { return v.Type }).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseScheduleResumeStatusPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseScheduleResumeStatusPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseScheduleResumeStatus)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusPtrOutput) ToSubscriptionSchedulePauseScheduleResumeStatusPtrOutput() SubscriptionSchedulePauseScheduleResumeStatusPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusPtrOutput) ToSubscriptionSchedulePauseScheduleResumeStatusPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeStatusPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusPtrOutput) Elem() SubscriptionSchedulePauseScheduleResumeStatusOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseScheduleResumeStatus) SubscriptionSchedulePauseScheduleResumeStatus {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePauseScheduleResumeStatus
+		return ret
+	}).(SubscriptionSchedulePauseScheduleResumeStatusOutput)
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusPtrOutput) Error() SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseScheduleResumeStatus) *SubscriptionSchedulePauseScheduleResumeStatusError {
+		if v == nil {
+			return nil
+		}
+		return v.Error
+	}).(SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput)
+}
+
+// The lifecycle state of the resume operation.
+func (o SubscriptionSchedulePauseScheduleResumeStatusPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseScheduleResumeStatus) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseScheduleResumeStatusError struct {
+	// A machine-readable error code.
+	Code *string `pulumi:"code"`
+	// A description of the error.
+	Message *string `pulumi:"message"`
+}
+
+// SubscriptionSchedulePauseScheduleResumeStatusErrorInput is an input type that accepts SubscriptionSchedulePauseScheduleResumeStatusErrorArgs and SubscriptionSchedulePauseScheduleResumeStatusErrorOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseScheduleResumeStatusErrorInput` via:
+//
+//	SubscriptionSchedulePauseScheduleResumeStatusErrorArgs{...}
+type SubscriptionSchedulePauseScheduleResumeStatusErrorInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseScheduleResumeStatusErrorOutput() SubscriptionSchedulePauseScheduleResumeStatusErrorOutput
+	ToSubscriptionSchedulePauseScheduleResumeStatusErrorOutputWithContext(context.Context) SubscriptionSchedulePauseScheduleResumeStatusErrorOutput
+}
+
+type SubscriptionSchedulePauseScheduleResumeStatusErrorArgs struct {
+	// A machine-readable error code.
+	Code pulumi.StringPtrInput `pulumi:"code"`
+	// A description of the error.
+	Message pulumi.StringPtrInput `pulumi:"message"`
+}
+
+func (SubscriptionSchedulePauseScheduleResumeStatusErrorArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseScheduleResumeStatusError)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeStatusErrorArgs) ToSubscriptionSchedulePauseScheduleResumeStatusErrorOutput() SubscriptionSchedulePauseScheduleResumeStatusErrorOutput {
+	return i.ToSubscriptionSchedulePauseScheduleResumeStatusErrorOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeStatusErrorArgs) ToSubscriptionSchedulePauseScheduleResumeStatusErrorOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeStatusErrorOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseScheduleResumeStatusErrorOutput)
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeStatusErrorArgs) ToSubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput() SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput {
+	return i.ToSubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePauseScheduleResumeStatusErrorArgs) ToSubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseScheduleResumeStatusErrorOutput).ToSubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePauseScheduleResumeStatusErrorPtrInput is an input type that accepts SubscriptionSchedulePauseScheduleResumeStatusErrorArgs, SubscriptionSchedulePauseScheduleResumeStatusErrorPtr and SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePauseScheduleResumeStatusErrorPtrInput` via:
+//
+//	        SubscriptionSchedulePauseScheduleResumeStatusErrorArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePauseScheduleResumeStatusErrorPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput() SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput
+	ToSubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutputWithContext(context.Context) SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput
+}
+
+type subscriptionSchedulePauseScheduleResumeStatusErrorPtrType SubscriptionSchedulePauseScheduleResumeStatusErrorArgs
+
+func SubscriptionSchedulePauseScheduleResumeStatusErrorPtr(v *SubscriptionSchedulePauseScheduleResumeStatusErrorArgs) SubscriptionSchedulePauseScheduleResumeStatusErrorPtrInput {
+	return (*subscriptionSchedulePauseScheduleResumeStatusErrorPtrType)(v)
+}
+
+func (*subscriptionSchedulePauseScheduleResumeStatusErrorPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseScheduleResumeStatusError)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePauseScheduleResumeStatusErrorPtrType) ToSubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput() SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput {
+	return i.ToSubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePauseScheduleResumeStatusErrorPtrType) ToSubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput)
+}
+
+type SubscriptionSchedulePauseScheduleResumeStatusErrorOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseScheduleResumeStatusErrorOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePauseScheduleResumeStatusError)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusErrorOutput) ToSubscriptionSchedulePauseScheduleResumeStatusErrorOutput() SubscriptionSchedulePauseScheduleResumeStatusErrorOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusErrorOutput) ToSubscriptionSchedulePauseScheduleResumeStatusErrorOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeStatusErrorOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusErrorOutput) ToSubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput() SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput {
+	return o.ToSubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusErrorOutput) ToSubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePauseScheduleResumeStatusError) *SubscriptionSchedulePauseScheduleResumeStatusError {
+		return &v
+	}).(SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput)
+}
+
+// A machine-readable error code.
+func (o SubscriptionSchedulePauseScheduleResumeStatusErrorOutput) Code() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseScheduleResumeStatusError) *string { return v.Code }).(pulumi.StringPtrOutput)
+}
+
+// A description of the error.
+func (o SubscriptionSchedulePauseScheduleResumeStatusErrorOutput) Message() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePauseScheduleResumeStatusError) *string { return v.Message }).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePauseScheduleResumeStatusError)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput) ToSubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput() SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput) ToSubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput) Elem() SubscriptionSchedulePauseScheduleResumeStatusErrorOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseScheduleResumeStatusError) SubscriptionSchedulePauseScheduleResumeStatusError {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePauseScheduleResumeStatusError
+		return ret
+	}).(SubscriptionSchedulePauseScheduleResumeStatusErrorOutput)
+}
+
+// A machine-readable error code.
+func (o SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput) Code() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseScheduleResumeStatusError) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Code
+	}).(pulumi.StringPtrOutput)
+}
+
+// A description of the error.
+func (o SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput) Message() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePauseScheduleResumeStatusError) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Message
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePhase struct {
+	// A list of prices and quantities that will generate invoice items appended to the next invoice for this phase.
+	AddInvoiceItems []SubscriptionSchedulePhaseAddInvoiceItem `pulumi:"addInvoiceItems"`
+	// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the application owner's Stripe account during this phase of the schedule.
+	ApplicationFeePercent *float64                               `pulumi:"applicationFeePercent"`
+	AutomaticTax          *SubscriptionSchedulePhaseAutomaticTax `pulumi:"automaticTax"`
+	// Possible values are <span pulumi-lang-nodejs="`phaseStart`" pulumi-lang-dotnet="`PhaseStart`" pulumi-lang-go="`phaseStart`" pulumi-lang-python="`phase_start`" pulumi-lang-yaml="`phaseStart`" pulumi-lang-java="`phaseStart`" pulumi-lang-hcl="`phase_start`">`phaseStart`</span> or <span pulumi-lang-nodejs="`automatic`" pulumi-lang-dotnet="`Automatic`" pulumi-lang-go="`automatic`" pulumi-lang-python="`automatic`" pulumi-lang-yaml="`automatic`" pulumi-lang-java="`automatic`" pulumi-lang-hcl="`automatic`">`automatic`</span>. If <span pulumi-lang-nodejs="`phaseStart`" pulumi-lang-dotnet="`PhaseStart`" pulumi-lang-go="`phaseStart`" pulumi-lang-python="`phase_start`" pulumi-lang-yaml="`phaseStart`" pulumi-lang-java="`phaseStart`" pulumi-lang-hcl="`phase_start`">`phaseStart`</span> then billing cycle anchor of the subscription is set to the start of the phase when entering the phase. If <span pulumi-lang-nodejs="`automatic`" pulumi-lang-dotnet="`Automatic`" pulumi-lang-go="`automatic`" pulumi-lang-python="`automatic`" pulumi-lang-yaml="`automatic`" pulumi-lang-java="`automatic`" pulumi-lang-hcl="`automatic`">`automatic`</span> then the billing cycle anchor is automatically modified as needed when entering the phase. For more information, see the billing cycle [documentation](https://docs.stripe.com/billing/subscriptions/billing-cycle).
+	BillingCycleAnchor *string `pulumi:"billingCycleAnchor"`
+	// Define thresholds at which an invoice will be sent, and the subscription advanced to a new billing period
+	BillingThresholds *SubscriptionSchedulePhaseBillingThresholds `pulumi:"billingThresholds"`
+	// Either <span pulumi-lang-nodejs="`chargeAutomatically`" pulumi-lang-dotnet="`ChargeAutomatically`" pulumi-lang-go="`chargeAutomatically`" pulumi-lang-python="`charge_automatically`" pulumi-lang-yaml="`chargeAutomatically`" pulumi-lang-java="`chargeAutomatically`" pulumi-lang-hcl="`charge_automatically`">`chargeAutomatically`</span>, or <span pulumi-lang-nodejs="`sendInvoice`" pulumi-lang-dotnet="`SendInvoice`" pulumi-lang-go="`sendInvoice`" pulumi-lang-python="`send_invoice`" pulumi-lang-yaml="`sendInvoice`" pulumi-lang-java="`sendInvoice`" pulumi-lang-hcl="`send_invoice`">`sendInvoice`</span>. When charging automatically, Stripe will attempt to pay the underlying subscription at the end of each billing cycle using the default source attached to the customer. When sending an invoice, Stripe will email your customer an invoice with payment instructions and mark the subscription as <span pulumi-lang-nodejs="`active`" pulumi-lang-dotnet="`Active`" pulumi-lang-go="`active`" pulumi-lang-python="`active`" pulumi-lang-yaml="`active`" pulumi-lang-java="`active`" pulumi-lang-hcl="`active`">`active`</span>.
+	CollectionMethod *string `pulumi:"collectionMethod"`
+	// Three-letter [ISO currency code](https://www.iso.org/iso-4217-currency-codes.html), in lowercase. Must be a [supported currency](https://stripe.com/docs/currencies).
+	Currency *string `pulumi:"currency"`
+	// ID of the default payment method for the subscription schedule. It must belong to the customer associated with the subscription schedule. If not set, invoices will use the default payment method in the customer's invoice settings.
+	DefaultPaymentMethod *string `pulumi:"defaultPaymentMethod"`
+	// The default tax rates to apply to the subscription during this phase of the subscription schedule.
+	DefaultTaxRates []string `pulumi:"defaultTaxRates"`
+	// Subscription description, meant to be displayable to the customer. Use this field to optionally store an explanation of the subscription for rendering in Stripe surfaces and certain local payment methods UIs.
+	Description *string `pulumi:"description"`
+	// The stackable discounts that will be applied to the subscription on this phase. Subscription item discounts are applied before subscription discounts.
+	Discounts []SubscriptionSchedulePhaseDiscount `pulumi:"discounts"`
+	// The number of intervals the phase should last. If set, <span pulumi-lang-nodejs="`endDate`" pulumi-lang-dotnet="`EndDate`" pulumi-lang-go="`endDate`" pulumi-lang-python="`end_date`" pulumi-lang-yaml="`endDate`" pulumi-lang-java="`endDate`" pulumi-lang-hcl="`end_date`">`endDate`</span> must not be set.
+	Duration *SubscriptionSchedulePhaseDuration `pulumi:"duration"`
+	// The end of this phase of the subscription schedule.
+	EndDate *float64 `pulumi:"endDate"`
+	// The invoice settings applicable during this phase.
+	InvoiceSettings *SubscriptionSchedulePhaseInvoiceSettings `pulumi:"invoiceSettings"`
+	// Subscription items to configure the subscription to during this phase of the subscription schedule.
+	Items []SubscriptionSchedulePhaseItem `pulumi:"items"`
+	// Set of [key-value pairs](https://docs.stripe.com/api/metadata) that you can attach to a phase. Metadata on a schedule's phase will update the underlying subscription's <span pulumi-lang-nodejs="`metadata`" pulumi-lang-dotnet="`Metadata`" pulumi-lang-go="`metadata`" pulumi-lang-python="`metadata`" pulumi-lang-yaml="`metadata`" pulumi-lang-java="`metadata`" pulumi-lang-hcl="`metadata`">`metadata`</span> when the phase is entered. Updating the underlying subscription's <span pulumi-lang-nodejs="`metadata`" pulumi-lang-dotnet="`Metadata`" pulumi-lang-go="`metadata`" pulumi-lang-python="`metadata`" pulumi-lang-yaml="`metadata`" pulumi-lang-java="`metadata`" pulumi-lang-hcl="`metadata`">`metadata`</span> directly will not affect the current phase's <span pulumi-lang-nodejs="`metadata`" pulumi-lang-dotnet="`Metadata`" pulumi-lang-go="`metadata`" pulumi-lang-python="`metadata`" pulumi-lang-yaml="`metadata`" pulumi-lang-java="`metadata`" pulumi-lang-hcl="`metadata`">`metadata`</span>.
+	Metadata map[string]string `pulumi:"metadata"`
+	// The account (if any) the charge was made on behalf of for charges associated with the schedule's subscription. See the Connect documentation for details.
+	OnBehalfOf *string `pulumi:"onBehalfOf"`
+	// When transitioning phases, controls how prorations are handled (if any). Possible values are <span pulumi-lang-nodejs="`createProrations`" pulumi-lang-dotnet="`CreateProrations`" pulumi-lang-go="`createProrations`" pulumi-lang-python="`create_prorations`" pulumi-lang-yaml="`createProrations`" pulumi-lang-java="`createProrations`" pulumi-lang-hcl="`create_prorations`">`createProrations`</span>, <span pulumi-lang-nodejs="`none`" pulumi-lang-dotnet="`None`" pulumi-lang-go="`none`" pulumi-lang-python="`none`" pulumi-lang-yaml="`none`" pulumi-lang-java="`none`" pulumi-lang-hcl="`none`">`none`</span>, and <span pulumi-lang-nodejs="`alwaysInvoice`" pulumi-lang-dotnet="`AlwaysInvoice`" pulumi-lang-go="`alwaysInvoice`" pulumi-lang-python="`always_invoice`" pulumi-lang-yaml="`alwaysInvoice`" pulumi-lang-java="`alwaysInvoice`" pulumi-lang-hcl="`always_invoice`">`alwaysInvoice`</span>.
+	ProrationBehavior *string `pulumi:"prorationBehavior"`
+	// The start of this phase of the subscription schedule.
+	StartDate *float64 `pulumi:"startDate"`
+	// The account (if any) the associated subscription's payments will be attributed to for tax reporting, and where funds from each payment will be transferred to for each of the subscription's invoices.
+	TransferData *SubscriptionSchedulePhaseTransferData `pulumi:"transferData"`
+	// If set to true the entire phase is counted as a trial and the customer will not be charged for any fees.
+	Trial *bool `pulumi:"trial"`
+	// When the trial ends within the phase.
+	TrialEnd *float64 `pulumi:"trialEnd"`
+}
+
+// SubscriptionSchedulePhaseInput is an input type that accepts SubscriptionSchedulePhaseArgs and SubscriptionSchedulePhaseOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseInput` via:
+//
+//	SubscriptionSchedulePhaseArgs{...}
+type SubscriptionSchedulePhaseInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseOutput() SubscriptionSchedulePhaseOutput
+	ToSubscriptionSchedulePhaseOutputWithContext(context.Context) SubscriptionSchedulePhaseOutput
+}
+
+type SubscriptionSchedulePhaseArgs struct {
+	// A list of prices and quantities that will generate invoice items appended to the next invoice for this phase.
+	AddInvoiceItems SubscriptionSchedulePhaseAddInvoiceItemArrayInput `pulumi:"addInvoiceItems"`
+	// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the application owner's Stripe account during this phase of the schedule.
+	ApplicationFeePercent pulumi.Float64PtrInput                        `pulumi:"applicationFeePercent"`
+	AutomaticTax          SubscriptionSchedulePhaseAutomaticTaxPtrInput `pulumi:"automaticTax"`
+	// Possible values are <span pulumi-lang-nodejs="`phaseStart`" pulumi-lang-dotnet="`PhaseStart`" pulumi-lang-go="`phaseStart`" pulumi-lang-python="`phase_start`" pulumi-lang-yaml="`phaseStart`" pulumi-lang-java="`phaseStart`" pulumi-lang-hcl="`phase_start`">`phaseStart`</span> or <span pulumi-lang-nodejs="`automatic`" pulumi-lang-dotnet="`Automatic`" pulumi-lang-go="`automatic`" pulumi-lang-python="`automatic`" pulumi-lang-yaml="`automatic`" pulumi-lang-java="`automatic`" pulumi-lang-hcl="`automatic`">`automatic`</span>. If <span pulumi-lang-nodejs="`phaseStart`" pulumi-lang-dotnet="`PhaseStart`" pulumi-lang-go="`phaseStart`" pulumi-lang-python="`phase_start`" pulumi-lang-yaml="`phaseStart`" pulumi-lang-java="`phaseStart`" pulumi-lang-hcl="`phase_start`">`phaseStart`</span> then billing cycle anchor of the subscription is set to the start of the phase when entering the phase. If <span pulumi-lang-nodejs="`automatic`" pulumi-lang-dotnet="`Automatic`" pulumi-lang-go="`automatic`" pulumi-lang-python="`automatic`" pulumi-lang-yaml="`automatic`" pulumi-lang-java="`automatic`" pulumi-lang-hcl="`automatic`">`automatic`</span> then the billing cycle anchor is automatically modified as needed when entering the phase. For more information, see the billing cycle [documentation](https://docs.stripe.com/billing/subscriptions/billing-cycle).
+	BillingCycleAnchor pulumi.StringPtrInput `pulumi:"billingCycleAnchor"`
+	// Define thresholds at which an invoice will be sent, and the subscription advanced to a new billing period
+	BillingThresholds SubscriptionSchedulePhaseBillingThresholdsPtrInput `pulumi:"billingThresholds"`
+	// Either <span pulumi-lang-nodejs="`chargeAutomatically`" pulumi-lang-dotnet="`ChargeAutomatically`" pulumi-lang-go="`chargeAutomatically`" pulumi-lang-python="`charge_automatically`" pulumi-lang-yaml="`chargeAutomatically`" pulumi-lang-java="`chargeAutomatically`" pulumi-lang-hcl="`charge_automatically`">`chargeAutomatically`</span>, or <span pulumi-lang-nodejs="`sendInvoice`" pulumi-lang-dotnet="`SendInvoice`" pulumi-lang-go="`sendInvoice`" pulumi-lang-python="`send_invoice`" pulumi-lang-yaml="`sendInvoice`" pulumi-lang-java="`sendInvoice`" pulumi-lang-hcl="`send_invoice`">`sendInvoice`</span>. When charging automatically, Stripe will attempt to pay the underlying subscription at the end of each billing cycle using the default source attached to the customer. When sending an invoice, Stripe will email your customer an invoice with payment instructions and mark the subscription as <span pulumi-lang-nodejs="`active`" pulumi-lang-dotnet="`Active`" pulumi-lang-go="`active`" pulumi-lang-python="`active`" pulumi-lang-yaml="`active`" pulumi-lang-java="`active`" pulumi-lang-hcl="`active`">`active`</span>.
+	CollectionMethod pulumi.StringPtrInput `pulumi:"collectionMethod"`
+	// Three-letter [ISO currency code](https://www.iso.org/iso-4217-currency-codes.html), in lowercase. Must be a [supported currency](https://stripe.com/docs/currencies).
+	Currency pulumi.StringPtrInput `pulumi:"currency"`
+	// ID of the default payment method for the subscription schedule. It must belong to the customer associated with the subscription schedule. If not set, invoices will use the default payment method in the customer's invoice settings.
+	DefaultPaymentMethod pulumi.StringPtrInput `pulumi:"defaultPaymentMethod"`
+	// The default tax rates to apply to the subscription during this phase of the subscription schedule.
+	DefaultTaxRates pulumi.StringArrayInput `pulumi:"defaultTaxRates"`
+	// Subscription description, meant to be displayable to the customer. Use this field to optionally store an explanation of the subscription for rendering in Stripe surfaces and certain local payment methods UIs.
+	Description pulumi.StringPtrInput `pulumi:"description"`
+	// The stackable discounts that will be applied to the subscription on this phase. Subscription item discounts are applied before subscription discounts.
+	Discounts SubscriptionSchedulePhaseDiscountArrayInput `pulumi:"discounts"`
+	// The number of intervals the phase should last. If set, <span pulumi-lang-nodejs="`endDate`" pulumi-lang-dotnet="`EndDate`" pulumi-lang-go="`endDate`" pulumi-lang-python="`end_date`" pulumi-lang-yaml="`endDate`" pulumi-lang-java="`endDate`" pulumi-lang-hcl="`end_date`">`endDate`</span> must not be set.
+	Duration SubscriptionSchedulePhaseDurationPtrInput `pulumi:"duration"`
+	// The end of this phase of the subscription schedule.
+	EndDate pulumi.Float64PtrInput `pulumi:"endDate"`
+	// The invoice settings applicable during this phase.
+	InvoiceSettings SubscriptionSchedulePhaseInvoiceSettingsPtrInput `pulumi:"invoiceSettings"`
+	// Subscription items to configure the subscription to during this phase of the subscription schedule.
+	Items SubscriptionSchedulePhaseItemArrayInput `pulumi:"items"`
+	// Set of [key-value pairs](https://docs.stripe.com/api/metadata) that you can attach to a phase. Metadata on a schedule's phase will update the underlying subscription's <span pulumi-lang-nodejs="`metadata`" pulumi-lang-dotnet="`Metadata`" pulumi-lang-go="`metadata`" pulumi-lang-python="`metadata`" pulumi-lang-yaml="`metadata`" pulumi-lang-java="`metadata`" pulumi-lang-hcl="`metadata`">`metadata`</span> when the phase is entered. Updating the underlying subscription's <span pulumi-lang-nodejs="`metadata`" pulumi-lang-dotnet="`Metadata`" pulumi-lang-go="`metadata`" pulumi-lang-python="`metadata`" pulumi-lang-yaml="`metadata`" pulumi-lang-java="`metadata`" pulumi-lang-hcl="`metadata`">`metadata`</span> directly will not affect the current phase's <span pulumi-lang-nodejs="`metadata`" pulumi-lang-dotnet="`Metadata`" pulumi-lang-go="`metadata`" pulumi-lang-python="`metadata`" pulumi-lang-yaml="`metadata`" pulumi-lang-java="`metadata`" pulumi-lang-hcl="`metadata`">`metadata`</span>.
+	Metadata pulumi.StringMapInput `pulumi:"metadata"`
+	// The account (if any) the charge was made on behalf of for charges associated with the schedule's subscription. See the Connect documentation for details.
+	OnBehalfOf pulumi.StringPtrInput `pulumi:"onBehalfOf"`
+	// When transitioning phases, controls how prorations are handled (if any). Possible values are <span pulumi-lang-nodejs="`createProrations`" pulumi-lang-dotnet="`CreateProrations`" pulumi-lang-go="`createProrations`" pulumi-lang-python="`create_prorations`" pulumi-lang-yaml="`createProrations`" pulumi-lang-java="`createProrations`" pulumi-lang-hcl="`create_prorations`">`createProrations`</span>, <span pulumi-lang-nodejs="`none`" pulumi-lang-dotnet="`None`" pulumi-lang-go="`none`" pulumi-lang-python="`none`" pulumi-lang-yaml="`none`" pulumi-lang-java="`none`" pulumi-lang-hcl="`none`">`none`</span>, and <span pulumi-lang-nodejs="`alwaysInvoice`" pulumi-lang-dotnet="`AlwaysInvoice`" pulumi-lang-go="`alwaysInvoice`" pulumi-lang-python="`always_invoice`" pulumi-lang-yaml="`alwaysInvoice`" pulumi-lang-java="`alwaysInvoice`" pulumi-lang-hcl="`always_invoice`">`alwaysInvoice`</span>.
+	ProrationBehavior pulumi.StringPtrInput `pulumi:"prorationBehavior"`
+	// The start of this phase of the subscription schedule.
+	StartDate pulumi.Float64PtrInput `pulumi:"startDate"`
+	// The account (if any) the associated subscription's payments will be attributed to for tax reporting, and where funds from each payment will be transferred to for each of the subscription's invoices.
+	TransferData SubscriptionSchedulePhaseTransferDataPtrInput `pulumi:"transferData"`
+	// If set to true the entire phase is counted as a trial and the customer will not be charged for any fees.
+	Trial pulumi.BoolPtrInput `pulumi:"trial"`
+	// When the trial ends within the phase.
+	TrialEnd pulumi.Float64PtrInput `pulumi:"trialEnd"`
+}
+
+func (SubscriptionSchedulePhaseArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhase)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseArgs) ToSubscriptionSchedulePhaseOutput() SubscriptionSchedulePhaseOutput {
+	return i.ToSubscriptionSchedulePhaseOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseArgs) ToSubscriptionSchedulePhaseOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseOutput)
+}
+
+// SubscriptionSchedulePhaseArrayInput is an input type that accepts SubscriptionSchedulePhaseArray and SubscriptionSchedulePhaseArrayOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseArrayInput` via:
+//
+//	SubscriptionSchedulePhaseArray{ SubscriptionSchedulePhaseArgs{...} }
+type SubscriptionSchedulePhaseArrayInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseArrayOutput() SubscriptionSchedulePhaseArrayOutput
+	ToSubscriptionSchedulePhaseArrayOutputWithContext(context.Context) SubscriptionSchedulePhaseArrayOutput
+}
+
+type SubscriptionSchedulePhaseArray []SubscriptionSchedulePhaseInput
+
+func (SubscriptionSchedulePhaseArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePhase)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseArray) ToSubscriptionSchedulePhaseArrayOutput() SubscriptionSchedulePhaseArrayOutput {
+	return i.ToSubscriptionSchedulePhaseArrayOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseArray) ToSubscriptionSchedulePhaseArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseArrayOutput)
+}
+
+type SubscriptionSchedulePhaseOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhase)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseOutput) ToSubscriptionSchedulePhaseOutput() SubscriptionSchedulePhaseOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseOutput) ToSubscriptionSchedulePhaseOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseOutput {
+	return o
+}
+
+// A list of prices and quantities that will generate invoice items appended to the next invoice for this phase.
+func (o SubscriptionSchedulePhaseOutput) AddInvoiceItems() SubscriptionSchedulePhaseAddInvoiceItemArrayOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) []SubscriptionSchedulePhaseAddInvoiceItem { return v.AddInvoiceItems }).(SubscriptionSchedulePhaseAddInvoiceItemArrayOutput)
+}
+
+// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the application owner's Stripe account during this phase of the schedule.
+func (o SubscriptionSchedulePhaseOutput) ApplicationFeePercent() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *float64 { return v.ApplicationFeePercent }).(pulumi.Float64PtrOutput)
+}
+
+func (o SubscriptionSchedulePhaseOutput) AutomaticTax() SubscriptionSchedulePhaseAutomaticTaxPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *SubscriptionSchedulePhaseAutomaticTax { return v.AutomaticTax }).(SubscriptionSchedulePhaseAutomaticTaxPtrOutput)
+}
+
+// Possible values are <span pulumi-lang-nodejs="`phaseStart`" pulumi-lang-dotnet="`PhaseStart`" pulumi-lang-go="`phaseStart`" pulumi-lang-python="`phase_start`" pulumi-lang-yaml="`phaseStart`" pulumi-lang-java="`phaseStart`" pulumi-lang-hcl="`phase_start`">`phaseStart`</span> or <span pulumi-lang-nodejs="`automatic`" pulumi-lang-dotnet="`Automatic`" pulumi-lang-go="`automatic`" pulumi-lang-python="`automatic`" pulumi-lang-yaml="`automatic`" pulumi-lang-java="`automatic`" pulumi-lang-hcl="`automatic`">`automatic`</span>. If <span pulumi-lang-nodejs="`phaseStart`" pulumi-lang-dotnet="`PhaseStart`" pulumi-lang-go="`phaseStart`" pulumi-lang-python="`phase_start`" pulumi-lang-yaml="`phaseStart`" pulumi-lang-java="`phaseStart`" pulumi-lang-hcl="`phase_start`">`phaseStart`</span> then billing cycle anchor of the subscription is set to the start of the phase when entering the phase. If <span pulumi-lang-nodejs="`automatic`" pulumi-lang-dotnet="`Automatic`" pulumi-lang-go="`automatic`" pulumi-lang-python="`automatic`" pulumi-lang-yaml="`automatic`" pulumi-lang-java="`automatic`" pulumi-lang-hcl="`automatic`">`automatic`</span> then the billing cycle anchor is automatically modified as needed when entering the phase. For more information, see the billing cycle [documentation](https://docs.stripe.com/billing/subscriptions/billing-cycle).
+func (o SubscriptionSchedulePhaseOutput) BillingCycleAnchor() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *string { return v.BillingCycleAnchor }).(pulumi.StringPtrOutput)
+}
+
+// Define thresholds at which an invoice will be sent, and the subscription advanced to a new billing period
+func (o SubscriptionSchedulePhaseOutput) BillingThresholds() SubscriptionSchedulePhaseBillingThresholdsPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *SubscriptionSchedulePhaseBillingThresholds {
+		return v.BillingThresholds
+	}).(SubscriptionSchedulePhaseBillingThresholdsPtrOutput)
+}
+
+// Either <span pulumi-lang-nodejs="`chargeAutomatically`" pulumi-lang-dotnet="`ChargeAutomatically`" pulumi-lang-go="`chargeAutomatically`" pulumi-lang-python="`charge_automatically`" pulumi-lang-yaml="`chargeAutomatically`" pulumi-lang-java="`chargeAutomatically`" pulumi-lang-hcl="`charge_automatically`">`chargeAutomatically`</span>, or <span pulumi-lang-nodejs="`sendInvoice`" pulumi-lang-dotnet="`SendInvoice`" pulumi-lang-go="`sendInvoice`" pulumi-lang-python="`send_invoice`" pulumi-lang-yaml="`sendInvoice`" pulumi-lang-java="`sendInvoice`" pulumi-lang-hcl="`send_invoice`">`sendInvoice`</span>. When charging automatically, Stripe will attempt to pay the underlying subscription at the end of each billing cycle using the default source attached to the customer. When sending an invoice, Stripe will email your customer an invoice with payment instructions and mark the subscription as <span pulumi-lang-nodejs="`active`" pulumi-lang-dotnet="`Active`" pulumi-lang-go="`active`" pulumi-lang-python="`active`" pulumi-lang-yaml="`active`" pulumi-lang-java="`active`" pulumi-lang-hcl="`active`">`active`</span>.
+func (o SubscriptionSchedulePhaseOutput) CollectionMethod() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *string { return v.CollectionMethod }).(pulumi.StringPtrOutput)
+}
+
+// Three-letter [ISO currency code](https://www.iso.org/iso-4217-currency-codes.html), in lowercase. Must be a [supported currency](https://stripe.com/docs/currencies).
+func (o SubscriptionSchedulePhaseOutput) Currency() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *string { return v.Currency }).(pulumi.StringPtrOutput)
+}
+
+// ID of the default payment method for the subscription schedule. It must belong to the customer associated with the subscription schedule. If not set, invoices will use the default payment method in the customer's invoice settings.
+func (o SubscriptionSchedulePhaseOutput) DefaultPaymentMethod() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *string { return v.DefaultPaymentMethod }).(pulumi.StringPtrOutput)
+}
+
+// The default tax rates to apply to the subscription during this phase of the subscription schedule.
+func (o SubscriptionSchedulePhaseOutput) DefaultTaxRates() pulumi.StringArrayOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) []string { return v.DefaultTaxRates }).(pulumi.StringArrayOutput)
+}
+
+// Subscription description, meant to be displayable to the customer. Use this field to optionally store an explanation of the subscription for rendering in Stripe surfaces and certain local payment methods UIs.
+func (o SubscriptionSchedulePhaseOutput) Description() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *string { return v.Description }).(pulumi.StringPtrOutput)
+}
+
+// The stackable discounts that will be applied to the subscription on this phase. Subscription item discounts are applied before subscription discounts.
+func (o SubscriptionSchedulePhaseOutput) Discounts() SubscriptionSchedulePhaseDiscountArrayOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) []SubscriptionSchedulePhaseDiscount { return v.Discounts }).(SubscriptionSchedulePhaseDiscountArrayOutput)
+}
+
+// The number of intervals the phase should last. If set, <span pulumi-lang-nodejs="`endDate`" pulumi-lang-dotnet="`EndDate`" pulumi-lang-go="`endDate`" pulumi-lang-python="`end_date`" pulumi-lang-yaml="`endDate`" pulumi-lang-java="`endDate`" pulumi-lang-hcl="`end_date`">`endDate`</span> must not be set.
+func (o SubscriptionSchedulePhaseOutput) Duration() SubscriptionSchedulePhaseDurationPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *SubscriptionSchedulePhaseDuration { return v.Duration }).(SubscriptionSchedulePhaseDurationPtrOutput)
+}
+
+// The end of this phase of the subscription schedule.
+func (o SubscriptionSchedulePhaseOutput) EndDate() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *float64 { return v.EndDate }).(pulumi.Float64PtrOutput)
+}
+
+// The invoice settings applicable during this phase.
+func (o SubscriptionSchedulePhaseOutput) InvoiceSettings() SubscriptionSchedulePhaseInvoiceSettingsPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *SubscriptionSchedulePhaseInvoiceSettings { return v.InvoiceSettings }).(SubscriptionSchedulePhaseInvoiceSettingsPtrOutput)
+}
+
+// Subscription items to configure the subscription to during this phase of the subscription schedule.
+func (o SubscriptionSchedulePhaseOutput) Items() SubscriptionSchedulePhaseItemArrayOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) []SubscriptionSchedulePhaseItem { return v.Items }).(SubscriptionSchedulePhaseItemArrayOutput)
+}
+
+// Set of [key-value pairs](https://docs.stripe.com/api/metadata) that you can attach to a phase. Metadata on a schedule's phase will update the underlying subscription's <span pulumi-lang-nodejs="`metadata`" pulumi-lang-dotnet="`Metadata`" pulumi-lang-go="`metadata`" pulumi-lang-python="`metadata`" pulumi-lang-yaml="`metadata`" pulumi-lang-java="`metadata`" pulumi-lang-hcl="`metadata`">`metadata`</span> when the phase is entered. Updating the underlying subscription's <span pulumi-lang-nodejs="`metadata`" pulumi-lang-dotnet="`Metadata`" pulumi-lang-go="`metadata`" pulumi-lang-python="`metadata`" pulumi-lang-yaml="`metadata`" pulumi-lang-java="`metadata`" pulumi-lang-hcl="`metadata`">`metadata`</span> directly will not affect the current phase's <span pulumi-lang-nodejs="`metadata`" pulumi-lang-dotnet="`Metadata`" pulumi-lang-go="`metadata`" pulumi-lang-python="`metadata`" pulumi-lang-yaml="`metadata`" pulumi-lang-java="`metadata`" pulumi-lang-hcl="`metadata`">`metadata`</span>.
+func (o SubscriptionSchedulePhaseOutput) Metadata() pulumi.StringMapOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) map[string]string { return v.Metadata }).(pulumi.StringMapOutput)
+}
+
+// The account (if any) the charge was made on behalf of for charges associated with the schedule's subscription. See the Connect documentation for details.
+func (o SubscriptionSchedulePhaseOutput) OnBehalfOf() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *string { return v.OnBehalfOf }).(pulumi.StringPtrOutput)
+}
+
+// When transitioning phases, controls how prorations are handled (if any). Possible values are <span pulumi-lang-nodejs="`createProrations`" pulumi-lang-dotnet="`CreateProrations`" pulumi-lang-go="`createProrations`" pulumi-lang-python="`create_prorations`" pulumi-lang-yaml="`createProrations`" pulumi-lang-java="`createProrations`" pulumi-lang-hcl="`create_prorations`">`createProrations`</span>, <span pulumi-lang-nodejs="`none`" pulumi-lang-dotnet="`None`" pulumi-lang-go="`none`" pulumi-lang-python="`none`" pulumi-lang-yaml="`none`" pulumi-lang-java="`none`" pulumi-lang-hcl="`none`">`none`</span>, and <span pulumi-lang-nodejs="`alwaysInvoice`" pulumi-lang-dotnet="`AlwaysInvoice`" pulumi-lang-go="`alwaysInvoice`" pulumi-lang-python="`always_invoice`" pulumi-lang-yaml="`alwaysInvoice`" pulumi-lang-java="`alwaysInvoice`" pulumi-lang-hcl="`always_invoice`">`alwaysInvoice`</span>.
+func (o SubscriptionSchedulePhaseOutput) ProrationBehavior() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *string { return v.ProrationBehavior }).(pulumi.StringPtrOutput)
+}
+
+// The start of this phase of the subscription schedule.
+func (o SubscriptionSchedulePhaseOutput) StartDate() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *float64 { return v.StartDate }).(pulumi.Float64PtrOutput)
+}
+
+// The account (if any) the associated subscription's payments will be attributed to for tax reporting, and where funds from each payment will be transferred to for each of the subscription's invoices.
+func (o SubscriptionSchedulePhaseOutput) TransferData() SubscriptionSchedulePhaseTransferDataPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *SubscriptionSchedulePhaseTransferData { return v.TransferData }).(SubscriptionSchedulePhaseTransferDataPtrOutput)
+}
+
+// If set to true the entire phase is counted as a trial and the customer will not be charged for any fees.
+func (o SubscriptionSchedulePhaseOutput) Trial() pulumi.BoolPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *bool { return v.Trial }).(pulumi.BoolPtrOutput)
+}
+
+// When the trial ends within the phase.
+func (o SubscriptionSchedulePhaseOutput) TrialEnd() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhase) *float64 { return v.TrialEnd }).(pulumi.Float64PtrOutput)
+}
+
+type SubscriptionSchedulePhaseArrayOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePhase)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseArrayOutput) ToSubscriptionSchedulePhaseArrayOutput() SubscriptionSchedulePhaseArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseArrayOutput) ToSubscriptionSchedulePhaseArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseArrayOutput) Index(i pulumi.IntInput) SubscriptionSchedulePhaseOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) SubscriptionSchedulePhase {
+		return vs[0].([]SubscriptionSchedulePhase)[vs[1].(int)]
+	}).(SubscriptionSchedulePhaseOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItem struct {
+	// Controls whether discounts apply to this invoice item. Defaults to true if no value is provided.
+	Discountable *bool `pulumi:"discountable"`
+	// The stackable discounts that will be applied to the item.
+	Discounts []SubscriptionSchedulePhaseAddInvoiceItemDiscount `pulumi:"discounts"`
+	// Set of [key-value pairs](https://docs.stripe.com/api/metadata) that you can attach to an object. This can be useful for storing additional information about the object in a structured format.
+	Metadata map[string]string                              `pulumi:"metadata"`
+	Period   *SubscriptionSchedulePhaseAddInvoiceItemPeriod `pulumi:"period"`
+	// ID of the price used to generate the invoice item.
+	Price *string `pulumi:"price"`
+	// Data used to generate a new [Price](https://docs.stripe.com/api/prices) object inline. One of <span pulumi-lang-nodejs="`price`" pulumi-lang-dotnet="`Price`" pulumi-lang-go="`price`" pulumi-lang-python="`price`" pulumi-lang-yaml="`price`" pulumi-lang-java="`price`" pulumi-lang-hcl="`price`">`price`</span> or <span pulumi-lang-nodejs="`priceData`" pulumi-lang-dotnet="`PriceData`" pulumi-lang-go="`priceData`" pulumi-lang-python="`price_data`" pulumi-lang-yaml="`priceData`" pulumi-lang-java="`priceData`" pulumi-lang-hcl="`price_data`">`priceData`</span> is required.
+	PriceData *SubscriptionSchedulePhaseAddInvoiceItemPriceData `pulumi:"priceData"`
+	// The quantity of the invoice item.
+	Quantity *float64 `pulumi:"quantity"`
+	// The tax rates which apply to the item. When set, the <span pulumi-lang-nodejs="`defaultTaxRates`" pulumi-lang-dotnet="`DefaultTaxRates`" pulumi-lang-go="`defaultTaxRates`" pulumi-lang-python="`default_tax_rates`" pulumi-lang-yaml="`defaultTaxRates`" pulumi-lang-java="`defaultTaxRates`" pulumi-lang-hcl="`default_tax_rates`">`defaultTaxRates`</span> do not apply to this item.
+	TaxRates []string `pulumi:"taxRates"`
+}
+
+// SubscriptionSchedulePhaseAddInvoiceItemInput is an input type that accepts SubscriptionSchedulePhaseAddInvoiceItemArgs and SubscriptionSchedulePhaseAddInvoiceItemOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAddInvoiceItemInput` via:
+//
+//	SubscriptionSchedulePhaseAddInvoiceItemArgs{...}
+type SubscriptionSchedulePhaseAddInvoiceItemInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAddInvoiceItemOutput() SubscriptionSchedulePhaseAddInvoiceItemOutput
+	ToSubscriptionSchedulePhaseAddInvoiceItemOutputWithContext(context.Context) SubscriptionSchedulePhaseAddInvoiceItemOutput
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemArgs struct {
+	// Controls whether discounts apply to this invoice item. Defaults to true if no value is provided.
+	Discountable pulumi.BoolPtrInput `pulumi:"discountable"`
+	// The stackable discounts that will be applied to the item.
+	Discounts SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayInput `pulumi:"discounts"`
+	// Set of [key-value pairs](https://docs.stripe.com/api/metadata) that you can attach to an object. This can be useful for storing additional information about the object in a structured format.
+	Metadata pulumi.StringMapInput                                 `pulumi:"metadata"`
+	Period   SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrInput `pulumi:"period"`
+	// ID of the price used to generate the invoice item.
+	Price pulumi.StringPtrInput `pulumi:"price"`
+	// Data used to generate a new [Price](https://docs.stripe.com/api/prices) object inline. One of <span pulumi-lang-nodejs="`price`" pulumi-lang-dotnet="`Price`" pulumi-lang-go="`price`" pulumi-lang-python="`price`" pulumi-lang-yaml="`price`" pulumi-lang-java="`price`" pulumi-lang-hcl="`price`">`price`</span> or <span pulumi-lang-nodejs="`priceData`" pulumi-lang-dotnet="`PriceData`" pulumi-lang-go="`priceData`" pulumi-lang-python="`price_data`" pulumi-lang-yaml="`priceData`" pulumi-lang-java="`priceData`" pulumi-lang-hcl="`price_data`">`priceData`</span> is required.
+	PriceData SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrInput `pulumi:"priceData"`
+	// The quantity of the invoice item.
+	Quantity pulumi.Float64PtrInput `pulumi:"quantity"`
+	// The tax rates which apply to the item. When set, the <span pulumi-lang-nodejs="`defaultTaxRates`" pulumi-lang-dotnet="`DefaultTaxRates`" pulumi-lang-go="`defaultTaxRates`" pulumi-lang-python="`default_tax_rates`" pulumi-lang-yaml="`defaultTaxRates`" pulumi-lang-java="`defaultTaxRates`" pulumi-lang-hcl="`default_tax_rates`">`defaultTaxRates`</span> do not apply to this item.
+	TaxRates pulumi.StringArrayInput `pulumi:"taxRates"`
+}
+
+func (SubscriptionSchedulePhaseAddInvoiceItemArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItem)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemArgs) ToSubscriptionSchedulePhaseAddInvoiceItemOutput() SubscriptionSchedulePhaseAddInvoiceItemOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemArgs) ToSubscriptionSchedulePhaseAddInvoiceItemOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemOutput)
+}
+
+// SubscriptionSchedulePhaseAddInvoiceItemArrayInput is an input type that accepts SubscriptionSchedulePhaseAddInvoiceItemArray and SubscriptionSchedulePhaseAddInvoiceItemArrayOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAddInvoiceItemArrayInput` via:
+//
+//	SubscriptionSchedulePhaseAddInvoiceItemArray{ SubscriptionSchedulePhaseAddInvoiceItemArgs{...} }
+type SubscriptionSchedulePhaseAddInvoiceItemArrayInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAddInvoiceItemArrayOutput() SubscriptionSchedulePhaseAddInvoiceItemArrayOutput
+	ToSubscriptionSchedulePhaseAddInvoiceItemArrayOutputWithContext(context.Context) SubscriptionSchedulePhaseAddInvoiceItemArrayOutput
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemArray []SubscriptionSchedulePhaseAddInvoiceItemInput
+
+func (SubscriptionSchedulePhaseAddInvoiceItemArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePhaseAddInvoiceItem)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemArray) ToSubscriptionSchedulePhaseAddInvoiceItemArrayOutput() SubscriptionSchedulePhaseAddInvoiceItemArrayOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemArrayOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemArray) ToSubscriptionSchedulePhaseAddInvoiceItemArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemArrayOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAddInvoiceItemOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItem)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemOutput) ToSubscriptionSchedulePhaseAddInvoiceItemOutput() SubscriptionSchedulePhaseAddInvoiceItemOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemOutput) ToSubscriptionSchedulePhaseAddInvoiceItemOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemOutput {
+	return o
+}
+
+// Controls whether discounts apply to this invoice item. Defaults to true if no value is provided.
+func (o SubscriptionSchedulePhaseAddInvoiceItemOutput) Discountable() pulumi.BoolPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItem) *bool { return v.Discountable }).(pulumi.BoolPtrOutput)
+}
+
+// The stackable discounts that will be applied to the item.
+func (o SubscriptionSchedulePhaseAddInvoiceItemOutput) Discounts() SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItem) []SubscriptionSchedulePhaseAddInvoiceItemDiscount {
+		return v.Discounts
+	}).(SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput)
+}
+
+// Set of [key-value pairs](https://docs.stripe.com/api/metadata) that you can attach to an object. This can be useful for storing additional information about the object in a structured format.
+func (o SubscriptionSchedulePhaseAddInvoiceItemOutput) Metadata() pulumi.StringMapOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItem) map[string]string { return v.Metadata }).(pulumi.StringMapOutput)
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemOutput) Period() SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItem) *SubscriptionSchedulePhaseAddInvoiceItemPeriod {
+		return v.Period
+	}).(SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput)
+}
+
+// ID of the price used to generate the invoice item.
+func (o SubscriptionSchedulePhaseAddInvoiceItemOutput) Price() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItem) *string { return v.Price }).(pulumi.StringPtrOutput)
+}
+
+// Data used to generate a new [Price](https://docs.stripe.com/api/prices) object inline. One of <span pulumi-lang-nodejs="`price`" pulumi-lang-dotnet="`Price`" pulumi-lang-go="`price`" pulumi-lang-python="`price`" pulumi-lang-yaml="`price`" pulumi-lang-java="`price`" pulumi-lang-hcl="`price`">`price`</span> or <span pulumi-lang-nodejs="`priceData`" pulumi-lang-dotnet="`PriceData`" pulumi-lang-go="`priceData`" pulumi-lang-python="`price_data`" pulumi-lang-yaml="`priceData`" pulumi-lang-java="`priceData`" pulumi-lang-hcl="`price_data`">`priceData`</span> is required.
+func (o SubscriptionSchedulePhaseAddInvoiceItemOutput) PriceData() SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItem) *SubscriptionSchedulePhaseAddInvoiceItemPriceData {
+		return v.PriceData
+	}).(SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput)
+}
+
+// The quantity of the invoice item.
+func (o SubscriptionSchedulePhaseAddInvoiceItemOutput) Quantity() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItem) *float64 { return v.Quantity }).(pulumi.Float64PtrOutput)
+}
+
+// The tax rates which apply to the item. When set, the <span pulumi-lang-nodejs="`defaultTaxRates`" pulumi-lang-dotnet="`DefaultTaxRates`" pulumi-lang-go="`defaultTaxRates`" pulumi-lang-python="`default_tax_rates`" pulumi-lang-yaml="`defaultTaxRates`" pulumi-lang-java="`defaultTaxRates`" pulumi-lang-hcl="`default_tax_rates`">`defaultTaxRates`</span> do not apply to this item.
+func (o SubscriptionSchedulePhaseAddInvoiceItemOutput) TaxRates() pulumi.StringArrayOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItem) []string { return v.TaxRates }).(pulumi.StringArrayOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemArrayOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAddInvoiceItemArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePhaseAddInvoiceItem)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemArrayOutput) ToSubscriptionSchedulePhaseAddInvoiceItemArrayOutput() SubscriptionSchedulePhaseAddInvoiceItemArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemArrayOutput) ToSubscriptionSchedulePhaseAddInvoiceItemArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemArrayOutput) Index(i pulumi.IntInput) SubscriptionSchedulePhaseAddInvoiceItemOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) SubscriptionSchedulePhaseAddInvoiceItem {
+		return vs[0].([]SubscriptionSchedulePhaseAddInvoiceItem)[vs[1].(int)]
+	}).(SubscriptionSchedulePhaseAddInvoiceItemOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemDiscount struct {
+	// ID of the coupon to create a new discount for.
+	Coupon *string `pulumi:"coupon"`
+	// ID of an existing discount on the object (or one of its ancestors) to reuse.
+	Discount *string `pulumi:"discount"`
+	// ID of the promotion code to create a new discount for.
+	PromotionCode *string `pulumi:"promotionCode"`
+}
+
+// SubscriptionSchedulePhaseAddInvoiceItemDiscountInput is an input type that accepts SubscriptionSchedulePhaseAddInvoiceItemDiscountArgs and SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAddInvoiceItemDiscountInput` via:
+//
+//	SubscriptionSchedulePhaseAddInvoiceItemDiscountArgs{...}
+type SubscriptionSchedulePhaseAddInvoiceItemDiscountInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAddInvoiceItemDiscountOutput() SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput
+	ToSubscriptionSchedulePhaseAddInvoiceItemDiscountOutputWithContext(context.Context) SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemDiscountArgs struct {
+	// ID of the coupon to create a new discount for.
+	Coupon pulumi.StringPtrInput `pulumi:"coupon"`
+	// ID of an existing discount on the object (or one of its ancestors) to reuse.
+	Discount pulumi.StringPtrInput `pulumi:"discount"`
+	// ID of the promotion code to create a new discount for.
+	PromotionCode pulumi.StringPtrInput `pulumi:"promotionCode"`
+}
+
+func (SubscriptionSchedulePhaseAddInvoiceItemDiscountArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemDiscount)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemDiscountArgs) ToSubscriptionSchedulePhaseAddInvoiceItemDiscountOutput() SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemDiscountOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemDiscountArgs) ToSubscriptionSchedulePhaseAddInvoiceItemDiscountOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput)
+}
+
+// SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayInput is an input type that accepts SubscriptionSchedulePhaseAddInvoiceItemDiscountArray and SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayInput` via:
+//
+//	SubscriptionSchedulePhaseAddInvoiceItemDiscountArray{ SubscriptionSchedulePhaseAddInvoiceItemDiscountArgs{...} }
+type SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput() SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput
+	ToSubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutputWithContext(context.Context) SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemDiscountArray []SubscriptionSchedulePhaseAddInvoiceItemDiscountInput
+
+func (SubscriptionSchedulePhaseAddInvoiceItemDiscountArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePhaseAddInvoiceItemDiscount)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemDiscountArray) ToSubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput() SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemDiscountArray) ToSubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemDiscount)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput) ToSubscriptionSchedulePhaseAddInvoiceItemDiscountOutput() SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput) ToSubscriptionSchedulePhaseAddInvoiceItemDiscountOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput {
+	return o
+}
+
+// ID of the coupon to create a new discount for.
+func (o SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput) Coupon() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItemDiscount) *string { return v.Coupon }).(pulumi.StringPtrOutput)
+}
+
+// ID of an existing discount on the object (or one of its ancestors) to reuse.
+func (o SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput) Discount() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItemDiscount) *string { return v.Discount }).(pulumi.StringPtrOutput)
+}
+
+// ID of the promotion code to create a new discount for.
+func (o SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput) PromotionCode() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItemDiscount) *string { return v.PromotionCode }).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePhaseAddInvoiceItemDiscount)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput) ToSubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput() SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput) ToSubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput) Index(i pulumi.IntInput) SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) SubscriptionSchedulePhaseAddInvoiceItemDiscount {
+		return vs[0].([]SubscriptionSchedulePhaseAddInvoiceItemDiscount)[vs[1].(int)]
+	}).(SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPeriod struct {
+	End   SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd   `pulumi:"end"`
+	Start SubscriptionSchedulePhaseAddInvoiceItemPeriodStart `pulumi:"start"`
+}
+
+// SubscriptionSchedulePhaseAddInvoiceItemPeriodInput is an input type that accepts SubscriptionSchedulePhaseAddInvoiceItemPeriodArgs and SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAddInvoiceItemPeriodInput` via:
+//
+//	SubscriptionSchedulePhaseAddInvoiceItemPeriodArgs{...}
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAddInvoiceItemPeriodOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput
+	ToSubscriptionSchedulePhaseAddInvoiceItemPeriodOutputWithContext(context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodArgs struct {
+	End   SubscriptionSchedulePhaseAddInvoiceItemPeriodEndInput   `pulumi:"end"`
+	Start SubscriptionSchedulePhaseAddInvoiceItemPeriodStartInput `pulumi:"start"`
+}
+
+func (SubscriptionSchedulePhaseAddInvoiceItemPeriodArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPeriod)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPeriodArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemPeriodOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPeriodArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput)
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPeriodArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPeriodArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput).ToSubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrInput is an input type that accepts SubscriptionSchedulePhaseAddInvoiceItemPeriodArgs, SubscriptionSchedulePhaseAddInvoiceItemPeriodPtr and SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrInput` via:
+//
+//	        SubscriptionSchedulePhaseAddInvoiceItemPeriodArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput
+	ToSubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutputWithContext(context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput
+}
+
+type subscriptionSchedulePhaseAddInvoiceItemPeriodPtrType SubscriptionSchedulePhaseAddInvoiceItemPeriodArgs
+
+func SubscriptionSchedulePhaseAddInvoiceItemPeriodPtr(v *SubscriptionSchedulePhaseAddInvoiceItemPeriodArgs) SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrInput {
+	return (*subscriptionSchedulePhaseAddInvoiceItemPeriodPtrType)(v)
+}
+
+func (*subscriptionSchedulePhaseAddInvoiceItemPeriodPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseAddInvoiceItemPeriod)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePhaseAddInvoiceItemPeriodPtrType) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePhaseAddInvoiceItemPeriodPtrType) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPeriod)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput {
+	return o.ToSubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePhaseAddInvoiceItemPeriod) *SubscriptionSchedulePhaseAddInvoiceItemPeriod {
+		return &v
+	}).(SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput)
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput) End() SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItemPeriod) SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd {
+		return v.End
+	}).(SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput)
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput) Start() SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItemPeriod) SubscriptionSchedulePhaseAddInvoiceItemPeriodStart {
+		return v.Start
+	}).(SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseAddInvoiceItemPeriod)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput) Elem() SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPeriod) SubscriptionSchedulePhaseAddInvoiceItemPeriod {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePhaseAddInvoiceItemPeriod
+		return ret
+	}).(SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput)
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput) End() SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPeriod) *SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd {
+		if v == nil {
+			return nil
+		}
+		return &v.End
+	}).(SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput)
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput) Start() SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPeriod) *SubscriptionSchedulePhaseAddInvoiceItemPeriodStart {
+		if v == nil {
+			return nil
+		}
+		return &v.Start
+	}).(SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd struct {
+	// A precise Unix timestamp for the end of the invoice item period. Must be greater than or equal to `period.start`.
+	Timestamp *float64 `pulumi:"timestamp"`
+	// Select how to calculate the end of the invoice item period.
+	Type string `pulumi:"type"`
+}
+
+// SubscriptionSchedulePhaseAddInvoiceItemPeriodEndInput is an input type that accepts SubscriptionSchedulePhaseAddInvoiceItemPeriodEndArgs and SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAddInvoiceItemPeriodEndInput` via:
+//
+//	SubscriptionSchedulePhaseAddInvoiceItemPeriodEndArgs{...}
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodEndInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput
+	ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutputWithContext(context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodEndArgs struct {
+	// A precise Unix timestamp for the end of the invoice item period. Must be greater than or equal to `period.start`.
+	Timestamp pulumi.Float64PtrInput `pulumi:"timestamp"`
+	// Select how to calculate the end of the invoice item period.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (SubscriptionSchedulePhaseAddInvoiceItemPeriodEndArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPeriodEndArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPeriodEndArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput)
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPeriodEndArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPeriodEndArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput).ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrInput is an input type that accepts SubscriptionSchedulePhaseAddInvoiceItemPeriodEndArgs, SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtr and SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrInput` via:
+//
+//	        SubscriptionSchedulePhaseAddInvoiceItemPeriodEndArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput
+	ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutputWithContext(context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput
+}
+
+type subscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrType SubscriptionSchedulePhaseAddInvoiceItemPeriodEndArgs
+
+func SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtr(v *SubscriptionSchedulePhaseAddInvoiceItemPeriodEndArgs) SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrInput {
+	return (*subscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrType)(v)
+}
+
+func (*subscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrType) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrType) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput {
+	return o.ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd) *SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd {
+		return &v
+	}).(SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput)
+}
+
+// A precise Unix timestamp for the end of the invoice item period. Must be greater than or equal to `period.start`.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput) Timestamp() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd) *float64 { return v.Timestamp }).(pulumi.Float64PtrOutput)
+}
+
+// Select how to calculate the end of the invoice item period.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput) Elem() SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd) SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd
+		return ret
+	}).(SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput)
+}
+
+// A precise Unix timestamp for the end of the invoice item period. Must be greater than or equal to `period.start`.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput) Timestamp() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.Timestamp
+	}).(pulumi.Float64PtrOutput)
+}
+
+// Select how to calculate the end of the invoice item period.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPeriodEnd) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodStart struct {
+	// A precise Unix timestamp for the start of the invoice item period. Must be less than or equal to `period.end`.
+	Timestamp *float64 `pulumi:"timestamp"`
+	// Select how to calculate the start of the invoice item period.
+	Type string `pulumi:"type"`
+}
+
+// SubscriptionSchedulePhaseAddInvoiceItemPeriodStartInput is an input type that accepts SubscriptionSchedulePhaseAddInvoiceItemPeriodStartArgs and SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAddInvoiceItemPeriodStartInput` via:
+//
+//	SubscriptionSchedulePhaseAddInvoiceItemPeriodStartArgs{...}
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodStartInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput
+	ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutputWithContext(context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodStartArgs struct {
+	// A precise Unix timestamp for the start of the invoice item period. Must be less than or equal to `period.end`.
+	Timestamp pulumi.Float64PtrInput `pulumi:"timestamp"`
+	// Select how to calculate the start of the invoice item period.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (SubscriptionSchedulePhaseAddInvoiceItemPeriodStartArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPeriodStart)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPeriodStartArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPeriodStartArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput)
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPeriodStartArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPeriodStartArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput).ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrInput is an input type that accepts SubscriptionSchedulePhaseAddInvoiceItemPeriodStartArgs, SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtr and SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrInput` via:
+//
+//	        SubscriptionSchedulePhaseAddInvoiceItemPeriodStartArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput
+	ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutputWithContext(context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput
+}
+
+type subscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrType SubscriptionSchedulePhaseAddInvoiceItemPeriodStartArgs
+
+func SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtr(v *SubscriptionSchedulePhaseAddInvoiceItemPeriodStartArgs) SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrInput {
+	return (*subscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrType)(v)
+}
+
+func (*subscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseAddInvoiceItemPeriodStart)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrType) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrType) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPeriodStart)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput {
+	return o.ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePhaseAddInvoiceItemPeriodStart) *SubscriptionSchedulePhaseAddInvoiceItemPeriodStart {
+		return &v
+	}).(SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput)
+}
+
+// A precise Unix timestamp for the start of the invoice item period. Must be less than or equal to `period.end`.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput) Timestamp() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItemPeriodStart) *float64 { return v.Timestamp }).(pulumi.Float64PtrOutput)
+}
+
+// Select how to calculate the start of the invoice item period.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItemPeriodStart) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseAddInvoiceItemPeriodStart)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput) Elem() SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPeriodStart) SubscriptionSchedulePhaseAddInvoiceItemPeriodStart {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePhaseAddInvoiceItemPeriodStart
+		return ret
+	}).(SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput)
+}
+
+// A precise Unix timestamp for the start of the invoice item period. Must be less than or equal to `period.end`.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput) Timestamp() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPeriodStart) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.Timestamp
+	}).(pulumi.Float64PtrOutput)
+}
+
+// Select how to calculate the start of the invoice item period.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPeriodStart) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPriceData struct {
+	// Three-letter [ISO currency code](https://www.iso.org/iso-4217-currency-codes.html), in lowercase. Must be a [supported currency](https://stripe.com/docs/currencies).
+	Currency string `pulumi:"currency"`
+	// The ID of the [Product](https://docs.stripe.com/api/products) that this [Price](https://docs.stripe.com/api/prices) will belong to.
+	Product string `pulumi:"product"`
+	// Only required if a [default tax behavior](<https://docs.stripe.com/tax/products-prices-tax-categories-tax-behavior#setting-a-default-tax-behavior-(recommended)>) was not provided in the Stripe Tax settings. Specifies whether the price is considered inclusive of taxes or exclusive of taxes. One of <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span>, <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, or <span pulumi-lang-nodejs="`unspecified`" pulumi-lang-dotnet="`Unspecified`" pulumi-lang-go="`unspecified`" pulumi-lang-python="`unspecified`" pulumi-lang-yaml="`unspecified`" pulumi-lang-java="`unspecified`" pulumi-lang-hcl="`unspecified`">`unspecified`</span>. Once specified as either <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span> or <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, it cannot be changed.
+	TaxBehavior *string `pulumi:"taxBehavior"`
+	// A positive integer in cents (or local equivalent) (or 0 for a free price) representing how much to charge or a negative integer representing the amount to credit to the customer.
+	UnitAmount *float64 `pulumi:"unitAmount"`
+	// Same as <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span>, but accepts a decimal value in cents (or local equivalent) with at most 12 decimal places. Only one of <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span> and <span pulumi-lang-nodejs="`unitAmountDecimal`" pulumi-lang-dotnet="`UnitAmountDecimal`" pulumi-lang-go="`unitAmountDecimal`" pulumi-lang-python="`unit_amount_decimal`" pulumi-lang-yaml="`unitAmountDecimal`" pulumi-lang-java="`unitAmountDecimal`" pulumi-lang-hcl="`unit_amount_decimal`">`unitAmountDecimal`</span> can be set.
+	UnitAmountDecimal *float64 `pulumi:"unitAmountDecimal"`
+}
+
+// SubscriptionSchedulePhaseAddInvoiceItemPriceDataInput is an input type that accepts SubscriptionSchedulePhaseAddInvoiceItemPriceDataArgs and SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAddInvoiceItemPriceDataInput` via:
+//
+//	SubscriptionSchedulePhaseAddInvoiceItemPriceDataArgs{...}
+type SubscriptionSchedulePhaseAddInvoiceItemPriceDataInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput() SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput
+	ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataOutputWithContext(context.Context) SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPriceDataArgs struct {
+	// Three-letter [ISO currency code](https://www.iso.org/iso-4217-currency-codes.html), in lowercase. Must be a [supported currency](https://stripe.com/docs/currencies).
+	Currency pulumi.StringInput `pulumi:"currency"`
+	// The ID of the [Product](https://docs.stripe.com/api/products) that this [Price](https://docs.stripe.com/api/prices) will belong to.
+	Product pulumi.StringInput `pulumi:"product"`
+	// Only required if a [default tax behavior](<https://docs.stripe.com/tax/products-prices-tax-categories-tax-behavior#setting-a-default-tax-behavior-(recommended)>) was not provided in the Stripe Tax settings. Specifies whether the price is considered inclusive of taxes or exclusive of taxes. One of <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span>, <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, or <span pulumi-lang-nodejs="`unspecified`" pulumi-lang-dotnet="`Unspecified`" pulumi-lang-go="`unspecified`" pulumi-lang-python="`unspecified`" pulumi-lang-yaml="`unspecified`" pulumi-lang-java="`unspecified`" pulumi-lang-hcl="`unspecified`">`unspecified`</span>. Once specified as either <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span> or <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, it cannot be changed.
+	TaxBehavior pulumi.StringPtrInput `pulumi:"taxBehavior"`
+	// A positive integer in cents (or local equivalent) (or 0 for a free price) representing how much to charge or a negative integer representing the amount to credit to the customer.
+	UnitAmount pulumi.Float64PtrInput `pulumi:"unitAmount"`
+	// Same as <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span>, but accepts a decimal value in cents (or local equivalent) with at most 12 decimal places. Only one of <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span> and <span pulumi-lang-nodejs="`unitAmountDecimal`" pulumi-lang-dotnet="`UnitAmountDecimal`" pulumi-lang-go="`unitAmountDecimal`" pulumi-lang-python="`unit_amount_decimal`" pulumi-lang-yaml="`unitAmountDecimal`" pulumi-lang-java="`unitAmountDecimal`" pulumi-lang-hcl="`unit_amount_decimal`">`unitAmountDecimal`</span> can be set.
+	UnitAmountDecimal pulumi.Float64PtrInput `pulumi:"unitAmountDecimal"`
+}
+
+func (SubscriptionSchedulePhaseAddInvoiceItemPriceDataArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPriceData)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPriceDataArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput() SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPriceDataArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput)
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPriceDataArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAddInvoiceItemPriceDataArgs) ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput).ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrInput is an input type that accepts SubscriptionSchedulePhaseAddInvoiceItemPriceDataArgs, SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtr and SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrInput` via:
+//
+//	        SubscriptionSchedulePhaseAddInvoiceItemPriceDataArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput
+	ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutputWithContext(context.Context) SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput
+}
+
+type subscriptionSchedulePhaseAddInvoiceItemPriceDataPtrType SubscriptionSchedulePhaseAddInvoiceItemPriceDataArgs
+
+func SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtr(v *SubscriptionSchedulePhaseAddInvoiceItemPriceDataArgs) SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrInput {
+	return (*subscriptionSchedulePhaseAddInvoiceItemPriceDataPtrType)(v)
+}
+
+func (*subscriptionSchedulePhaseAddInvoiceItemPriceDataPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseAddInvoiceItemPriceData)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePhaseAddInvoiceItemPriceDataPtrType) ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput {
+	return i.ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePhaseAddInvoiceItemPriceDataPtrType) ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPriceData)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput() SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput {
+	return o.ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePhaseAddInvoiceItemPriceData) *SubscriptionSchedulePhaseAddInvoiceItemPriceData {
+		return &v
+	}).(SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput)
+}
+
+// Three-letter [ISO currency code](https://www.iso.org/iso-4217-currency-codes.html), in lowercase. Must be a [supported currency](https://stripe.com/docs/currencies).
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput) Currency() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItemPriceData) string { return v.Currency }).(pulumi.StringOutput)
+}
+
+// The ID of the [Product](https://docs.stripe.com/api/products) that this [Price](https://docs.stripe.com/api/prices) will belong to.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput) Product() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItemPriceData) string { return v.Product }).(pulumi.StringOutput)
+}
+
+// Only required if a [default tax behavior](<https://docs.stripe.com/tax/products-prices-tax-categories-tax-behavior#setting-a-default-tax-behavior-(recommended)>) was not provided in the Stripe Tax settings. Specifies whether the price is considered inclusive of taxes or exclusive of taxes. One of <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span>, <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, or <span pulumi-lang-nodejs="`unspecified`" pulumi-lang-dotnet="`Unspecified`" pulumi-lang-go="`unspecified`" pulumi-lang-python="`unspecified`" pulumi-lang-yaml="`unspecified`" pulumi-lang-java="`unspecified`" pulumi-lang-hcl="`unspecified`">`unspecified`</span>. Once specified as either <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span> or <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, it cannot be changed.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput) TaxBehavior() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItemPriceData) *string { return v.TaxBehavior }).(pulumi.StringPtrOutput)
+}
+
+// A positive integer in cents (or local equivalent) (or 0 for a free price) representing how much to charge or a negative integer representing the amount to credit to the customer.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput) UnitAmount() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItemPriceData) *float64 { return v.UnitAmount }).(pulumi.Float64PtrOutput)
+}
+
+// Same as <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span>, but accepts a decimal value in cents (or local equivalent) with at most 12 decimal places. Only one of <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span> and <span pulumi-lang-nodejs="`unitAmountDecimal`" pulumi-lang-dotnet="`UnitAmountDecimal`" pulumi-lang-go="`unitAmountDecimal`" pulumi-lang-python="`unit_amount_decimal`" pulumi-lang-yaml="`unitAmountDecimal`" pulumi-lang-java="`unitAmountDecimal`" pulumi-lang-hcl="`unit_amount_decimal`">`unitAmountDecimal`</span> can be set.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput) UnitAmountDecimal() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAddInvoiceItemPriceData) *float64 { return v.UnitAmountDecimal }).(pulumi.Float64PtrOutput)
+}
+
+type SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseAddInvoiceItemPriceData)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput() SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput) ToSubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput) Elem() SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPriceData) SubscriptionSchedulePhaseAddInvoiceItemPriceData {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePhaseAddInvoiceItemPriceData
+		return ret
+	}).(SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput)
+}
+
+// Three-letter [ISO currency code](https://www.iso.org/iso-4217-currency-codes.html), in lowercase. Must be a [supported currency](https://stripe.com/docs/currencies).
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput) Currency() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPriceData) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Currency
+	}).(pulumi.StringPtrOutput)
+}
+
+// The ID of the [Product](https://docs.stripe.com/api/products) that this [Price](https://docs.stripe.com/api/prices) will belong to.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput) Product() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPriceData) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Product
+	}).(pulumi.StringPtrOutput)
+}
+
+// Only required if a [default tax behavior](<https://docs.stripe.com/tax/products-prices-tax-categories-tax-behavior#setting-a-default-tax-behavior-(recommended)>) was not provided in the Stripe Tax settings. Specifies whether the price is considered inclusive of taxes or exclusive of taxes. One of <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span>, <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, or <span pulumi-lang-nodejs="`unspecified`" pulumi-lang-dotnet="`Unspecified`" pulumi-lang-go="`unspecified`" pulumi-lang-python="`unspecified`" pulumi-lang-yaml="`unspecified`" pulumi-lang-java="`unspecified`" pulumi-lang-hcl="`unspecified`">`unspecified`</span>. Once specified as either <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span> or <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, it cannot be changed.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput) TaxBehavior() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPriceData) *string {
+		if v == nil {
+			return nil
+		}
+		return v.TaxBehavior
+	}).(pulumi.StringPtrOutput)
+}
+
+// A positive integer in cents (or local equivalent) (or 0 for a free price) representing how much to charge or a negative integer representing the amount to credit to the customer.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput) UnitAmount() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPriceData) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.UnitAmount
+	}).(pulumi.Float64PtrOutput)
+}
+
+// Same as <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span>, but accepts a decimal value in cents (or local equivalent) with at most 12 decimal places. Only one of <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span> and <span pulumi-lang-nodejs="`unitAmountDecimal`" pulumi-lang-dotnet="`UnitAmountDecimal`" pulumi-lang-go="`unitAmountDecimal`" pulumi-lang-python="`unit_amount_decimal`" pulumi-lang-yaml="`unitAmountDecimal`" pulumi-lang-java="`unitAmountDecimal`" pulumi-lang-hcl="`unit_amount_decimal`">`unitAmountDecimal`</span> can be set.
+func (o SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput) UnitAmountDecimal() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAddInvoiceItemPriceData) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.UnitAmountDecimal
+	}).(pulumi.Float64PtrOutput)
+}
+
+type SubscriptionSchedulePhaseAutomaticTax struct {
+	// If Stripe disabled automatic tax, this enum describes why.
+	DisabledReason *string `pulumi:"disabledReason"`
+	// Whether Stripe automatically computes tax on invoices created during this phase.
+	Enabled bool `pulumi:"enabled"`
+	// The account that's liable for tax. If set, the business address and tax registrations required to perform the tax calculation are loaded from this account. The tax transaction is returned in the report of the connected account.
+	Liability *SubscriptionSchedulePhaseAutomaticTaxLiability `pulumi:"liability"`
+}
+
+// SubscriptionSchedulePhaseAutomaticTaxInput is an input type that accepts SubscriptionSchedulePhaseAutomaticTaxArgs and SubscriptionSchedulePhaseAutomaticTaxOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAutomaticTaxInput` via:
+//
+//	SubscriptionSchedulePhaseAutomaticTaxArgs{...}
+type SubscriptionSchedulePhaseAutomaticTaxInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAutomaticTaxOutput() SubscriptionSchedulePhaseAutomaticTaxOutput
+	ToSubscriptionSchedulePhaseAutomaticTaxOutputWithContext(context.Context) SubscriptionSchedulePhaseAutomaticTaxOutput
+}
+
+type SubscriptionSchedulePhaseAutomaticTaxArgs struct {
+	// If Stripe disabled automatic tax, this enum describes why.
+	DisabledReason pulumi.StringPtrInput `pulumi:"disabledReason"`
+	// Whether Stripe automatically computes tax on invoices created during this phase.
+	Enabled pulumi.BoolInput `pulumi:"enabled"`
+	// The account that's liable for tax. If set, the business address and tax registrations required to perform the tax calculation are loaded from this account. The tax transaction is returned in the report of the connected account.
+	Liability SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrInput `pulumi:"liability"`
+}
+
+func (SubscriptionSchedulePhaseAutomaticTaxArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAutomaticTax)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseAutomaticTaxArgs) ToSubscriptionSchedulePhaseAutomaticTaxOutput() SubscriptionSchedulePhaseAutomaticTaxOutput {
+	return i.ToSubscriptionSchedulePhaseAutomaticTaxOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAutomaticTaxArgs) ToSubscriptionSchedulePhaseAutomaticTaxOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAutomaticTaxOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAutomaticTaxOutput)
+}
+
+func (i SubscriptionSchedulePhaseAutomaticTaxArgs) ToSubscriptionSchedulePhaseAutomaticTaxPtrOutput() SubscriptionSchedulePhaseAutomaticTaxPtrOutput {
+	return i.ToSubscriptionSchedulePhaseAutomaticTaxPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAutomaticTaxArgs) ToSubscriptionSchedulePhaseAutomaticTaxPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAutomaticTaxPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAutomaticTaxOutput).ToSubscriptionSchedulePhaseAutomaticTaxPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePhaseAutomaticTaxPtrInput is an input type that accepts SubscriptionSchedulePhaseAutomaticTaxArgs, SubscriptionSchedulePhaseAutomaticTaxPtr and SubscriptionSchedulePhaseAutomaticTaxPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAutomaticTaxPtrInput` via:
+//
+//	        SubscriptionSchedulePhaseAutomaticTaxArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePhaseAutomaticTaxPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAutomaticTaxPtrOutput() SubscriptionSchedulePhaseAutomaticTaxPtrOutput
+	ToSubscriptionSchedulePhaseAutomaticTaxPtrOutputWithContext(context.Context) SubscriptionSchedulePhaseAutomaticTaxPtrOutput
+}
+
+type subscriptionSchedulePhaseAutomaticTaxPtrType SubscriptionSchedulePhaseAutomaticTaxArgs
+
+func SubscriptionSchedulePhaseAutomaticTaxPtr(v *SubscriptionSchedulePhaseAutomaticTaxArgs) SubscriptionSchedulePhaseAutomaticTaxPtrInput {
+	return (*subscriptionSchedulePhaseAutomaticTaxPtrType)(v)
+}
+
+func (*subscriptionSchedulePhaseAutomaticTaxPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseAutomaticTax)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePhaseAutomaticTaxPtrType) ToSubscriptionSchedulePhaseAutomaticTaxPtrOutput() SubscriptionSchedulePhaseAutomaticTaxPtrOutput {
+	return i.ToSubscriptionSchedulePhaseAutomaticTaxPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePhaseAutomaticTaxPtrType) ToSubscriptionSchedulePhaseAutomaticTaxPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAutomaticTaxPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAutomaticTaxPtrOutput)
+}
+
+type SubscriptionSchedulePhaseAutomaticTaxOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAutomaticTaxOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAutomaticTax)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAutomaticTaxOutput) ToSubscriptionSchedulePhaseAutomaticTaxOutput() SubscriptionSchedulePhaseAutomaticTaxOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAutomaticTaxOutput) ToSubscriptionSchedulePhaseAutomaticTaxOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAutomaticTaxOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAutomaticTaxOutput) ToSubscriptionSchedulePhaseAutomaticTaxPtrOutput() SubscriptionSchedulePhaseAutomaticTaxPtrOutput {
+	return o.ToSubscriptionSchedulePhaseAutomaticTaxPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePhaseAutomaticTaxOutput) ToSubscriptionSchedulePhaseAutomaticTaxPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAutomaticTaxPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePhaseAutomaticTax) *SubscriptionSchedulePhaseAutomaticTax {
+		return &v
+	}).(SubscriptionSchedulePhaseAutomaticTaxPtrOutput)
+}
+
+// If Stripe disabled automatic tax, this enum describes why.
+func (o SubscriptionSchedulePhaseAutomaticTaxOutput) DisabledReason() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAutomaticTax) *string { return v.DisabledReason }).(pulumi.StringPtrOutput)
+}
+
+// Whether Stripe automatically computes tax on invoices created during this phase.
+func (o SubscriptionSchedulePhaseAutomaticTaxOutput) Enabled() pulumi.BoolOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAutomaticTax) bool { return v.Enabled }).(pulumi.BoolOutput)
+}
+
+// The account that's liable for tax. If set, the business address and tax registrations required to perform the tax calculation are loaded from this account. The tax transaction is returned in the report of the connected account.
+func (o SubscriptionSchedulePhaseAutomaticTaxOutput) Liability() SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAutomaticTax) *SubscriptionSchedulePhaseAutomaticTaxLiability {
+		return v.Liability
+	}).(SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput)
+}
+
+type SubscriptionSchedulePhaseAutomaticTaxPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAutomaticTaxPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseAutomaticTax)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAutomaticTaxPtrOutput) ToSubscriptionSchedulePhaseAutomaticTaxPtrOutput() SubscriptionSchedulePhaseAutomaticTaxPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAutomaticTaxPtrOutput) ToSubscriptionSchedulePhaseAutomaticTaxPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAutomaticTaxPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAutomaticTaxPtrOutput) Elem() SubscriptionSchedulePhaseAutomaticTaxOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAutomaticTax) SubscriptionSchedulePhaseAutomaticTax {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePhaseAutomaticTax
+		return ret
+	}).(SubscriptionSchedulePhaseAutomaticTaxOutput)
+}
+
+// If Stripe disabled automatic tax, this enum describes why.
+func (o SubscriptionSchedulePhaseAutomaticTaxPtrOutput) DisabledReason() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAutomaticTax) *string {
+		if v == nil {
+			return nil
+		}
+		return v.DisabledReason
+	}).(pulumi.StringPtrOutput)
+}
+
+// Whether Stripe automatically computes tax on invoices created during this phase.
+func (o SubscriptionSchedulePhaseAutomaticTaxPtrOutput) Enabled() pulumi.BoolPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAutomaticTax) *bool {
+		if v == nil {
+			return nil
+		}
+		return &v.Enabled
+	}).(pulumi.BoolPtrOutput)
+}
+
+// The account that's liable for tax. If set, the business address and tax registrations required to perform the tax calculation are loaded from this account. The tax transaction is returned in the report of the connected account.
+func (o SubscriptionSchedulePhaseAutomaticTaxPtrOutput) Liability() SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAutomaticTax) *SubscriptionSchedulePhaseAutomaticTaxLiability {
+		if v == nil {
+			return nil
+		}
+		return v.Liability
+	}).(SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput)
+}
+
+type SubscriptionSchedulePhaseAutomaticTaxLiability struct {
+	// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+	Account *string `pulumi:"account"`
+	// Type of the account referenced.
+	Type string `pulumi:"type"`
+}
+
+// SubscriptionSchedulePhaseAutomaticTaxLiabilityInput is an input type that accepts SubscriptionSchedulePhaseAutomaticTaxLiabilityArgs and SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAutomaticTaxLiabilityInput` via:
+//
+//	SubscriptionSchedulePhaseAutomaticTaxLiabilityArgs{...}
+type SubscriptionSchedulePhaseAutomaticTaxLiabilityInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAutomaticTaxLiabilityOutput() SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput
+	ToSubscriptionSchedulePhaseAutomaticTaxLiabilityOutputWithContext(context.Context) SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput
+}
+
+type SubscriptionSchedulePhaseAutomaticTaxLiabilityArgs struct {
+	// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+	Account pulumi.StringPtrInput `pulumi:"account"`
+	// Type of the account referenced.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (SubscriptionSchedulePhaseAutomaticTaxLiabilityArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAutomaticTaxLiability)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseAutomaticTaxLiabilityArgs) ToSubscriptionSchedulePhaseAutomaticTaxLiabilityOutput() SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput {
+	return i.ToSubscriptionSchedulePhaseAutomaticTaxLiabilityOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAutomaticTaxLiabilityArgs) ToSubscriptionSchedulePhaseAutomaticTaxLiabilityOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput)
+}
+
+func (i SubscriptionSchedulePhaseAutomaticTaxLiabilityArgs) ToSubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput() SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput {
+	return i.ToSubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseAutomaticTaxLiabilityArgs) ToSubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput).ToSubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrInput is an input type that accepts SubscriptionSchedulePhaseAutomaticTaxLiabilityArgs, SubscriptionSchedulePhaseAutomaticTaxLiabilityPtr and SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrInput` via:
+//
+//	        SubscriptionSchedulePhaseAutomaticTaxLiabilityArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput() SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput
+	ToSubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutputWithContext(context.Context) SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput
+}
+
+type subscriptionSchedulePhaseAutomaticTaxLiabilityPtrType SubscriptionSchedulePhaseAutomaticTaxLiabilityArgs
+
+func SubscriptionSchedulePhaseAutomaticTaxLiabilityPtr(v *SubscriptionSchedulePhaseAutomaticTaxLiabilityArgs) SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrInput {
+	return (*subscriptionSchedulePhaseAutomaticTaxLiabilityPtrType)(v)
+}
+
+func (*subscriptionSchedulePhaseAutomaticTaxLiabilityPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseAutomaticTaxLiability)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePhaseAutomaticTaxLiabilityPtrType) ToSubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput() SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput {
+	return i.ToSubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePhaseAutomaticTaxLiabilityPtrType) ToSubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput)
+}
+
+type SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseAutomaticTaxLiability)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput) ToSubscriptionSchedulePhaseAutomaticTaxLiabilityOutput() SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput) ToSubscriptionSchedulePhaseAutomaticTaxLiabilityOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput) ToSubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput() SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput {
+	return o.ToSubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput) ToSubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePhaseAutomaticTaxLiability) *SubscriptionSchedulePhaseAutomaticTaxLiability {
+		return &v
+	}).(SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput)
+}
+
+// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+func (o SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput) Account() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAutomaticTaxLiability) *string { return v.Account }).(pulumi.StringPtrOutput)
+}
+
+// Type of the account referenced.
+func (o SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseAutomaticTaxLiability) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseAutomaticTaxLiability)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput) ToSubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput() SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput) ToSubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput) Elem() SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAutomaticTaxLiability) SubscriptionSchedulePhaseAutomaticTaxLiability {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePhaseAutomaticTaxLiability
+		return ret
+	}).(SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput)
+}
+
+// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+func (o SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput) Account() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAutomaticTaxLiability) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Account
+	}).(pulumi.StringPtrOutput)
+}
+
+// Type of the account referenced.
+func (o SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseAutomaticTaxLiability) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePhaseBillingThresholds struct {
+	// Monetary threshold that triggers the subscription to create an invoice
+	AmountGte *float64 `pulumi:"amountGte"`
+	// Indicates if the <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> should be reset when a threshold is reached. If true, <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> will be updated to the date/time the threshold was last reached; otherwise, the value will remain unchanged. This value may not be <span pulumi-lang-nodejs="`true`" pulumi-lang-dotnet="`True`" pulumi-lang-go="`true`" pulumi-lang-python="`true`" pulumi-lang-yaml="`true`" pulumi-lang-java="`true`" pulumi-lang-hcl="`true`">`true`</span> if the subscription contains items with plans that have `aggregate_usage=last_ever`.
+	ResetBillingCycleAnchor *bool `pulumi:"resetBillingCycleAnchor"`
+}
+
+// SubscriptionSchedulePhaseBillingThresholdsInput is an input type that accepts SubscriptionSchedulePhaseBillingThresholdsArgs and SubscriptionSchedulePhaseBillingThresholdsOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseBillingThresholdsInput` via:
+//
+//	SubscriptionSchedulePhaseBillingThresholdsArgs{...}
+type SubscriptionSchedulePhaseBillingThresholdsInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseBillingThresholdsOutput() SubscriptionSchedulePhaseBillingThresholdsOutput
+	ToSubscriptionSchedulePhaseBillingThresholdsOutputWithContext(context.Context) SubscriptionSchedulePhaseBillingThresholdsOutput
+}
+
+type SubscriptionSchedulePhaseBillingThresholdsArgs struct {
+	// Monetary threshold that triggers the subscription to create an invoice
+	AmountGte pulumi.Float64PtrInput `pulumi:"amountGte"`
+	// Indicates if the <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> should be reset when a threshold is reached. If true, <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> will be updated to the date/time the threshold was last reached; otherwise, the value will remain unchanged. This value may not be <span pulumi-lang-nodejs="`true`" pulumi-lang-dotnet="`True`" pulumi-lang-go="`true`" pulumi-lang-python="`true`" pulumi-lang-yaml="`true`" pulumi-lang-java="`true`" pulumi-lang-hcl="`true`">`true`</span> if the subscription contains items with plans that have `aggregate_usage=last_ever`.
+	ResetBillingCycleAnchor pulumi.BoolPtrInput `pulumi:"resetBillingCycleAnchor"`
+}
+
+func (SubscriptionSchedulePhaseBillingThresholdsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseBillingThresholds)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseBillingThresholdsArgs) ToSubscriptionSchedulePhaseBillingThresholdsOutput() SubscriptionSchedulePhaseBillingThresholdsOutput {
+	return i.ToSubscriptionSchedulePhaseBillingThresholdsOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseBillingThresholdsArgs) ToSubscriptionSchedulePhaseBillingThresholdsOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseBillingThresholdsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseBillingThresholdsOutput)
+}
+
+func (i SubscriptionSchedulePhaseBillingThresholdsArgs) ToSubscriptionSchedulePhaseBillingThresholdsPtrOutput() SubscriptionSchedulePhaseBillingThresholdsPtrOutput {
+	return i.ToSubscriptionSchedulePhaseBillingThresholdsPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseBillingThresholdsArgs) ToSubscriptionSchedulePhaseBillingThresholdsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseBillingThresholdsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseBillingThresholdsOutput).ToSubscriptionSchedulePhaseBillingThresholdsPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePhaseBillingThresholdsPtrInput is an input type that accepts SubscriptionSchedulePhaseBillingThresholdsArgs, SubscriptionSchedulePhaseBillingThresholdsPtr and SubscriptionSchedulePhaseBillingThresholdsPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseBillingThresholdsPtrInput` via:
+//
+//	        SubscriptionSchedulePhaseBillingThresholdsArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePhaseBillingThresholdsPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseBillingThresholdsPtrOutput() SubscriptionSchedulePhaseBillingThresholdsPtrOutput
+	ToSubscriptionSchedulePhaseBillingThresholdsPtrOutputWithContext(context.Context) SubscriptionSchedulePhaseBillingThresholdsPtrOutput
+}
+
+type subscriptionSchedulePhaseBillingThresholdsPtrType SubscriptionSchedulePhaseBillingThresholdsArgs
+
+func SubscriptionSchedulePhaseBillingThresholdsPtr(v *SubscriptionSchedulePhaseBillingThresholdsArgs) SubscriptionSchedulePhaseBillingThresholdsPtrInput {
+	return (*subscriptionSchedulePhaseBillingThresholdsPtrType)(v)
+}
+
+func (*subscriptionSchedulePhaseBillingThresholdsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseBillingThresholds)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePhaseBillingThresholdsPtrType) ToSubscriptionSchedulePhaseBillingThresholdsPtrOutput() SubscriptionSchedulePhaseBillingThresholdsPtrOutput {
+	return i.ToSubscriptionSchedulePhaseBillingThresholdsPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePhaseBillingThresholdsPtrType) ToSubscriptionSchedulePhaseBillingThresholdsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseBillingThresholdsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseBillingThresholdsPtrOutput)
+}
+
+type SubscriptionSchedulePhaseBillingThresholdsOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseBillingThresholdsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseBillingThresholds)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseBillingThresholdsOutput) ToSubscriptionSchedulePhaseBillingThresholdsOutput() SubscriptionSchedulePhaseBillingThresholdsOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseBillingThresholdsOutput) ToSubscriptionSchedulePhaseBillingThresholdsOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseBillingThresholdsOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseBillingThresholdsOutput) ToSubscriptionSchedulePhaseBillingThresholdsPtrOutput() SubscriptionSchedulePhaseBillingThresholdsPtrOutput {
+	return o.ToSubscriptionSchedulePhaseBillingThresholdsPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePhaseBillingThresholdsOutput) ToSubscriptionSchedulePhaseBillingThresholdsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseBillingThresholdsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePhaseBillingThresholds) *SubscriptionSchedulePhaseBillingThresholds {
+		return &v
+	}).(SubscriptionSchedulePhaseBillingThresholdsPtrOutput)
+}
+
+// Monetary threshold that triggers the subscription to create an invoice
+func (o SubscriptionSchedulePhaseBillingThresholdsOutput) AmountGte() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseBillingThresholds) *float64 { return v.AmountGte }).(pulumi.Float64PtrOutput)
+}
+
+// Indicates if the <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> should be reset when a threshold is reached. If true, <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> will be updated to the date/time the threshold was last reached; otherwise, the value will remain unchanged. This value may not be <span pulumi-lang-nodejs="`true`" pulumi-lang-dotnet="`True`" pulumi-lang-go="`true`" pulumi-lang-python="`true`" pulumi-lang-yaml="`true`" pulumi-lang-java="`true`" pulumi-lang-hcl="`true`">`true`</span> if the subscription contains items with plans that have `aggregate_usage=last_ever`.
+func (o SubscriptionSchedulePhaseBillingThresholdsOutput) ResetBillingCycleAnchor() pulumi.BoolPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseBillingThresholds) *bool { return v.ResetBillingCycleAnchor }).(pulumi.BoolPtrOutput)
+}
+
+type SubscriptionSchedulePhaseBillingThresholdsPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseBillingThresholdsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseBillingThresholds)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseBillingThresholdsPtrOutput) ToSubscriptionSchedulePhaseBillingThresholdsPtrOutput() SubscriptionSchedulePhaseBillingThresholdsPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseBillingThresholdsPtrOutput) ToSubscriptionSchedulePhaseBillingThresholdsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseBillingThresholdsPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseBillingThresholdsPtrOutput) Elem() SubscriptionSchedulePhaseBillingThresholdsOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseBillingThresholds) SubscriptionSchedulePhaseBillingThresholds {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePhaseBillingThresholds
+		return ret
+	}).(SubscriptionSchedulePhaseBillingThresholdsOutput)
+}
+
+// Monetary threshold that triggers the subscription to create an invoice
+func (o SubscriptionSchedulePhaseBillingThresholdsPtrOutput) AmountGte() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseBillingThresholds) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.AmountGte
+	}).(pulumi.Float64PtrOutput)
+}
+
+// Indicates if the <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> should be reset when a threshold is reached. If true, <span pulumi-lang-nodejs="`billingCycleAnchor`" pulumi-lang-dotnet="`BillingCycleAnchor`" pulumi-lang-go="`billingCycleAnchor`" pulumi-lang-python="`billing_cycle_anchor`" pulumi-lang-yaml="`billingCycleAnchor`" pulumi-lang-java="`billingCycleAnchor`" pulumi-lang-hcl="`billing_cycle_anchor`">`billingCycleAnchor`</span> will be updated to the date/time the threshold was last reached; otherwise, the value will remain unchanged. This value may not be <span pulumi-lang-nodejs="`true`" pulumi-lang-dotnet="`True`" pulumi-lang-go="`true`" pulumi-lang-python="`true`" pulumi-lang-yaml="`true`" pulumi-lang-java="`true`" pulumi-lang-hcl="`true`">`true`</span> if the subscription contains items with plans that have `aggregate_usage=last_ever`.
+func (o SubscriptionSchedulePhaseBillingThresholdsPtrOutput) ResetBillingCycleAnchor() pulumi.BoolPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseBillingThresholds) *bool {
+		if v == nil {
+			return nil
+		}
+		return v.ResetBillingCycleAnchor
+	}).(pulumi.BoolPtrOutput)
+}
+
+type SubscriptionSchedulePhaseDiscount struct {
+	// ID of the coupon to create a new discount for.
+	Coupon *string `pulumi:"coupon"`
+	// ID of an existing discount on the object (or one of its ancestors) to reuse.
+	Discount *string `pulumi:"discount"`
+	// ID of the promotion code to create a new discount for.
+	PromotionCode *string `pulumi:"promotionCode"`
+}
+
+// SubscriptionSchedulePhaseDiscountInput is an input type that accepts SubscriptionSchedulePhaseDiscountArgs and SubscriptionSchedulePhaseDiscountOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseDiscountInput` via:
+//
+//	SubscriptionSchedulePhaseDiscountArgs{...}
+type SubscriptionSchedulePhaseDiscountInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseDiscountOutput() SubscriptionSchedulePhaseDiscountOutput
+	ToSubscriptionSchedulePhaseDiscountOutputWithContext(context.Context) SubscriptionSchedulePhaseDiscountOutput
+}
+
+type SubscriptionSchedulePhaseDiscountArgs struct {
+	// ID of the coupon to create a new discount for.
+	Coupon pulumi.StringPtrInput `pulumi:"coupon"`
+	// ID of an existing discount on the object (or one of its ancestors) to reuse.
+	Discount pulumi.StringPtrInput `pulumi:"discount"`
+	// ID of the promotion code to create a new discount for.
+	PromotionCode pulumi.StringPtrInput `pulumi:"promotionCode"`
+}
+
+func (SubscriptionSchedulePhaseDiscountArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseDiscount)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseDiscountArgs) ToSubscriptionSchedulePhaseDiscountOutput() SubscriptionSchedulePhaseDiscountOutput {
+	return i.ToSubscriptionSchedulePhaseDiscountOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseDiscountArgs) ToSubscriptionSchedulePhaseDiscountOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseDiscountOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseDiscountOutput)
+}
+
+// SubscriptionSchedulePhaseDiscountArrayInput is an input type that accepts SubscriptionSchedulePhaseDiscountArray and SubscriptionSchedulePhaseDiscountArrayOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseDiscountArrayInput` via:
+//
+//	SubscriptionSchedulePhaseDiscountArray{ SubscriptionSchedulePhaseDiscountArgs{...} }
+type SubscriptionSchedulePhaseDiscountArrayInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseDiscountArrayOutput() SubscriptionSchedulePhaseDiscountArrayOutput
+	ToSubscriptionSchedulePhaseDiscountArrayOutputWithContext(context.Context) SubscriptionSchedulePhaseDiscountArrayOutput
+}
+
+type SubscriptionSchedulePhaseDiscountArray []SubscriptionSchedulePhaseDiscountInput
+
+func (SubscriptionSchedulePhaseDiscountArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePhaseDiscount)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseDiscountArray) ToSubscriptionSchedulePhaseDiscountArrayOutput() SubscriptionSchedulePhaseDiscountArrayOutput {
+	return i.ToSubscriptionSchedulePhaseDiscountArrayOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseDiscountArray) ToSubscriptionSchedulePhaseDiscountArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseDiscountArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseDiscountArrayOutput)
+}
+
+type SubscriptionSchedulePhaseDiscountOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseDiscountOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseDiscount)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseDiscountOutput) ToSubscriptionSchedulePhaseDiscountOutput() SubscriptionSchedulePhaseDiscountOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseDiscountOutput) ToSubscriptionSchedulePhaseDiscountOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseDiscountOutput {
+	return o
+}
+
+// ID of the coupon to create a new discount for.
+func (o SubscriptionSchedulePhaseDiscountOutput) Coupon() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseDiscount) *string { return v.Coupon }).(pulumi.StringPtrOutput)
+}
+
+// ID of an existing discount on the object (or one of its ancestors) to reuse.
+func (o SubscriptionSchedulePhaseDiscountOutput) Discount() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseDiscount) *string { return v.Discount }).(pulumi.StringPtrOutput)
+}
+
+// ID of the promotion code to create a new discount for.
+func (o SubscriptionSchedulePhaseDiscountOutput) PromotionCode() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseDiscount) *string { return v.PromotionCode }).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePhaseDiscountArrayOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseDiscountArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePhaseDiscount)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseDiscountArrayOutput) ToSubscriptionSchedulePhaseDiscountArrayOutput() SubscriptionSchedulePhaseDiscountArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseDiscountArrayOutput) ToSubscriptionSchedulePhaseDiscountArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseDiscountArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseDiscountArrayOutput) Index(i pulumi.IntInput) SubscriptionSchedulePhaseDiscountOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) SubscriptionSchedulePhaseDiscount {
+		return vs[0].([]SubscriptionSchedulePhaseDiscount)[vs[1].(int)]
+	}).(SubscriptionSchedulePhaseDiscountOutput)
+}
+
+type SubscriptionSchedulePhaseDuration struct {
+	// Specifies phase duration. Either <span pulumi-lang-nodejs="`day`" pulumi-lang-dotnet="`Day`" pulumi-lang-go="`day`" pulumi-lang-python="`day`" pulumi-lang-yaml="`day`" pulumi-lang-java="`day`" pulumi-lang-hcl="`day`">`day`</span>, <span pulumi-lang-nodejs="`week`" pulumi-lang-dotnet="`Week`" pulumi-lang-go="`week`" pulumi-lang-python="`week`" pulumi-lang-yaml="`week`" pulumi-lang-java="`week`" pulumi-lang-hcl="`week`">`week`</span>, <span pulumi-lang-nodejs="`month`" pulumi-lang-dotnet="`Month`" pulumi-lang-go="`month`" pulumi-lang-python="`month`" pulumi-lang-yaml="`month`" pulumi-lang-java="`month`" pulumi-lang-hcl="`month`">`month`</span> or <span pulumi-lang-nodejs="`year`" pulumi-lang-dotnet="`Year`" pulumi-lang-go="`year`" pulumi-lang-python="`year`" pulumi-lang-yaml="`year`" pulumi-lang-java="`year`" pulumi-lang-hcl="`year`">`year`</span>.
+	Interval string `pulumi:"interval"`
+	// The multiplier applied to the interval.
+	IntervalCount *float64 `pulumi:"intervalCount"`
+}
+
+// SubscriptionSchedulePhaseDurationInput is an input type that accepts SubscriptionSchedulePhaseDurationArgs and SubscriptionSchedulePhaseDurationOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseDurationInput` via:
+//
+//	SubscriptionSchedulePhaseDurationArgs{...}
+type SubscriptionSchedulePhaseDurationInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseDurationOutput() SubscriptionSchedulePhaseDurationOutput
+	ToSubscriptionSchedulePhaseDurationOutputWithContext(context.Context) SubscriptionSchedulePhaseDurationOutput
+}
+
+type SubscriptionSchedulePhaseDurationArgs struct {
+	// Specifies phase duration. Either <span pulumi-lang-nodejs="`day`" pulumi-lang-dotnet="`Day`" pulumi-lang-go="`day`" pulumi-lang-python="`day`" pulumi-lang-yaml="`day`" pulumi-lang-java="`day`" pulumi-lang-hcl="`day`">`day`</span>, <span pulumi-lang-nodejs="`week`" pulumi-lang-dotnet="`Week`" pulumi-lang-go="`week`" pulumi-lang-python="`week`" pulumi-lang-yaml="`week`" pulumi-lang-java="`week`" pulumi-lang-hcl="`week`">`week`</span>, <span pulumi-lang-nodejs="`month`" pulumi-lang-dotnet="`Month`" pulumi-lang-go="`month`" pulumi-lang-python="`month`" pulumi-lang-yaml="`month`" pulumi-lang-java="`month`" pulumi-lang-hcl="`month`">`month`</span> or <span pulumi-lang-nodejs="`year`" pulumi-lang-dotnet="`Year`" pulumi-lang-go="`year`" pulumi-lang-python="`year`" pulumi-lang-yaml="`year`" pulumi-lang-java="`year`" pulumi-lang-hcl="`year`">`year`</span>.
+	Interval pulumi.StringInput `pulumi:"interval"`
+	// The multiplier applied to the interval.
+	IntervalCount pulumi.Float64PtrInput `pulumi:"intervalCount"`
+}
+
+func (SubscriptionSchedulePhaseDurationArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseDuration)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseDurationArgs) ToSubscriptionSchedulePhaseDurationOutput() SubscriptionSchedulePhaseDurationOutput {
+	return i.ToSubscriptionSchedulePhaseDurationOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseDurationArgs) ToSubscriptionSchedulePhaseDurationOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseDurationOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseDurationOutput)
+}
+
+func (i SubscriptionSchedulePhaseDurationArgs) ToSubscriptionSchedulePhaseDurationPtrOutput() SubscriptionSchedulePhaseDurationPtrOutput {
+	return i.ToSubscriptionSchedulePhaseDurationPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseDurationArgs) ToSubscriptionSchedulePhaseDurationPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseDurationPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseDurationOutput).ToSubscriptionSchedulePhaseDurationPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePhaseDurationPtrInput is an input type that accepts SubscriptionSchedulePhaseDurationArgs, SubscriptionSchedulePhaseDurationPtr and SubscriptionSchedulePhaseDurationPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseDurationPtrInput` via:
+//
+//	        SubscriptionSchedulePhaseDurationArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePhaseDurationPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseDurationPtrOutput() SubscriptionSchedulePhaseDurationPtrOutput
+	ToSubscriptionSchedulePhaseDurationPtrOutputWithContext(context.Context) SubscriptionSchedulePhaseDurationPtrOutput
+}
+
+type subscriptionSchedulePhaseDurationPtrType SubscriptionSchedulePhaseDurationArgs
+
+func SubscriptionSchedulePhaseDurationPtr(v *SubscriptionSchedulePhaseDurationArgs) SubscriptionSchedulePhaseDurationPtrInput {
+	return (*subscriptionSchedulePhaseDurationPtrType)(v)
+}
+
+func (*subscriptionSchedulePhaseDurationPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseDuration)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePhaseDurationPtrType) ToSubscriptionSchedulePhaseDurationPtrOutput() SubscriptionSchedulePhaseDurationPtrOutput {
+	return i.ToSubscriptionSchedulePhaseDurationPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePhaseDurationPtrType) ToSubscriptionSchedulePhaseDurationPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseDurationPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseDurationPtrOutput)
+}
+
+type SubscriptionSchedulePhaseDurationOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseDurationOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseDuration)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseDurationOutput) ToSubscriptionSchedulePhaseDurationOutput() SubscriptionSchedulePhaseDurationOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseDurationOutput) ToSubscriptionSchedulePhaseDurationOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseDurationOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseDurationOutput) ToSubscriptionSchedulePhaseDurationPtrOutput() SubscriptionSchedulePhaseDurationPtrOutput {
+	return o.ToSubscriptionSchedulePhaseDurationPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePhaseDurationOutput) ToSubscriptionSchedulePhaseDurationPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseDurationPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePhaseDuration) *SubscriptionSchedulePhaseDuration {
+		return &v
+	}).(SubscriptionSchedulePhaseDurationPtrOutput)
+}
+
+// Specifies phase duration. Either <span pulumi-lang-nodejs="`day`" pulumi-lang-dotnet="`Day`" pulumi-lang-go="`day`" pulumi-lang-python="`day`" pulumi-lang-yaml="`day`" pulumi-lang-java="`day`" pulumi-lang-hcl="`day`">`day`</span>, <span pulumi-lang-nodejs="`week`" pulumi-lang-dotnet="`Week`" pulumi-lang-go="`week`" pulumi-lang-python="`week`" pulumi-lang-yaml="`week`" pulumi-lang-java="`week`" pulumi-lang-hcl="`week`">`week`</span>, <span pulumi-lang-nodejs="`month`" pulumi-lang-dotnet="`Month`" pulumi-lang-go="`month`" pulumi-lang-python="`month`" pulumi-lang-yaml="`month`" pulumi-lang-java="`month`" pulumi-lang-hcl="`month`">`month`</span> or <span pulumi-lang-nodejs="`year`" pulumi-lang-dotnet="`Year`" pulumi-lang-go="`year`" pulumi-lang-python="`year`" pulumi-lang-yaml="`year`" pulumi-lang-java="`year`" pulumi-lang-hcl="`year`">`year`</span>.
+func (o SubscriptionSchedulePhaseDurationOutput) Interval() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseDuration) string { return v.Interval }).(pulumi.StringOutput)
+}
+
+// The multiplier applied to the interval.
+func (o SubscriptionSchedulePhaseDurationOutput) IntervalCount() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseDuration) *float64 { return v.IntervalCount }).(pulumi.Float64PtrOutput)
+}
+
+type SubscriptionSchedulePhaseDurationPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseDurationPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseDuration)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseDurationPtrOutput) ToSubscriptionSchedulePhaseDurationPtrOutput() SubscriptionSchedulePhaseDurationPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseDurationPtrOutput) ToSubscriptionSchedulePhaseDurationPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseDurationPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseDurationPtrOutput) Elem() SubscriptionSchedulePhaseDurationOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseDuration) SubscriptionSchedulePhaseDuration {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePhaseDuration
+		return ret
+	}).(SubscriptionSchedulePhaseDurationOutput)
+}
+
+// Specifies phase duration. Either <span pulumi-lang-nodejs="`day`" pulumi-lang-dotnet="`Day`" pulumi-lang-go="`day`" pulumi-lang-python="`day`" pulumi-lang-yaml="`day`" pulumi-lang-java="`day`" pulumi-lang-hcl="`day`">`day`</span>, <span pulumi-lang-nodejs="`week`" pulumi-lang-dotnet="`Week`" pulumi-lang-go="`week`" pulumi-lang-python="`week`" pulumi-lang-yaml="`week`" pulumi-lang-java="`week`" pulumi-lang-hcl="`week`">`week`</span>, <span pulumi-lang-nodejs="`month`" pulumi-lang-dotnet="`Month`" pulumi-lang-go="`month`" pulumi-lang-python="`month`" pulumi-lang-yaml="`month`" pulumi-lang-java="`month`" pulumi-lang-hcl="`month`">`month`</span> or <span pulumi-lang-nodejs="`year`" pulumi-lang-dotnet="`Year`" pulumi-lang-go="`year`" pulumi-lang-python="`year`" pulumi-lang-yaml="`year`" pulumi-lang-java="`year`" pulumi-lang-hcl="`year`">`year`</span>.
+func (o SubscriptionSchedulePhaseDurationPtrOutput) Interval() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseDuration) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Interval
+	}).(pulumi.StringPtrOutput)
+}
+
+// The multiplier applied to the interval.
+func (o SubscriptionSchedulePhaseDurationPtrOutput) IntervalCount() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseDuration) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.IntervalCount
+	}).(pulumi.Float64PtrOutput)
+}
+
+type SubscriptionSchedulePhaseInvoiceSettings struct {
+	// The account tax IDs associated with this phase of the subscription schedule. Will be set on invoices generated by this phase of the subscription schedule.
+	AccountTaxIds []string `pulumi:"accountTaxIds"`
+	// A list of up to 4 custom fields to be displayed on the invoice.
+	CustomFields []SubscriptionSchedulePhaseInvoiceSettingsCustomField `pulumi:"customFields"`
+	// Number of days within which a customer must pay invoices generated by this subscription schedule. This value will be <span pulumi-lang-nodejs="`null`" pulumi-lang-dotnet="`Null`" pulumi-lang-go="`null`" pulumi-lang-python="`null`" pulumi-lang-yaml="`null`" pulumi-lang-java="`null`" pulumi-lang-hcl="`null`">`null`</span> for subscription schedules where `billing=charge_automatically`.
+	DaysUntilDue *float64 `pulumi:"daysUntilDue"`
+	// An arbitrary string attached to the object. Often useful for displaying to users.
+	Description *string `pulumi:"description"`
+	// Footer to be displayed on the invoice.
+	Footer *string `pulumi:"footer"`
+	// The connected account that issues the invoice. The invoice is presented with the branding and support information of the specified account.
+	Issuer *SubscriptionSchedulePhaseInvoiceSettingsIssuer `pulumi:"issuer"`
+}
+
+// SubscriptionSchedulePhaseInvoiceSettingsInput is an input type that accepts SubscriptionSchedulePhaseInvoiceSettingsArgs and SubscriptionSchedulePhaseInvoiceSettingsOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseInvoiceSettingsInput` via:
+//
+//	SubscriptionSchedulePhaseInvoiceSettingsArgs{...}
+type SubscriptionSchedulePhaseInvoiceSettingsInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseInvoiceSettingsOutput() SubscriptionSchedulePhaseInvoiceSettingsOutput
+	ToSubscriptionSchedulePhaseInvoiceSettingsOutputWithContext(context.Context) SubscriptionSchedulePhaseInvoiceSettingsOutput
+}
+
+type SubscriptionSchedulePhaseInvoiceSettingsArgs struct {
+	// The account tax IDs associated with this phase of the subscription schedule. Will be set on invoices generated by this phase of the subscription schedule.
+	AccountTaxIds pulumi.StringArrayInput `pulumi:"accountTaxIds"`
+	// A list of up to 4 custom fields to be displayed on the invoice.
+	CustomFields SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayInput `pulumi:"customFields"`
+	// Number of days within which a customer must pay invoices generated by this subscription schedule. This value will be <span pulumi-lang-nodejs="`null`" pulumi-lang-dotnet="`Null`" pulumi-lang-go="`null`" pulumi-lang-python="`null`" pulumi-lang-yaml="`null`" pulumi-lang-java="`null`" pulumi-lang-hcl="`null`">`null`</span> for subscription schedules where `billing=charge_automatically`.
+	DaysUntilDue pulumi.Float64PtrInput `pulumi:"daysUntilDue"`
+	// An arbitrary string attached to the object. Often useful for displaying to users.
+	Description pulumi.StringPtrInput `pulumi:"description"`
+	// Footer to be displayed on the invoice.
+	Footer pulumi.StringPtrInput `pulumi:"footer"`
+	// The connected account that issues the invoice. The invoice is presented with the branding and support information of the specified account.
+	Issuer SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrInput `pulumi:"issuer"`
+}
+
+func (SubscriptionSchedulePhaseInvoiceSettingsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseInvoiceSettings)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseInvoiceSettingsArgs) ToSubscriptionSchedulePhaseInvoiceSettingsOutput() SubscriptionSchedulePhaseInvoiceSettingsOutput {
+	return i.ToSubscriptionSchedulePhaseInvoiceSettingsOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseInvoiceSettingsArgs) ToSubscriptionSchedulePhaseInvoiceSettingsOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseInvoiceSettingsOutput)
+}
+
+func (i SubscriptionSchedulePhaseInvoiceSettingsArgs) ToSubscriptionSchedulePhaseInvoiceSettingsPtrOutput() SubscriptionSchedulePhaseInvoiceSettingsPtrOutput {
+	return i.ToSubscriptionSchedulePhaseInvoiceSettingsPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseInvoiceSettingsArgs) ToSubscriptionSchedulePhaseInvoiceSettingsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseInvoiceSettingsOutput).ToSubscriptionSchedulePhaseInvoiceSettingsPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePhaseInvoiceSettingsPtrInput is an input type that accepts SubscriptionSchedulePhaseInvoiceSettingsArgs, SubscriptionSchedulePhaseInvoiceSettingsPtr and SubscriptionSchedulePhaseInvoiceSettingsPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseInvoiceSettingsPtrInput` via:
+//
+//	        SubscriptionSchedulePhaseInvoiceSettingsArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePhaseInvoiceSettingsPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseInvoiceSettingsPtrOutput() SubscriptionSchedulePhaseInvoiceSettingsPtrOutput
+	ToSubscriptionSchedulePhaseInvoiceSettingsPtrOutputWithContext(context.Context) SubscriptionSchedulePhaseInvoiceSettingsPtrOutput
+}
+
+type subscriptionSchedulePhaseInvoiceSettingsPtrType SubscriptionSchedulePhaseInvoiceSettingsArgs
+
+func SubscriptionSchedulePhaseInvoiceSettingsPtr(v *SubscriptionSchedulePhaseInvoiceSettingsArgs) SubscriptionSchedulePhaseInvoiceSettingsPtrInput {
+	return (*subscriptionSchedulePhaseInvoiceSettingsPtrType)(v)
+}
+
+func (*subscriptionSchedulePhaseInvoiceSettingsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseInvoiceSettings)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePhaseInvoiceSettingsPtrType) ToSubscriptionSchedulePhaseInvoiceSettingsPtrOutput() SubscriptionSchedulePhaseInvoiceSettingsPtrOutput {
+	return i.ToSubscriptionSchedulePhaseInvoiceSettingsPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePhaseInvoiceSettingsPtrType) ToSubscriptionSchedulePhaseInvoiceSettingsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseInvoiceSettingsPtrOutput)
+}
+
+type SubscriptionSchedulePhaseInvoiceSettingsOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseInvoiceSettingsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseInvoiceSettings)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsOutput) ToSubscriptionSchedulePhaseInvoiceSettingsOutput() SubscriptionSchedulePhaseInvoiceSettingsOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsOutput) ToSubscriptionSchedulePhaseInvoiceSettingsOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsOutput) ToSubscriptionSchedulePhaseInvoiceSettingsPtrOutput() SubscriptionSchedulePhaseInvoiceSettingsPtrOutput {
+	return o.ToSubscriptionSchedulePhaseInvoiceSettingsPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsOutput) ToSubscriptionSchedulePhaseInvoiceSettingsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePhaseInvoiceSettings) *SubscriptionSchedulePhaseInvoiceSettings {
+		return &v
+	}).(SubscriptionSchedulePhaseInvoiceSettingsPtrOutput)
+}
+
+// The account tax IDs associated with this phase of the subscription schedule. Will be set on invoices generated by this phase of the subscription schedule.
+func (o SubscriptionSchedulePhaseInvoiceSettingsOutput) AccountTaxIds() pulumi.StringArrayOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseInvoiceSettings) []string { return v.AccountTaxIds }).(pulumi.StringArrayOutput)
+}
+
+// A list of up to 4 custom fields to be displayed on the invoice.
+func (o SubscriptionSchedulePhaseInvoiceSettingsOutput) CustomFields() SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseInvoiceSettings) []SubscriptionSchedulePhaseInvoiceSettingsCustomField {
+		return v.CustomFields
+	}).(SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput)
+}
+
+// Number of days within which a customer must pay invoices generated by this subscription schedule. This value will be <span pulumi-lang-nodejs="`null`" pulumi-lang-dotnet="`Null`" pulumi-lang-go="`null`" pulumi-lang-python="`null`" pulumi-lang-yaml="`null`" pulumi-lang-java="`null`" pulumi-lang-hcl="`null`">`null`</span> for subscription schedules where `billing=charge_automatically`.
+func (o SubscriptionSchedulePhaseInvoiceSettingsOutput) DaysUntilDue() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseInvoiceSettings) *float64 { return v.DaysUntilDue }).(pulumi.Float64PtrOutput)
+}
+
+// An arbitrary string attached to the object. Often useful for displaying to users.
+func (o SubscriptionSchedulePhaseInvoiceSettingsOutput) Description() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseInvoiceSettings) *string { return v.Description }).(pulumi.StringPtrOutput)
+}
+
+// Footer to be displayed on the invoice.
+func (o SubscriptionSchedulePhaseInvoiceSettingsOutput) Footer() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseInvoiceSettings) *string { return v.Footer }).(pulumi.StringPtrOutput)
+}
+
+// The connected account that issues the invoice. The invoice is presented with the branding and support information of the specified account.
+func (o SubscriptionSchedulePhaseInvoiceSettingsOutput) Issuer() SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseInvoiceSettings) *SubscriptionSchedulePhaseInvoiceSettingsIssuer {
+		return v.Issuer
+	}).(SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput)
+}
+
+type SubscriptionSchedulePhaseInvoiceSettingsPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseInvoiceSettingsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseInvoiceSettings)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsPtrOutput) ToSubscriptionSchedulePhaseInvoiceSettingsPtrOutput() SubscriptionSchedulePhaseInvoiceSettingsPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsPtrOutput) ToSubscriptionSchedulePhaseInvoiceSettingsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsPtrOutput) Elem() SubscriptionSchedulePhaseInvoiceSettingsOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseInvoiceSettings) SubscriptionSchedulePhaseInvoiceSettings {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePhaseInvoiceSettings
+		return ret
+	}).(SubscriptionSchedulePhaseInvoiceSettingsOutput)
+}
+
+// The account tax IDs associated with this phase of the subscription schedule. Will be set on invoices generated by this phase of the subscription schedule.
+func (o SubscriptionSchedulePhaseInvoiceSettingsPtrOutput) AccountTaxIds() pulumi.StringArrayOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseInvoiceSettings) []string {
+		if v == nil {
+			return nil
+		}
+		return v.AccountTaxIds
+	}).(pulumi.StringArrayOutput)
+}
+
+// A list of up to 4 custom fields to be displayed on the invoice.
+func (o SubscriptionSchedulePhaseInvoiceSettingsPtrOutput) CustomFields() SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseInvoiceSettings) []SubscriptionSchedulePhaseInvoiceSettingsCustomField {
+		if v == nil {
+			return nil
+		}
+		return v.CustomFields
+	}).(SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput)
+}
+
+// Number of days within which a customer must pay invoices generated by this subscription schedule. This value will be <span pulumi-lang-nodejs="`null`" pulumi-lang-dotnet="`Null`" pulumi-lang-go="`null`" pulumi-lang-python="`null`" pulumi-lang-yaml="`null`" pulumi-lang-java="`null`" pulumi-lang-hcl="`null`">`null`</span> for subscription schedules where `billing=charge_automatically`.
+func (o SubscriptionSchedulePhaseInvoiceSettingsPtrOutput) DaysUntilDue() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseInvoiceSettings) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.DaysUntilDue
+	}).(pulumi.Float64PtrOutput)
+}
+
+// An arbitrary string attached to the object. Often useful for displaying to users.
+func (o SubscriptionSchedulePhaseInvoiceSettingsPtrOutput) Description() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseInvoiceSettings) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Description
+	}).(pulumi.StringPtrOutput)
+}
+
+// Footer to be displayed on the invoice.
+func (o SubscriptionSchedulePhaseInvoiceSettingsPtrOutput) Footer() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseInvoiceSettings) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Footer
+	}).(pulumi.StringPtrOutput)
+}
+
+// The connected account that issues the invoice. The invoice is presented with the branding and support information of the specified account.
+func (o SubscriptionSchedulePhaseInvoiceSettingsPtrOutput) Issuer() SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseInvoiceSettings) *SubscriptionSchedulePhaseInvoiceSettingsIssuer {
+		if v == nil {
+			return nil
+		}
+		return v.Issuer
+	}).(SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput)
+}
+
+type SubscriptionSchedulePhaseInvoiceSettingsCustomField struct {
+	// The name of the custom field.
+	Name string `pulumi:"name"`
+	// The value of the custom field.
+	Value string `pulumi:"value"`
+}
+
+// SubscriptionSchedulePhaseInvoiceSettingsCustomFieldInput is an input type that accepts SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArgs and SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseInvoiceSettingsCustomFieldInput` via:
+//
+//	SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArgs{...}
+type SubscriptionSchedulePhaseInvoiceSettingsCustomFieldInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput() SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput
+	ToSubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutputWithContext(context.Context) SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput
+}
+
+type SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArgs struct {
+	// The name of the custom field.
+	Name pulumi.StringInput `pulumi:"name"`
+	// The value of the custom field.
+	Value pulumi.StringInput `pulumi:"value"`
+}
+
+func (SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseInvoiceSettingsCustomField)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArgs) ToSubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput() SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput {
+	return i.ToSubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArgs) ToSubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput)
+}
+
+// SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayInput is an input type that accepts SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArray and SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayInput` via:
+//
+//	SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArray{ SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArgs{...} }
+type SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput() SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput
+	ToSubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutputWithContext(context.Context) SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput
+}
+
+type SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArray []SubscriptionSchedulePhaseInvoiceSettingsCustomFieldInput
+
+func (SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePhaseInvoiceSettingsCustomField)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArray) ToSubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput() SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput {
+	return i.ToSubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArray) ToSubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput)
+}
+
+type SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseInvoiceSettingsCustomField)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput) ToSubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput() SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput) ToSubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput {
+	return o
+}
+
+// The name of the custom field.
+func (o SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput) Name() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseInvoiceSettingsCustomField) string { return v.Name }).(pulumi.StringOutput)
+}
+
+// The value of the custom field.
+func (o SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput) Value() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseInvoiceSettingsCustomField) string { return v.Value }).(pulumi.StringOutput)
+}
+
+type SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePhaseInvoiceSettingsCustomField)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput) ToSubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput() SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput) ToSubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput) Index(i pulumi.IntInput) SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) SubscriptionSchedulePhaseInvoiceSettingsCustomField {
+		return vs[0].([]SubscriptionSchedulePhaseInvoiceSettingsCustomField)[vs[1].(int)]
+	}).(SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput)
+}
+
+type SubscriptionSchedulePhaseInvoiceSettingsIssuer struct {
+	// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+	Account *string `pulumi:"account"`
+	// Type of the account referenced.
+	Type string `pulumi:"type"`
+}
+
+// SubscriptionSchedulePhaseInvoiceSettingsIssuerInput is an input type that accepts SubscriptionSchedulePhaseInvoiceSettingsIssuerArgs and SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseInvoiceSettingsIssuerInput` via:
+//
+//	SubscriptionSchedulePhaseInvoiceSettingsIssuerArgs{...}
+type SubscriptionSchedulePhaseInvoiceSettingsIssuerInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseInvoiceSettingsIssuerOutput() SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput
+	ToSubscriptionSchedulePhaseInvoiceSettingsIssuerOutputWithContext(context.Context) SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput
+}
+
+type SubscriptionSchedulePhaseInvoiceSettingsIssuerArgs struct {
+	// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+	Account pulumi.StringPtrInput `pulumi:"account"`
+	// Type of the account referenced.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (SubscriptionSchedulePhaseInvoiceSettingsIssuerArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseInvoiceSettingsIssuer)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseInvoiceSettingsIssuerArgs) ToSubscriptionSchedulePhaseInvoiceSettingsIssuerOutput() SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput {
+	return i.ToSubscriptionSchedulePhaseInvoiceSettingsIssuerOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseInvoiceSettingsIssuerArgs) ToSubscriptionSchedulePhaseInvoiceSettingsIssuerOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput)
+}
+
+func (i SubscriptionSchedulePhaseInvoiceSettingsIssuerArgs) ToSubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput() SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput {
+	return i.ToSubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseInvoiceSettingsIssuerArgs) ToSubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput).ToSubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrInput is an input type that accepts SubscriptionSchedulePhaseInvoiceSettingsIssuerArgs, SubscriptionSchedulePhaseInvoiceSettingsIssuerPtr and SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrInput` via:
+//
+//	        SubscriptionSchedulePhaseInvoiceSettingsIssuerArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput() SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput
+	ToSubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutputWithContext(context.Context) SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput
+}
+
+type subscriptionSchedulePhaseInvoiceSettingsIssuerPtrType SubscriptionSchedulePhaseInvoiceSettingsIssuerArgs
+
+func SubscriptionSchedulePhaseInvoiceSettingsIssuerPtr(v *SubscriptionSchedulePhaseInvoiceSettingsIssuerArgs) SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrInput {
+	return (*subscriptionSchedulePhaseInvoiceSettingsIssuerPtrType)(v)
+}
+
+func (*subscriptionSchedulePhaseInvoiceSettingsIssuerPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseInvoiceSettingsIssuer)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePhaseInvoiceSettingsIssuerPtrType) ToSubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput() SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput {
+	return i.ToSubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePhaseInvoiceSettingsIssuerPtrType) ToSubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput)
+}
+
+type SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseInvoiceSettingsIssuer)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput) ToSubscriptionSchedulePhaseInvoiceSettingsIssuerOutput() SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput) ToSubscriptionSchedulePhaseInvoiceSettingsIssuerOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput) ToSubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput() SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput {
+	return o.ToSubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput) ToSubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePhaseInvoiceSettingsIssuer) *SubscriptionSchedulePhaseInvoiceSettingsIssuer {
+		return &v
+	}).(SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput)
+}
+
+// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+func (o SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput) Account() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseInvoiceSettingsIssuer) *string { return v.Account }).(pulumi.StringPtrOutput)
+}
+
+// Type of the account referenced.
+func (o SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseInvoiceSettingsIssuer) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseInvoiceSettingsIssuer)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput) ToSubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput() SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput) ToSubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput) Elem() SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseInvoiceSettingsIssuer) SubscriptionSchedulePhaseInvoiceSettingsIssuer {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePhaseInvoiceSettingsIssuer
+		return ret
+	}).(SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput)
+}
+
+// The connected account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+func (o SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput) Account() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseInvoiceSettingsIssuer) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Account
+	}).(pulumi.StringPtrOutput)
+}
+
+// Type of the account referenced.
+func (o SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseInvoiceSettingsIssuer) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePhaseItem struct {
+	// Define thresholds at which an invoice will be sent, and the related subscription advanced to a new billing period
+	BillingThresholds *SubscriptionSchedulePhaseItemBillingThresholds `pulumi:"billingThresholds"`
+	// The discounts applied to the subscription item. Subscription item discounts are applied before subscription discounts. Use `expand[]=discounts` to expand each discount.
+	Discounts []SubscriptionSchedulePhaseItemDiscount `pulumi:"discounts"`
+	// Set of [key-value pairs](https://docs.stripe.com/api/metadata) that you can attach to an item. Metadata on this item will update the underlying subscription item's <span pulumi-lang-nodejs="`metadata`" pulumi-lang-dotnet="`Metadata`" pulumi-lang-go="`metadata`" pulumi-lang-python="`metadata`" pulumi-lang-yaml="`metadata`" pulumi-lang-java="`metadata`" pulumi-lang-hcl="`metadata`">`metadata`</span> when the phase is entered.
+	Metadata map[string]string `pulumi:"metadata"`
+	// ID of the plan to which the customer should be subscribed.
+	Plan *string `pulumi:"plan"`
+	// ID of the price to which the customer should be subscribed.
+	Price *string `pulumi:"price"`
+	// Data used to generate a new [Price](https://docs.stripe.com/api/prices) object inline.
+	PriceData *SubscriptionSchedulePhaseItemPriceData `pulumi:"priceData"`
+	// Quantity of the plan to which the customer should be subscribed.
+	Quantity *float64 `pulumi:"quantity"`
+	// The tax rates which apply to this <span pulumi-lang-nodejs="`phaseItem`" pulumi-lang-dotnet="`PhaseItem`" pulumi-lang-go="`phaseItem`" pulumi-lang-python="`phase_item`" pulumi-lang-yaml="`phaseItem`" pulumi-lang-java="`phaseItem`" pulumi-lang-hcl="`phase_item`">`phaseItem`</span>. When set, the <span pulumi-lang-nodejs="`defaultTaxRates`" pulumi-lang-dotnet="`DefaultTaxRates`" pulumi-lang-go="`defaultTaxRates`" pulumi-lang-python="`default_tax_rates`" pulumi-lang-yaml="`defaultTaxRates`" pulumi-lang-java="`defaultTaxRates`" pulumi-lang-hcl="`default_tax_rates`">`defaultTaxRates`</span> on the phase do not apply to this <span pulumi-lang-nodejs="`phaseItem`" pulumi-lang-dotnet="`PhaseItem`" pulumi-lang-go="`phaseItem`" pulumi-lang-python="`phase_item`" pulumi-lang-yaml="`phaseItem`" pulumi-lang-java="`phaseItem`" pulumi-lang-hcl="`phase_item`">`phaseItem`</span>.
+	TaxRates []string `pulumi:"taxRates"`
+}
+
+// SubscriptionSchedulePhaseItemInput is an input type that accepts SubscriptionSchedulePhaseItemArgs and SubscriptionSchedulePhaseItemOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseItemInput` via:
+//
+//	SubscriptionSchedulePhaseItemArgs{...}
+type SubscriptionSchedulePhaseItemInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseItemOutput() SubscriptionSchedulePhaseItemOutput
+	ToSubscriptionSchedulePhaseItemOutputWithContext(context.Context) SubscriptionSchedulePhaseItemOutput
+}
+
+type SubscriptionSchedulePhaseItemArgs struct {
+	// Define thresholds at which an invoice will be sent, and the related subscription advanced to a new billing period
+	BillingThresholds SubscriptionSchedulePhaseItemBillingThresholdsPtrInput `pulumi:"billingThresholds"`
+	// The discounts applied to the subscription item. Subscription item discounts are applied before subscription discounts. Use `expand[]=discounts` to expand each discount.
+	Discounts SubscriptionSchedulePhaseItemDiscountArrayInput `pulumi:"discounts"`
+	// Set of [key-value pairs](https://docs.stripe.com/api/metadata) that you can attach to an item. Metadata on this item will update the underlying subscription item's <span pulumi-lang-nodejs="`metadata`" pulumi-lang-dotnet="`Metadata`" pulumi-lang-go="`metadata`" pulumi-lang-python="`metadata`" pulumi-lang-yaml="`metadata`" pulumi-lang-java="`metadata`" pulumi-lang-hcl="`metadata`">`metadata`</span> when the phase is entered.
+	Metadata pulumi.StringMapInput `pulumi:"metadata"`
+	// ID of the plan to which the customer should be subscribed.
+	Plan pulumi.StringPtrInput `pulumi:"plan"`
+	// ID of the price to which the customer should be subscribed.
+	Price pulumi.StringPtrInput `pulumi:"price"`
+	// Data used to generate a new [Price](https://docs.stripe.com/api/prices) object inline.
+	PriceData SubscriptionSchedulePhaseItemPriceDataPtrInput `pulumi:"priceData"`
+	// Quantity of the plan to which the customer should be subscribed.
+	Quantity pulumi.Float64PtrInput `pulumi:"quantity"`
+	// The tax rates which apply to this <span pulumi-lang-nodejs="`phaseItem`" pulumi-lang-dotnet="`PhaseItem`" pulumi-lang-go="`phaseItem`" pulumi-lang-python="`phase_item`" pulumi-lang-yaml="`phaseItem`" pulumi-lang-java="`phaseItem`" pulumi-lang-hcl="`phase_item`">`phaseItem`</span>. When set, the <span pulumi-lang-nodejs="`defaultTaxRates`" pulumi-lang-dotnet="`DefaultTaxRates`" pulumi-lang-go="`defaultTaxRates`" pulumi-lang-python="`default_tax_rates`" pulumi-lang-yaml="`defaultTaxRates`" pulumi-lang-java="`defaultTaxRates`" pulumi-lang-hcl="`default_tax_rates`">`defaultTaxRates`</span> on the phase do not apply to this <span pulumi-lang-nodejs="`phaseItem`" pulumi-lang-dotnet="`PhaseItem`" pulumi-lang-go="`phaseItem`" pulumi-lang-python="`phase_item`" pulumi-lang-yaml="`phaseItem`" pulumi-lang-java="`phaseItem`" pulumi-lang-hcl="`phase_item`">`phaseItem`</span>.
+	TaxRates pulumi.StringArrayInput `pulumi:"taxRates"`
+}
+
+func (SubscriptionSchedulePhaseItemArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseItem)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseItemArgs) ToSubscriptionSchedulePhaseItemOutput() SubscriptionSchedulePhaseItemOutput {
+	return i.ToSubscriptionSchedulePhaseItemOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseItemArgs) ToSubscriptionSchedulePhaseItemOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseItemOutput)
+}
+
+// SubscriptionSchedulePhaseItemArrayInput is an input type that accepts SubscriptionSchedulePhaseItemArray and SubscriptionSchedulePhaseItemArrayOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseItemArrayInput` via:
+//
+//	SubscriptionSchedulePhaseItemArray{ SubscriptionSchedulePhaseItemArgs{...} }
+type SubscriptionSchedulePhaseItemArrayInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseItemArrayOutput() SubscriptionSchedulePhaseItemArrayOutput
+	ToSubscriptionSchedulePhaseItemArrayOutputWithContext(context.Context) SubscriptionSchedulePhaseItemArrayOutput
+}
+
+type SubscriptionSchedulePhaseItemArray []SubscriptionSchedulePhaseItemInput
+
+func (SubscriptionSchedulePhaseItemArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePhaseItem)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseItemArray) ToSubscriptionSchedulePhaseItemArrayOutput() SubscriptionSchedulePhaseItemArrayOutput {
+	return i.ToSubscriptionSchedulePhaseItemArrayOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseItemArray) ToSubscriptionSchedulePhaseItemArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseItemArrayOutput)
+}
+
+type SubscriptionSchedulePhaseItemOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseItemOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseItem)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseItemOutput) ToSubscriptionSchedulePhaseItemOutput() SubscriptionSchedulePhaseItemOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemOutput) ToSubscriptionSchedulePhaseItemOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemOutput {
+	return o
+}
+
+// Define thresholds at which an invoice will be sent, and the related subscription advanced to a new billing period
+func (o SubscriptionSchedulePhaseItemOutput) BillingThresholds() SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItem) *SubscriptionSchedulePhaseItemBillingThresholds {
+		return v.BillingThresholds
+	}).(SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput)
+}
+
+// The discounts applied to the subscription item. Subscription item discounts are applied before subscription discounts. Use `expand[]=discounts` to expand each discount.
+func (o SubscriptionSchedulePhaseItemOutput) Discounts() SubscriptionSchedulePhaseItemDiscountArrayOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItem) []SubscriptionSchedulePhaseItemDiscount { return v.Discounts }).(SubscriptionSchedulePhaseItemDiscountArrayOutput)
+}
+
+// Set of [key-value pairs](https://docs.stripe.com/api/metadata) that you can attach to an item. Metadata on this item will update the underlying subscription item's <span pulumi-lang-nodejs="`metadata`" pulumi-lang-dotnet="`Metadata`" pulumi-lang-go="`metadata`" pulumi-lang-python="`metadata`" pulumi-lang-yaml="`metadata`" pulumi-lang-java="`metadata`" pulumi-lang-hcl="`metadata`">`metadata`</span> when the phase is entered.
+func (o SubscriptionSchedulePhaseItemOutput) Metadata() pulumi.StringMapOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItem) map[string]string { return v.Metadata }).(pulumi.StringMapOutput)
+}
+
+// ID of the plan to which the customer should be subscribed.
+func (o SubscriptionSchedulePhaseItemOutput) Plan() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItem) *string { return v.Plan }).(pulumi.StringPtrOutput)
+}
+
+// ID of the price to which the customer should be subscribed.
+func (o SubscriptionSchedulePhaseItemOutput) Price() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItem) *string { return v.Price }).(pulumi.StringPtrOutput)
+}
+
+// Data used to generate a new [Price](https://docs.stripe.com/api/prices) object inline.
+func (o SubscriptionSchedulePhaseItemOutput) PriceData() SubscriptionSchedulePhaseItemPriceDataPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItem) *SubscriptionSchedulePhaseItemPriceData { return v.PriceData }).(SubscriptionSchedulePhaseItemPriceDataPtrOutput)
+}
+
+// Quantity of the plan to which the customer should be subscribed.
+func (o SubscriptionSchedulePhaseItemOutput) Quantity() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItem) *float64 { return v.Quantity }).(pulumi.Float64PtrOutput)
+}
+
+// The tax rates which apply to this <span pulumi-lang-nodejs="`phaseItem`" pulumi-lang-dotnet="`PhaseItem`" pulumi-lang-go="`phaseItem`" pulumi-lang-python="`phase_item`" pulumi-lang-yaml="`phaseItem`" pulumi-lang-java="`phaseItem`" pulumi-lang-hcl="`phase_item`">`phaseItem`</span>. When set, the <span pulumi-lang-nodejs="`defaultTaxRates`" pulumi-lang-dotnet="`DefaultTaxRates`" pulumi-lang-go="`defaultTaxRates`" pulumi-lang-python="`default_tax_rates`" pulumi-lang-yaml="`defaultTaxRates`" pulumi-lang-java="`defaultTaxRates`" pulumi-lang-hcl="`default_tax_rates`">`defaultTaxRates`</span> on the phase do not apply to this <span pulumi-lang-nodejs="`phaseItem`" pulumi-lang-dotnet="`PhaseItem`" pulumi-lang-go="`phaseItem`" pulumi-lang-python="`phase_item`" pulumi-lang-yaml="`phaseItem`" pulumi-lang-java="`phaseItem`" pulumi-lang-hcl="`phase_item`">`phaseItem`</span>.
+func (o SubscriptionSchedulePhaseItemOutput) TaxRates() pulumi.StringArrayOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItem) []string { return v.TaxRates }).(pulumi.StringArrayOutput)
+}
+
+type SubscriptionSchedulePhaseItemArrayOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseItemArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePhaseItem)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseItemArrayOutput) ToSubscriptionSchedulePhaseItemArrayOutput() SubscriptionSchedulePhaseItemArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemArrayOutput) ToSubscriptionSchedulePhaseItemArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemArrayOutput) Index(i pulumi.IntInput) SubscriptionSchedulePhaseItemOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) SubscriptionSchedulePhaseItem {
+		return vs[0].([]SubscriptionSchedulePhaseItem)[vs[1].(int)]
+	}).(SubscriptionSchedulePhaseItemOutput)
+}
+
+type SubscriptionSchedulePhaseItemBillingThresholds struct {
+	// Usage threshold that triggers the subscription to create an invoice
+	UsageGte float64 `pulumi:"usageGte"`
+}
+
+// SubscriptionSchedulePhaseItemBillingThresholdsInput is an input type that accepts SubscriptionSchedulePhaseItemBillingThresholdsArgs and SubscriptionSchedulePhaseItemBillingThresholdsOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseItemBillingThresholdsInput` via:
+//
+//	SubscriptionSchedulePhaseItemBillingThresholdsArgs{...}
+type SubscriptionSchedulePhaseItemBillingThresholdsInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseItemBillingThresholdsOutput() SubscriptionSchedulePhaseItemBillingThresholdsOutput
+	ToSubscriptionSchedulePhaseItemBillingThresholdsOutputWithContext(context.Context) SubscriptionSchedulePhaseItemBillingThresholdsOutput
+}
+
+type SubscriptionSchedulePhaseItemBillingThresholdsArgs struct {
+	// Usage threshold that triggers the subscription to create an invoice
+	UsageGte pulumi.Float64Input `pulumi:"usageGte"`
+}
+
+func (SubscriptionSchedulePhaseItemBillingThresholdsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseItemBillingThresholds)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseItemBillingThresholdsArgs) ToSubscriptionSchedulePhaseItemBillingThresholdsOutput() SubscriptionSchedulePhaseItemBillingThresholdsOutput {
+	return i.ToSubscriptionSchedulePhaseItemBillingThresholdsOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseItemBillingThresholdsArgs) ToSubscriptionSchedulePhaseItemBillingThresholdsOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemBillingThresholdsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseItemBillingThresholdsOutput)
+}
+
+func (i SubscriptionSchedulePhaseItemBillingThresholdsArgs) ToSubscriptionSchedulePhaseItemBillingThresholdsPtrOutput() SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput {
+	return i.ToSubscriptionSchedulePhaseItemBillingThresholdsPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseItemBillingThresholdsArgs) ToSubscriptionSchedulePhaseItemBillingThresholdsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseItemBillingThresholdsOutput).ToSubscriptionSchedulePhaseItemBillingThresholdsPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePhaseItemBillingThresholdsPtrInput is an input type that accepts SubscriptionSchedulePhaseItemBillingThresholdsArgs, SubscriptionSchedulePhaseItemBillingThresholdsPtr and SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseItemBillingThresholdsPtrInput` via:
+//
+//	        SubscriptionSchedulePhaseItemBillingThresholdsArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePhaseItemBillingThresholdsPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseItemBillingThresholdsPtrOutput() SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput
+	ToSubscriptionSchedulePhaseItemBillingThresholdsPtrOutputWithContext(context.Context) SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput
+}
+
+type subscriptionSchedulePhaseItemBillingThresholdsPtrType SubscriptionSchedulePhaseItemBillingThresholdsArgs
+
+func SubscriptionSchedulePhaseItemBillingThresholdsPtr(v *SubscriptionSchedulePhaseItemBillingThresholdsArgs) SubscriptionSchedulePhaseItemBillingThresholdsPtrInput {
+	return (*subscriptionSchedulePhaseItemBillingThresholdsPtrType)(v)
+}
+
+func (*subscriptionSchedulePhaseItemBillingThresholdsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseItemBillingThresholds)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePhaseItemBillingThresholdsPtrType) ToSubscriptionSchedulePhaseItemBillingThresholdsPtrOutput() SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput {
+	return i.ToSubscriptionSchedulePhaseItemBillingThresholdsPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePhaseItemBillingThresholdsPtrType) ToSubscriptionSchedulePhaseItemBillingThresholdsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput)
+}
+
+type SubscriptionSchedulePhaseItemBillingThresholdsOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseItemBillingThresholdsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseItemBillingThresholds)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseItemBillingThresholdsOutput) ToSubscriptionSchedulePhaseItemBillingThresholdsOutput() SubscriptionSchedulePhaseItemBillingThresholdsOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemBillingThresholdsOutput) ToSubscriptionSchedulePhaseItemBillingThresholdsOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemBillingThresholdsOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemBillingThresholdsOutput) ToSubscriptionSchedulePhaseItemBillingThresholdsPtrOutput() SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput {
+	return o.ToSubscriptionSchedulePhaseItemBillingThresholdsPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePhaseItemBillingThresholdsOutput) ToSubscriptionSchedulePhaseItemBillingThresholdsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePhaseItemBillingThresholds) *SubscriptionSchedulePhaseItemBillingThresholds {
+		return &v
+	}).(SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput)
+}
+
+// Usage threshold that triggers the subscription to create an invoice
+func (o SubscriptionSchedulePhaseItemBillingThresholdsOutput) UsageGte() pulumi.Float64Output {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItemBillingThresholds) float64 { return v.UsageGte }).(pulumi.Float64Output)
+}
+
+type SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseItemBillingThresholds)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput) ToSubscriptionSchedulePhaseItemBillingThresholdsPtrOutput() SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput) ToSubscriptionSchedulePhaseItemBillingThresholdsPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput) Elem() SubscriptionSchedulePhaseItemBillingThresholdsOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseItemBillingThresholds) SubscriptionSchedulePhaseItemBillingThresholds {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePhaseItemBillingThresholds
+		return ret
+	}).(SubscriptionSchedulePhaseItemBillingThresholdsOutput)
+}
+
+// Usage threshold that triggers the subscription to create an invoice
+func (o SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput) UsageGte() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseItemBillingThresholds) *float64 {
+		if v == nil {
+			return nil
+		}
+		return &v.UsageGte
+	}).(pulumi.Float64PtrOutput)
+}
+
+type SubscriptionSchedulePhaseItemDiscount struct {
+	// ID of the coupon to create a new discount for.
+	Coupon *string `pulumi:"coupon"`
+	// ID of an existing discount on the object (or one of its ancestors) to reuse.
+	Discount *string `pulumi:"discount"`
+	// ID of the promotion code to create a new discount for.
+	PromotionCode *string `pulumi:"promotionCode"`
+}
+
+// SubscriptionSchedulePhaseItemDiscountInput is an input type that accepts SubscriptionSchedulePhaseItemDiscountArgs and SubscriptionSchedulePhaseItemDiscountOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseItemDiscountInput` via:
+//
+//	SubscriptionSchedulePhaseItemDiscountArgs{...}
+type SubscriptionSchedulePhaseItemDiscountInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseItemDiscountOutput() SubscriptionSchedulePhaseItemDiscountOutput
+	ToSubscriptionSchedulePhaseItemDiscountOutputWithContext(context.Context) SubscriptionSchedulePhaseItemDiscountOutput
+}
+
+type SubscriptionSchedulePhaseItemDiscountArgs struct {
+	// ID of the coupon to create a new discount for.
+	Coupon pulumi.StringPtrInput `pulumi:"coupon"`
+	// ID of an existing discount on the object (or one of its ancestors) to reuse.
+	Discount pulumi.StringPtrInput `pulumi:"discount"`
+	// ID of the promotion code to create a new discount for.
+	PromotionCode pulumi.StringPtrInput `pulumi:"promotionCode"`
+}
+
+func (SubscriptionSchedulePhaseItemDiscountArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseItemDiscount)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseItemDiscountArgs) ToSubscriptionSchedulePhaseItemDiscountOutput() SubscriptionSchedulePhaseItemDiscountOutput {
+	return i.ToSubscriptionSchedulePhaseItemDiscountOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseItemDiscountArgs) ToSubscriptionSchedulePhaseItemDiscountOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemDiscountOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseItemDiscountOutput)
+}
+
+// SubscriptionSchedulePhaseItemDiscountArrayInput is an input type that accepts SubscriptionSchedulePhaseItemDiscountArray and SubscriptionSchedulePhaseItemDiscountArrayOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseItemDiscountArrayInput` via:
+//
+//	SubscriptionSchedulePhaseItemDiscountArray{ SubscriptionSchedulePhaseItemDiscountArgs{...} }
+type SubscriptionSchedulePhaseItemDiscountArrayInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseItemDiscountArrayOutput() SubscriptionSchedulePhaseItemDiscountArrayOutput
+	ToSubscriptionSchedulePhaseItemDiscountArrayOutputWithContext(context.Context) SubscriptionSchedulePhaseItemDiscountArrayOutput
+}
+
+type SubscriptionSchedulePhaseItemDiscountArray []SubscriptionSchedulePhaseItemDiscountInput
+
+func (SubscriptionSchedulePhaseItemDiscountArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePhaseItemDiscount)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseItemDiscountArray) ToSubscriptionSchedulePhaseItemDiscountArrayOutput() SubscriptionSchedulePhaseItemDiscountArrayOutput {
+	return i.ToSubscriptionSchedulePhaseItemDiscountArrayOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseItemDiscountArray) ToSubscriptionSchedulePhaseItemDiscountArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemDiscountArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseItemDiscountArrayOutput)
+}
+
+type SubscriptionSchedulePhaseItemDiscountOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseItemDiscountOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseItemDiscount)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseItemDiscountOutput) ToSubscriptionSchedulePhaseItemDiscountOutput() SubscriptionSchedulePhaseItemDiscountOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemDiscountOutput) ToSubscriptionSchedulePhaseItemDiscountOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemDiscountOutput {
+	return o
+}
+
+// ID of the coupon to create a new discount for.
+func (o SubscriptionSchedulePhaseItemDiscountOutput) Coupon() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItemDiscount) *string { return v.Coupon }).(pulumi.StringPtrOutput)
+}
+
+// ID of an existing discount on the object (or one of its ancestors) to reuse.
+func (o SubscriptionSchedulePhaseItemDiscountOutput) Discount() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItemDiscount) *string { return v.Discount }).(pulumi.StringPtrOutput)
+}
+
+// ID of the promotion code to create a new discount for.
+func (o SubscriptionSchedulePhaseItemDiscountOutput) PromotionCode() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItemDiscount) *string { return v.PromotionCode }).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionSchedulePhaseItemDiscountArrayOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseItemDiscountArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]SubscriptionSchedulePhaseItemDiscount)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseItemDiscountArrayOutput) ToSubscriptionSchedulePhaseItemDiscountArrayOutput() SubscriptionSchedulePhaseItemDiscountArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemDiscountArrayOutput) ToSubscriptionSchedulePhaseItemDiscountArrayOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemDiscountArrayOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemDiscountArrayOutput) Index(i pulumi.IntInput) SubscriptionSchedulePhaseItemDiscountOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) SubscriptionSchedulePhaseItemDiscount {
+		return vs[0].([]SubscriptionSchedulePhaseItemDiscount)[vs[1].(int)]
+	}).(SubscriptionSchedulePhaseItemDiscountOutput)
+}
+
+type SubscriptionSchedulePhaseItemPriceData struct {
+	// Three-letter [ISO currency code](https://www.iso.org/iso-4217-currency-codes.html), in lowercase. Must be a [supported currency](https://stripe.com/docs/currencies).
+	Currency string `pulumi:"currency"`
+	// The ID of the [Product](https://docs.stripe.com/api/products) that this [Price](https://docs.stripe.com/api/prices) will belong to.
+	Product string `pulumi:"product"`
+	// The recurring components of a price such as <span pulumi-lang-nodejs="`interval`" pulumi-lang-dotnet="`Interval`" pulumi-lang-go="`interval`" pulumi-lang-python="`interval`" pulumi-lang-yaml="`interval`" pulumi-lang-java="`interval`" pulumi-lang-hcl="`interval`">`interval`</span> and <span pulumi-lang-nodejs="`intervalCount`" pulumi-lang-dotnet="`IntervalCount`" pulumi-lang-go="`intervalCount`" pulumi-lang-python="`interval_count`" pulumi-lang-yaml="`intervalCount`" pulumi-lang-java="`intervalCount`" pulumi-lang-hcl="`interval_count`">`intervalCount`</span>.
+	Recurring SubscriptionSchedulePhaseItemPriceDataRecurring `pulumi:"recurring"`
+	// Only required if a [default tax behavior](<https://docs.stripe.com/tax/products-prices-tax-categories-tax-behavior#setting-a-default-tax-behavior-(recommended)>) was not provided in the Stripe Tax settings. Specifies whether the price is considered inclusive of taxes or exclusive of taxes. One of <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span>, <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, or <span pulumi-lang-nodejs="`unspecified`" pulumi-lang-dotnet="`Unspecified`" pulumi-lang-go="`unspecified`" pulumi-lang-python="`unspecified`" pulumi-lang-yaml="`unspecified`" pulumi-lang-java="`unspecified`" pulumi-lang-hcl="`unspecified`">`unspecified`</span>. Once specified as either <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span> or <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, it cannot be changed.
+	TaxBehavior *string `pulumi:"taxBehavior"`
+	// A positive integer in cents (or local equivalent) (or 0 for a free price) representing how much to charge.
+	UnitAmount *float64 `pulumi:"unitAmount"`
+	// Same as <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span>, but accepts a decimal value in cents (or local equivalent) with at most 12 decimal places. Only one of <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span> and <span pulumi-lang-nodejs="`unitAmountDecimal`" pulumi-lang-dotnet="`UnitAmountDecimal`" pulumi-lang-go="`unitAmountDecimal`" pulumi-lang-python="`unit_amount_decimal`" pulumi-lang-yaml="`unitAmountDecimal`" pulumi-lang-java="`unitAmountDecimal`" pulumi-lang-hcl="`unit_amount_decimal`">`unitAmountDecimal`</span> can be set.
+	UnitAmountDecimal *float64 `pulumi:"unitAmountDecimal"`
+}
+
+// SubscriptionSchedulePhaseItemPriceDataInput is an input type that accepts SubscriptionSchedulePhaseItemPriceDataArgs and SubscriptionSchedulePhaseItemPriceDataOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseItemPriceDataInput` via:
+//
+//	SubscriptionSchedulePhaseItemPriceDataArgs{...}
+type SubscriptionSchedulePhaseItemPriceDataInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseItemPriceDataOutput() SubscriptionSchedulePhaseItemPriceDataOutput
+	ToSubscriptionSchedulePhaseItemPriceDataOutputWithContext(context.Context) SubscriptionSchedulePhaseItemPriceDataOutput
+}
+
+type SubscriptionSchedulePhaseItemPriceDataArgs struct {
+	// Three-letter [ISO currency code](https://www.iso.org/iso-4217-currency-codes.html), in lowercase. Must be a [supported currency](https://stripe.com/docs/currencies).
+	Currency pulumi.StringInput `pulumi:"currency"`
+	// The ID of the [Product](https://docs.stripe.com/api/products) that this [Price](https://docs.stripe.com/api/prices) will belong to.
+	Product pulumi.StringInput `pulumi:"product"`
+	// The recurring components of a price such as <span pulumi-lang-nodejs="`interval`" pulumi-lang-dotnet="`Interval`" pulumi-lang-go="`interval`" pulumi-lang-python="`interval`" pulumi-lang-yaml="`interval`" pulumi-lang-java="`interval`" pulumi-lang-hcl="`interval`">`interval`</span> and <span pulumi-lang-nodejs="`intervalCount`" pulumi-lang-dotnet="`IntervalCount`" pulumi-lang-go="`intervalCount`" pulumi-lang-python="`interval_count`" pulumi-lang-yaml="`intervalCount`" pulumi-lang-java="`intervalCount`" pulumi-lang-hcl="`interval_count`">`intervalCount`</span>.
+	Recurring SubscriptionSchedulePhaseItemPriceDataRecurringInput `pulumi:"recurring"`
+	// Only required if a [default tax behavior](<https://docs.stripe.com/tax/products-prices-tax-categories-tax-behavior#setting-a-default-tax-behavior-(recommended)>) was not provided in the Stripe Tax settings. Specifies whether the price is considered inclusive of taxes or exclusive of taxes. One of <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span>, <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, or <span pulumi-lang-nodejs="`unspecified`" pulumi-lang-dotnet="`Unspecified`" pulumi-lang-go="`unspecified`" pulumi-lang-python="`unspecified`" pulumi-lang-yaml="`unspecified`" pulumi-lang-java="`unspecified`" pulumi-lang-hcl="`unspecified`">`unspecified`</span>. Once specified as either <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span> or <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, it cannot be changed.
+	TaxBehavior pulumi.StringPtrInput `pulumi:"taxBehavior"`
+	// A positive integer in cents (or local equivalent) (or 0 for a free price) representing how much to charge.
+	UnitAmount pulumi.Float64PtrInput `pulumi:"unitAmount"`
+	// Same as <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span>, but accepts a decimal value in cents (or local equivalent) with at most 12 decimal places. Only one of <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span> and <span pulumi-lang-nodejs="`unitAmountDecimal`" pulumi-lang-dotnet="`UnitAmountDecimal`" pulumi-lang-go="`unitAmountDecimal`" pulumi-lang-python="`unit_amount_decimal`" pulumi-lang-yaml="`unitAmountDecimal`" pulumi-lang-java="`unitAmountDecimal`" pulumi-lang-hcl="`unit_amount_decimal`">`unitAmountDecimal`</span> can be set.
+	UnitAmountDecimal pulumi.Float64PtrInput `pulumi:"unitAmountDecimal"`
+}
+
+func (SubscriptionSchedulePhaseItemPriceDataArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseItemPriceData)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseItemPriceDataArgs) ToSubscriptionSchedulePhaseItemPriceDataOutput() SubscriptionSchedulePhaseItemPriceDataOutput {
+	return i.ToSubscriptionSchedulePhaseItemPriceDataOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseItemPriceDataArgs) ToSubscriptionSchedulePhaseItemPriceDataOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemPriceDataOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseItemPriceDataOutput)
+}
+
+func (i SubscriptionSchedulePhaseItemPriceDataArgs) ToSubscriptionSchedulePhaseItemPriceDataPtrOutput() SubscriptionSchedulePhaseItemPriceDataPtrOutput {
+	return i.ToSubscriptionSchedulePhaseItemPriceDataPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseItemPriceDataArgs) ToSubscriptionSchedulePhaseItemPriceDataPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemPriceDataPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseItemPriceDataOutput).ToSubscriptionSchedulePhaseItemPriceDataPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePhaseItemPriceDataPtrInput is an input type that accepts SubscriptionSchedulePhaseItemPriceDataArgs, SubscriptionSchedulePhaseItemPriceDataPtr and SubscriptionSchedulePhaseItemPriceDataPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseItemPriceDataPtrInput` via:
+//
+//	        SubscriptionSchedulePhaseItemPriceDataArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePhaseItemPriceDataPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseItemPriceDataPtrOutput() SubscriptionSchedulePhaseItemPriceDataPtrOutput
+	ToSubscriptionSchedulePhaseItemPriceDataPtrOutputWithContext(context.Context) SubscriptionSchedulePhaseItemPriceDataPtrOutput
+}
+
+type subscriptionSchedulePhaseItemPriceDataPtrType SubscriptionSchedulePhaseItemPriceDataArgs
+
+func SubscriptionSchedulePhaseItemPriceDataPtr(v *SubscriptionSchedulePhaseItemPriceDataArgs) SubscriptionSchedulePhaseItemPriceDataPtrInput {
+	return (*subscriptionSchedulePhaseItemPriceDataPtrType)(v)
+}
+
+func (*subscriptionSchedulePhaseItemPriceDataPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseItemPriceData)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePhaseItemPriceDataPtrType) ToSubscriptionSchedulePhaseItemPriceDataPtrOutput() SubscriptionSchedulePhaseItemPriceDataPtrOutput {
+	return i.ToSubscriptionSchedulePhaseItemPriceDataPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePhaseItemPriceDataPtrType) ToSubscriptionSchedulePhaseItemPriceDataPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemPriceDataPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseItemPriceDataPtrOutput)
+}
+
+type SubscriptionSchedulePhaseItemPriceDataOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseItemPriceDataOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseItemPriceData)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseItemPriceDataOutput) ToSubscriptionSchedulePhaseItemPriceDataOutput() SubscriptionSchedulePhaseItemPriceDataOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemPriceDataOutput) ToSubscriptionSchedulePhaseItemPriceDataOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemPriceDataOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemPriceDataOutput) ToSubscriptionSchedulePhaseItemPriceDataPtrOutput() SubscriptionSchedulePhaseItemPriceDataPtrOutput {
+	return o.ToSubscriptionSchedulePhaseItemPriceDataPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePhaseItemPriceDataOutput) ToSubscriptionSchedulePhaseItemPriceDataPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemPriceDataPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePhaseItemPriceData) *SubscriptionSchedulePhaseItemPriceData {
+		return &v
+	}).(SubscriptionSchedulePhaseItemPriceDataPtrOutput)
+}
+
+// Three-letter [ISO currency code](https://www.iso.org/iso-4217-currency-codes.html), in lowercase. Must be a [supported currency](https://stripe.com/docs/currencies).
+func (o SubscriptionSchedulePhaseItemPriceDataOutput) Currency() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItemPriceData) string { return v.Currency }).(pulumi.StringOutput)
+}
+
+// The ID of the [Product](https://docs.stripe.com/api/products) that this [Price](https://docs.stripe.com/api/prices) will belong to.
+func (o SubscriptionSchedulePhaseItemPriceDataOutput) Product() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItemPriceData) string { return v.Product }).(pulumi.StringOutput)
+}
+
+// The recurring components of a price such as <span pulumi-lang-nodejs="`interval`" pulumi-lang-dotnet="`Interval`" pulumi-lang-go="`interval`" pulumi-lang-python="`interval`" pulumi-lang-yaml="`interval`" pulumi-lang-java="`interval`" pulumi-lang-hcl="`interval`">`interval`</span> and <span pulumi-lang-nodejs="`intervalCount`" pulumi-lang-dotnet="`IntervalCount`" pulumi-lang-go="`intervalCount`" pulumi-lang-python="`interval_count`" pulumi-lang-yaml="`intervalCount`" pulumi-lang-java="`intervalCount`" pulumi-lang-hcl="`interval_count`">`intervalCount`</span>.
+func (o SubscriptionSchedulePhaseItemPriceDataOutput) Recurring() SubscriptionSchedulePhaseItemPriceDataRecurringOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItemPriceData) SubscriptionSchedulePhaseItemPriceDataRecurring {
+		return v.Recurring
+	}).(SubscriptionSchedulePhaseItemPriceDataRecurringOutput)
+}
+
+// Only required if a [default tax behavior](<https://docs.stripe.com/tax/products-prices-tax-categories-tax-behavior#setting-a-default-tax-behavior-(recommended)>) was not provided in the Stripe Tax settings. Specifies whether the price is considered inclusive of taxes or exclusive of taxes. One of <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span>, <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, or <span pulumi-lang-nodejs="`unspecified`" pulumi-lang-dotnet="`Unspecified`" pulumi-lang-go="`unspecified`" pulumi-lang-python="`unspecified`" pulumi-lang-yaml="`unspecified`" pulumi-lang-java="`unspecified`" pulumi-lang-hcl="`unspecified`">`unspecified`</span>. Once specified as either <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span> or <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, it cannot be changed.
+func (o SubscriptionSchedulePhaseItemPriceDataOutput) TaxBehavior() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItemPriceData) *string { return v.TaxBehavior }).(pulumi.StringPtrOutput)
+}
+
+// A positive integer in cents (or local equivalent) (or 0 for a free price) representing how much to charge.
+func (o SubscriptionSchedulePhaseItemPriceDataOutput) UnitAmount() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItemPriceData) *float64 { return v.UnitAmount }).(pulumi.Float64PtrOutput)
+}
+
+// Same as <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span>, but accepts a decimal value in cents (or local equivalent) with at most 12 decimal places. Only one of <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span> and <span pulumi-lang-nodejs="`unitAmountDecimal`" pulumi-lang-dotnet="`UnitAmountDecimal`" pulumi-lang-go="`unitAmountDecimal`" pulumi-lang-python="`unit_amount_decimal`" pulumi-lang-yaml="`unitAmountDecimal`" pulumi-lang-java="`unitAmountDecimal`" pulumi-lang-hcl="`unit_amount_decimal`">`unitAmountDecimal`</span> can be set.
+func (o SubscriptionSchedulePhaseItemPriceDataOutput) UnitAmountDecimal() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItemPriceData) *float64 { return v.UnitAmountDecimal }).(pulumi.Float64PtrOutput)
+}
+
+type SubscriptionSchedulePhaseItemPriceDataPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseItemPriceDataPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseItemPriceData)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseItemPriceDataPtrOutput) ToSubscriptionSchedulePhaseItemPriceDataPtrOutput() SubscriptionSchedulePhaseItemPriceDataPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemPriceDataPtrOutput) ToSubscriptionSchedulePhaseItemPriceDataPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemPriceDataPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemPriceDataPtrOutput) Elem() SubscriptionSchedulePhaseItemPriceDataOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseItemPriceData) SubscriptionSchedulePhaseItemPriceData {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePhaseItemPriceData
+		return ret
+	}).(SubscriptionSchedulePhaseItemPriceDataOutput)
+}
+
+// Three-letter [ISO currency code](https://www.iso.org/iso-4217-currency-codes.html), in lowercase. Must be a [supported currency](https://stripe.com/docs/currencies).
+func (o SubscriptionSchedulePhaseItemPriceDataPtrOutput) Currency() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseItemPriceData) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Currency
+	}).(pulumi.StringPtrOutput)
+}
+
+// The ID of the [Product](https://docs.stripe.com/api/products) that this [Price](https://docs.stripe.com/api/prices) will belong to.
+func (o SubscriptionSchedulePhaseItemPriceDataPtrOutput) Product() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseItemPriceData) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Product
+	}).(pulumi.StringPtrOutput)
+}
+
+// The recurring components of a price such as <span pulumi-lang-nodejs="`interval`" pulumi-lang-dotnet="`Interval`" pulumi-lang-go="`interval`" pulumi-lang-python="`interval`" pulumi-lang-yaml="`interval`" pulumi-lang-java="`interval`" pulumi-lang-hcl="`interval`">`interval`</span> and <span pulumi-lang-nodejs="`intervalCount`" pulumi-lang-dotnet="`IntervalCount`" pulumi-lang-go="`intervalCount`" pulumi-lang-python="`interval_count`" pulumi-lang-yaml="`intervalCount`" pulumi-lang-java="`intervalCount`" pulumi-lang-hcl="`interval_count`">`intervalCount`</span>.
+func (o SubscriptionSchedulePhaseItemPriceDataPtrOutput) Recurring() SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseItemPriceData) *SubscriptionSchedulePhaseItemPriceDataRecurring {
+		if v == nil {
+			return nil
+		}
+		return &v.Recurring
+	}).(SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput)
+}
+
+// Only required if a [default tax behavior](<https://docs.stripe.com/tax/products-prices-tax-categories-tax-behavior#setting-a-default-tax-behavior-(recommended)>) was not provided in the Stripe Tax settings. Specifies whether the price is considered inclusive of taxes or exclusive of taxes. One of <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span>, <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, or <span pulumi-lang-nodejs="`unspecified`" pulumi-lang-dotnet="`Unspecified`" pulumi-lang-go="`unspecified`" pulumi-lang-python="`unspecified`" pulumi-lang-yaml="`unspecified`" pulumi-lang-java="`unspecified`" pulumi-lang-hcl="`unspecified`">`unspecified`</span>. Once specified as either <span pulumi-lang-nodejs="`inclusive`" pulumi-lang-dotnet="`Inclusive`" pulumi-lang-go="`inclusive`" pulumi-lang-python="`inclusive`" pulumi-lang-yaml="`inclusive`" pulumi-lang-java="`inclusive`" pulumi-lang-hcl="`inclusive`">`inclusive`</span> or <span pulumi-lang-nodejs="`exclusive`" pulumi-lang-dotnet="`Exclusive`" pulumi-lang-go="`exclusive`" pulumi-lang-python="`exclusive`" pulumi-lang-yaml="`exclusive`" pulumi-lang-java="`exclusive`" pulumi-lang-hcl="`exclusive`">`exclusive`</span>, it cannot be changed.
+func (o SubscriptionSchedulePhaseItemPriceDataPtrOutput) TaxBehavior() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseItemPriceData) *string {
+		if v == nil {
+			return nil
+		}
+		return v.TaxBehavior
+	}).(pulumi.StringPtrOutput)
+}
+
+// A positive integer in cents (or local equivalent) (or 0 for a free price) representing how much to charge.
+func (o SubscriptionSchedulePhaseItemPriceDataPtrOutput) UnitAmount() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseItemPriceData) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.UnitAmount
+	}).(pulumi.Float64PtrOutput)
+}
+
+// Same as <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span>, but accepts a decimal value in cents (or local equivalent) with at most 12 decimal places. Only one of <span pulumi-lang-nodejs="`unitAmount`" pulumi-lang-dotnet="`UnitAmount`" pulumi-lang-go="`unitAmount`" pulumi-lang-python="`unit_amount`" pulumi-lang-yaml="`unitAmount`" pulumi-lang-java="`unitAmount`" pulumi-lang-hcl="`unit_amount`">`unitAmount`</span> and <span pulumi-lang-nodejs="`unitAmountDecimal`" pulumi-lang-dotnet="`UnitAmountDecimal`" pulumi-lang-go="`unitAmountDecimal`" pulumi-lang-python="`unit_amount_decimal`" pulumi-lang-yaml="`unitAmountDecimal`" pulumi-lang-java="`unitAmountDecimal`" pulumi-lang-hcl="`unit_amount_decimal`">`unitAmountDecimal`</span> can be set.
+func (o SubscriptionSchedulePhaseItemPriceDataPtrOutput) UnitAmountDecimal() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseItemPriceData) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.UnitAmountDecimal
+	}).(pulumi.Float64PtrOutput)
+}
+
+type SubscriptionSchedulePhaseItemPriceDataRecurring struct {
+	// Specifies billing frequency. Either <span pulumi-lang-nodejs="`day`" pulumi-lang-dotnet="`Day`" pulumi-lang-go="`day`" pulumi-lang-python="`day`" pulumi-lang-yaml="`day`" pulumi-lang-java="`day`" pulumi-lang-hcl="`day`">`day`</span>, <span pulumi-lang-nodejs="`week`" pulumi-lang-dotnet="`Week`" pulumi-lang-go="`week`" pulumi-lang-python="`week`" pulumi-lang-yaml="`week`" pulumi-lang-java="`week`" pulumi-lang-hcl="`week`">`week`</span>, <span pulumi-lang-nodejs="`month`" pulumi-lang-dotnet="`Month`" pulumi-lang-go="`month`" pulumi-lang-python="`month`" pulumi-lang-yaml="`month`" pulumi-lang-java="`month`" pulumi-lang-hcl="`month`">`month`</span> or <span pulumi-lang-nodejs="`year`" pulumi-lang-dotnet="`Year`" pulumi-lang-go="`year`" pulumi-lang-python="`year`" pulumi-lang-yaml="`year`" pulumi-lang-java="`year`" pulumi-lang-hcl="`year`">`year`</span>.
+	Interval string `pulumi:"interval"`
+	// The number of intervals between subscription billings. For example, `interval=month` and `interval_count=3` bills every 3 months. Maximum of three years interval allowed (3 years, 36 months, or 156 weeks).
+	IntervalCount *float64 `pulumi:"intervalCount"`
+}
+
+// SubscriptionSchedulePhaseItemPriceDataRecurringInput is an input type that accepts SubscriptionSchedulePhaseItemPriceDataRecurringArgs and SubscriptionSchedulePhaseItemPriceDataRecurringOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseItemPriceDataRecurringInput` via:
+//
+//	SubscriptionSchedulePhaseItemPriceDataRecurringArgs{...}
+type SubscriptionSchedulePhaseItemPriceDataRecurringInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseItemPriceDataRecurringOutput() SubscriptionSchedulePhaseItemPriceDataRecurringOutput
+	ToSubscriptionSchedulePhaseItemPriceDataRecurringOutputWithContext(context.Context) SubscriptionSchedulePhaseItemPriceDataRecurringOutput
+}
+
+type SubscriptionSchedulePhaseItemPriceDataRecurringArgs struct {
+	// Specifies billing frequency. Either <span pulumi-lang-nodejs="`day`" pulumi-lang-dotnet="`Day`" pulumi-lang-go="`day`" pulumi-lang-python="`day`" pulumi-lang-yaml="`day`" pulumi-lang-java="`day`" pulumi-lang-hcl="`day`">`day`</span>, <span pulumi-lang-nodejs="`week`" pulumi-lang-dotnet="`Week`" pulumi-lang-go="`week`" pulumi-lang-python="`week`" pulumi-lang-yaml="`week`" pulumi-lang-java="`week`" pulumi-lang-hcl="`week`">`week`</span>, <span pulumi-lang-nodejs="`month`" pulumi-lang-dotnet="`Month`" pulumi-lang-go="`month`" pulumi-lang-python="`month`" pulumi-lang-yaml="`month`" pulumi-lang-java="`month`" pulumi-lang-hcl="`month`">`month`</span> or <span pulumi-lang-nodejs="`year`" pulumi-lang-dotnet="`Year`" pulumi-lang-go="`year`" pulumi-lang-python="`year`" pulumi-lang-yaml="`year`" pulumi-lang-java="`year`" pulumi-lang-hcl="`year`">`year`</span>.
+	Interval pulumi.StringInput `pulumi:"interval"`
+	// The number of intervals between subscription billings. For example, `interval=month` and `interval_count=3` bills every 3 months. Maximum of three years interval allowed (3 years, 36 months, or 156 weeks).
+	IntervalCount pulumi.Float64PtrInput `pulumi:"intervalCount"`
+}
+
+func (SubscriptionSchedulePhaseItemPriceDataRecurringArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseItemPriceDataRecurring)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseItemPriceDataRecurringArgs) ToSubscriptionSchedulePhaseItemPriceDataRecurringOutput() SubscriptionSchedulePhaseItemPriceDataRecurringOutput {
+	return i.ToSubscriptionSchedulePhaseItemPriceDataRecurringOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseItemPriceDataRecurringArgs) ToSubscriptionSchedulePhaseItemPriceDataRecurringOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemPriceDataRecurringOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseItemPriceDataRecurringOutput)
+}
+
+func (i SubscriptionSchedulePhaseItemPriceDataRecurringArgs) ToSubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput() SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput {
+	return i.ToSubscriptionSchedulePhaseItemPriceDataRecurringPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseItemPriceDataRecurringArgs) ToSubscriptionSchedulePhaseItemPriceDataRecurringPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseItemPriceDataRecurringOutput).ToSubscriptionSchedulePhaseItemPriceDataRecurringPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePhaseItemPriceDataRecurringPtrInput is an input type that accepts SubscriptionSchedulePhaseItemPriceDataRecurringArgs, SubscriptionSchedulePhaseItemPriceDataRecurringPtr and SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseItemPriceDataRecurringPtrInput` via:
+//
+//	        SubscriptionSchedulePhaseItemPriceDataRecurringArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePhaseItemPriceDataRecurringPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput() SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput
+	ToSubscriptionSchedulePhaseItemPriceDataRecurringPtrOutputWithContext(context.Context) SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput
+}
+
+type subscriptionSchedulePhaseItemPriceDataRecurringPtrType SubscriptionSchedulePhaseItemPriceDataRecurringArgs
+
+func SubscriptionSchedulePhaseItemPriceDataRecurringPtr(v *SubscriptionSchedulePhaseItemPriceDataRecurringArgs) SubscriptionSchedulePhaseItemPriceDataRecurringPtrInput {
+	return (*subscriptionSchedulePhaseItemPriceDataRecurringPtrType)(v)
+}
+
+func (*subscriptionSchedulePhaseItemPriceDataRecurringPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseItemPriceDataRecurring)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePhaseItemPriceDataRecurringPtrType) ToSubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput() SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput {
+	return i.ToSubscriptionSchedulePhaseItemPriceDataRecurringPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePhaseItemPriceDataRecurringPtrType) ToSubscriptionSchedulePhaseItemPriceDataRecurringPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput)
+}
+
+type SubscriptionSchedulePhaseItemPriceDataRecurringOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseItemPriceDataRecurringOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseItemPriceDataRecurring)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseItemPriceDataRecurringOutput) ToSubscriptionSchedulePhaseItemPriceDataRecurringOutput() SubscriptionSchedulePhaseItemPriceDataRecurringOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemPriceDataRecurringOutput) ToSubscriptionSchedulePhaseItemPriceDataRecurringOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemPriceDataRecurringOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemPriceDataRecurringOutput) ToSubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput() SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput {
+	return o.ToSubscriptionSchedulePhaseItemPriceDataRecurringPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePhaseItemPriceDataRecurringOutput) ToSubscriptionSchedulePhaseItemPriceDataRecurringPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePhaseItemPriceDataRecurring) *SubscriptionSchedulePhaseItemPriceDataRecurring {
+		return &v
+	}).(SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput)
+}
+
+// Specifies billing frequency. Either <span pulumi-lang-nodejs="`day`" pulumi-lang-dotnet="`Day`" pulumi-lang-go="`day`" pulumi-lang-python="`day`" pulumi-lang-yaml="`day`" pulumi-lang-java="`day`" pulumi-lang-hcl="`day`">`day`</span>, <span pulumi-lang-nodejs="`week`" pulumi-lang-dotnet="`Week`" pulumi-lang-go="`week`" pulumi-lang-python="`week`" pulumi-lang-yaml="`week`" pulumi-lang-java="`week`" pulumi-lang-hcl="`week`">`week`</span>, <span pulumi-lang-nodejs="`month`" pulumi-lang-dotnet="`Month`" pulumi-lang-go="`month`" pulumi-lang-python="`month`" pulumi-lang-yaml="`month`" pulumi-lang-java="`month`" pulumi-lang-hcl="`month`">`month`</span> or <span pulumi-lang-nodejs="`year`" pulumi-lang-dotnet="`Year`" pulumi-lang-go="`year`" pulumi-lang-python="`year`" pulumi-lang-yaml="`year`" pulumi-lang-java="`year`" pulumi-lang-hcl="`year`">`year`</span>.
+func (o SubscriptionSchedulePhaseItemPriceDataRecurringOutput) Interval() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItemPriceDataRecurring) string { return v.Interval }).(pulumi.StringOutput)
+}
+
+// The number of intervals between subscription billings. For example, `interval=month` and `interval_count=3` bills every 3 months. Maximum of three years interval allowed (3 years, 36 months, or 156 weeks).
+func (o SubscriptionSchedulePhaseItemPriceDataRecurringOutput) IntervalCount() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseItemPriceDataRecurring) *float64 { return v.IntervalCount }).(pulumi.Float64PtrOutput)
+}
+
+type SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseItemPriceDataRecurring)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput) ToSubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput() SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput) ToSubscriptionSchedulePhaseItemPriceDataRecurringPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput) Elem() SubscriptionSchedulePhaseItemPriceDataRecurringOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseItemPriceDataRecurring) SubscriptionSchedulePhaseItemPriceDataRecurring {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePhaseItemPriceDataRecurring
+		return ret
+	}).(SubscriptionSchedulePhaseItemPriceDataRecurringOutput)
+}
+
+// Specifies billing frequency. Either <span pulumi-lang-nodejs="`day`" pulumi-lang-dotnet="`Day`" pulumi-lang-go="`day`" pulumi-lang-python="`day`" pulumi-lang-yaml="`day`" pulumi-lang-java="`day`" pulumi-lang-hcl="`day`">`day`</span>, <span pulumi-lang-nodejs="`week`" pulumi-lang-dotnet="`Week`" pulumi-lang-go="`week`" pulumi-lang-python="`week`" pulumi-lang-yaml="`week`" pulumi-lang-java="`week`" pulumi-lang-hcl="`week`">`week`</span>, <span pulumi-lang-nodejs="`month`" pulumi-lang-dotnet="`Month`" pulumi-lang-go="`month`" pulumi-lang-python="`month`" pulumi-lang-yaml="`month`" pulumi-lang-java="`month`" pulumi-lang-hcl="`month`">`month`</span> or <span pulumi-lang-nodejs="`year`" pulumi-lang-dotnet="`Year`" pulumi-lang-go="`year`" pulumi-lang-python="`year`" pulumi-lang-yaml="`year`" pulumi-lang-java="`year`" pulumi-lang-hcl="`year`">`year`</span>.
+func (o SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput) Interval() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseItemPriceDataRecurring) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Interval
+	}).(pulumi.StringPtrOutput)
+}
+
+// The number of intervals between subscription billings. For example, `interval=month` and `interval_count=3` bills every 3 months. Maximum of three years interval allowed (3 years, 36 months, or 156 weeks).
+func (o SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput) IntervalCount() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseItemPriceDataRecurring) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.IntervalCount
+	}).(pulumi.Float64PtrOutput)
+}
+
+type SubscriptionSchedulePhaseTransferData struct {
+	// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the destination account. By default, the entire amount is transferred to the destination.
+	AmountPercent *float64 `pulumi:"amountPercent"`
+	// The account where funds from the payment will be transferred to upon payment success.
+	Destination string `pulumi:"destination"`
+}
+
+// SubscriptionSchedulePhaseTransferDataInput is an input type that accepts SubscriptionSchedulePhaseTransferDataArgs and SubscriptionSchedulePhaseTransferDataOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseTransferDataInput` via:
+//
+//	SubscriptionSchedulePhaseTransferDataArgs{...}
+type SubscriptionSchedulePhaseTransferDataInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseTransferDataOutput() SubscriptionSchedulePhaseTransferDataOutput
+	ToSubscriptionSchedulePhaseTransferDataOutputWithContext(context.Context) SubscriptionSchedulePhaseTransferDataOutput
+}
+
+type SubscriptionSchedulePhaseTransferDataArgs struct {
+	// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the destination account. By default, the entire amount is transferred to the destination.
+	AmountPercent pulumi.Float64PtrInput `pulumi:"amountPercent"`
+	// The account where funds from the payment will be transferred to upon payment success.
+	Destination pulumi.StringInput `pulumi:"destination"`
+}
+
+func (SubscriptionSchedulePhaseTransferDataArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseTransferData)(nil)).Elem()
+}
+
+func (i SubscriptionSchedulePhaseTransferDataArgs) ToSubscriptionSchedulePhaseTransferDataOutput() SubscriptionSchedulePhaseTransferDataOutput {
+	return i.ToSubscriptionSchedulePhaseTransferDataOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseTransferDataArgs) ToSubscriptionSchedulePhaseTransferDataOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseTransferDataOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseTransferDataOutput)
+}
+
+func (i SubscriptionSchedulePhaseTransferDataArgs) ToSubscriptionSchedulePhaseTransferDataPtrOutput() SubscriptionSchedulePhaseTransferDataPtrOutput {
+	return i.ToSubscriptionSchedulePhaseTransferDataPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionSchedulePhaseTransferDataArgs) ToSubscriptionSchedulePhaseTransferDataPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseTransferDataPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseTransferDataOutput).ToSubscriptionSchedulePhaseTransferDataPtrOutputWithContext(ctx)
+}
+
+// SubscriptionSchedulePhaseTransferDataPtrInput is an input type that accepts SubscriptionSchedulePhaseTransferDataArgs, SubscriptionSchedulePhaseTransferDataPtr and SubscriptionSchedulePhaseTransferDataPtrOutput values.
+// You can construct a concrete instance of `SubscriptionSchedulePhaseTransferDataPtrInput` via:
+//
+//	        SubscriptionSchedulePhaseTransferDataArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionSchedulePhaseTransferDataPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionSchedulePhaseTransferDataPtrOutput() SubscriptionSchedulePhaseTransferDataPtrOutput
+	ToSubscriptionSchedulePhaseTransferDataPtrOutputWithContext(context.Context) SubscriptionSchedulePhaseTransferDataPtrOutput
+}
+
+type subscriptionSchedulePhaseTransferDataPtrType SubscriptionSchedulePhaseTransferDataArgs
+
+func SubscriptionSchedulePhaseTransferDataPtr(v *SubscriptionSchedulePhaseTransferDataArgs) SubscriptionSchedulePhaseTransferDataPtrInput {
+	return (*subscriptionSchedulePhaseTransferDataPtrType)(v)
+}
+
+func (*subscriptionSchedulePhaseTransferDataPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseTransferData)(nil)).Elem()
+}
+
+func (i *subscriptionSchedulePhaseTransferDataPtrType) ToSubscriptionSchedulePhaseTransferDataPtrOutput() SubscriptionSchedulePhaseTransferDataPtrOutput {
+	return i.ToSubscriptionSchedulePhaseTransferDataPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionSchedulePhaseTransferDataPtrType) ToSubscriptionSchedulePhaseTransferDataPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseTransferDataPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionSchedulePhaseTransferDataPtrOutput)
+}
+
+type SubscriptionSchedulePhaseTransferDataOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseTransferDataOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionSchedulePhaseTransferData)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseTransferDataOutput) ToSubscriptionSchedulePhaseTransferDataOutput() SubscriptionSchedulePhaseTransferDataOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseTransferDataOutput) ToSubscriptionSchedulePhaseTransferDataOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseTransferDataOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseTransferDataOutput) ToSubscriptionSchedulePhaseTransferDataPtrOutput() SubscriptionSchedulePhaseTransferDataPtrOutput {
+	return o.ToSubscriptionSchedulePhaseTransferDataPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionSchedulePhaseTransferDataOutput) ToSubscriptionSchedulePhaseTransferDataPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseTransferDataPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionSchedulePhaseTransferData) *SubscriptionSchedulePhaseTransferData {
+		return &v
+	}).(SubscriptionSchedulePhaseTransferDataPtrOutput)
+}
+
+// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the destination account. By default, the entire amount is transferred to the destination.
+func (o SubscriptionSchedulePhaseTransferDataOutput) AmountPercent() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseTransferData) *float64 { return v.AmountPercent }).(pulumi.Float64PtrOutput)
+}
+
+// The account where funds from the payment will be transferred to upon payment success.
+func (o SubscriptionSchedulePhaseTransferDataOutput) Destination() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionSchedulePhaseTransferData) string { return v.Destination }).(pulumi.StringOutput)
+}
+
+type SubscriptionSchedulePhaseTransferDataPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionSchedulePhaseTransferDataPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionSchedulePhaseTransferData)(nil)).Elem()
+}
+
+func (o SubscriptionSchedulePhaseTransferDataPtrOutput) ToSubscriptionSchedulePhaseTransferDataPtrOutput() SubscriptionSchedulePhaseTransferDataPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseTransferDataPtrOutput) ToSubscriptionSchedulePhaseTransferDataPtrOutputWithContext(ctx context.Context) SubscriptionSchedulePhaseTransferDataPtrOutput {
+	return o
+}
+
+func (o SubscriptionSchedulePhaseTransferDataPtrOutput) Elem() SubscriptionSchedulePhaseTransferDataOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseTransferData) SubscriptionSchedulePhaseTransferData {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionSchedulePhaseTransferData
+		return ret
+	}).(SubscriptionSchedulePhaseTransferDataOutput)
+}
+
+// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the destination account. By default, the entire amount is transferred to the destination.
+func (o SubscriptionSchedulePhaseTransferDataPtrOutput) AmountPercent() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseTransferData) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.AmountPercent
+	}).(pulumi.Float64PtrOutput)
+}
+
+// The account where funds from the payment will be transferred to upon payment success.
+func (o SubscriptionSchedulePhaseTransferDataPtrOutput) Destination() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionSchedulePhaseTransferData) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Destination
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionStatusDetails struct {
+	// Indicates when and why the subscription transitioned to the paused status.
+	Paused *SubscriptionStatusDetailsPaused `pulumi:"paused"`
+}
+
+// SubscriptionStatusDetailsInput is an input type that accepts SubscriptionStatusDetailsArgs and SubscriptionStatusDetailsOutput values.
+// You can construct a concrete instance of `SubscriptionStatusDetailsInput` via:
+//
+//	SubscriptionStatusDetailsArgs{...}
+type SubscriptionStatusDetailsInput interface {
+	pulumi.Input
+
+	ToSubscriptionStatusDetailsOutput() SubscriptionStatusDetailsOutput
+	ToSubscriptionStatusDetailsOutputWithContext(context.Context) SubscriptionStatusDetailsOutput
+}
+
+type SubscriptionStatusDetailsArgs struct {
+	// Indicates when and why the subscription transitioned to the paused status.
+	Paused SubscriptionStatusDetailsPausedPtrInput `pulumi:"paused"`
+}
+
+func (SubscriptionStatusDetailsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionStatusDetails)(nil)).Elem()
+}
+
+func (i SubscriptionStatusDetailsArgs) ToSubscriptionStatusDetailsOutput() SubscriptionStatusDetailsOutput {
+	return i.ToSubscriptionStatusDetailsOutputWithContext(context.Background())
+}
+
+func (i SubscriptionStatusDetailsArgs) ToSubscriptionStatusDetailsOutputWithContext(ctx context.Context) SubscriptionStatusDetailsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionStatusDetailsOutput)
+}
+
+func (i SubscriptionStatusDetailsArgs) ToSubscriptionStatusDetailsPtrOutput() SubscriptionStatusDetailsPtrOutput {
+	return i.ToSubscriptionStatusDetailsPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionStatusDetailsArgs) ToSubscriptionStatusDetailsPtrOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionStatusDetailsOutput).ToSubscriptionStatusDetailsPtrOutputWithContext(ctx)
+}
+
+// SubscriptionStatusDetailsPtrInput is an input type that accepts SubscriptionStatusDetailsArgs, SubscriptionStatusDetailsPtr and SubscriptionStatusDetailsPtrOutput values.
+// You can construct a concrete instance of `SubscriptionStatusDetailsPtrInput` via:
+//
+//	        SubscriptionStatusDetailsArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionStatusDetailsPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionStatusDetailsPtrOutput() SubscriptionStatusDetailsPtrOutput
+	ToSubscriptionStatusDetailsPtrOutputWithContext(context.Context) SubscriptionStatusDetailsPtrOutput
+}
+
+type subscriptionStatusDetailsPtrType SubscriptionStatusDetailsArgs
+
+func SubscriptionStatusDetailsPtr(v *SubscriptionStatusDetailsArgs) SubscriptionStatusDetailsPtrInput {
+	return (*subscriptionStatusDetailsPtrType)(v)
+}
+
+func (*subscriptionStatusDetailsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionStatusDetails)(nil)).Elem()
+}
+
+func (i *subscriptionStatusDetailsPtrType) ToSubscriptionStatusDetailsPtrOutput() SubscriptionStatusDetailsPtrOutput {
+	return i.ToSubscriptionStatusDetailsPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionStatusDetailsPtrType) ToSubscriptionStatusDetailsPtrOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionStatusDetailsPtrOutput)
+}
+
+type SubscriptionStatusDetailsOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionStatusDetailsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionStatusDetails)(nil)).Elem()
+}
+
+func (o SubscriptionStatusDetailsOutput) ToSubscriptionStatusDetailsOutput() SubscriptionStatusDetailsOutput {
+	return o
+}
+
+func (o SubscriptionStatusDetailsOutput) ToSubscriptionStatusDetailsOutputWithContext(ctx context.Context) SubscriptionStatusDetailsOutput {
+	return o
+}
+
+func (o SubscriptionStatusDetailsOutput) ToSubscriptionStatusDetailsPtrOutput() SubscriptionStatusDetailsPtrOutput {
+	return o.ToSubscriptionStatusDetailsPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionStatusDetailsOutput) ToSubscriptionStatusDetailsPtrOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionStatusDetails) *SubscriptionStatusDetails {
+		return &v
+	}).(SubscriptionStatusDetailsPtrOutput)
+}
+
+// Indicates when and why the subscription transitioned to the paused status.
+func (o SubscriptionStatusDetailsOutput) Paused() SubscriptionStatusDetailsPausedPtrOutput {
+	return o.ApplyT(func(v SubscriptionStatusDetails) *SubscriptionStatusDetailsPaused { return v.Paused }).(SubscriptionStatusDetailsPausedPtrOutput)
+}
+
+type SubscriptionStatusDetailsPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionStatusDetailsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionStatusDetails)(nil)).Elem()
+}
+
+func (o SubscriptionStatusDetailsPtrOutput) ToSubscriptionStatusDetailsPtrOutput() SubscriptionStatusDetailsPtrOutput {
+	return o
+}
+
+func (o SubscriptionStatusDetailsPtrOutput) ToSubscriptionStatusDetailsPtrOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPtrOutput {
+	return o
+}
+
+func (o SubscriptionStatusDetailsPtrOutput) Elem() SubscriptionStatusDetailsOutput {
+	return o.ApplyT(func(v *SubscriptionStatusDetails) SubscriptionStatusDetails {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionStatusDetails
+		return ret
+	}).(SubscriptionStatusDetailsOutput)
+}
+
+// Indicates when and why the subscription transitioned to the paused status.
+func (o SubscriptionStatusDetailsPtrOutput) Paused() SubscriptionStatusDetailsPausedPtrOutput {
+	return o.ApplyT(func(v *SubscriptionStatusDetails) *SubscriptionStatusDetailsPaused {
+		if v == nil {
+			return nil
+		}
+		return v.Paused
+	}).(SubscriptionStatusDetailsPausedPtrOutput)
+}
+
+type SubscriptionStatusDetailsPaused struct {
+	// Information on the `type=subscription` pause.
+	Subscription *SubscriptionStatusDetailsPausedSubscription `pulumi:"subscription"`
+	// Unix timestamp in seconds of when the subscription status transitioned to <span pulumi-lang-nodejs="`paused`" pulumi-lang-dotnet="`Paused`" pulumi-lang-go="`paused`" pulumi-lang-python="`paused`" pulumi-lang-yaml="`paused`" pulumi-lang-java="`paused`" pulumi-lang-hcl="`paused`">`paused`</span>.
+	TransitionedAt *float64 `pulumi:"transitionedAt"`
+	// The type of pause.
+	Type *string `pulumi:"type"`
+}
+
+// SubscriptionStatusDetailsPausedInput is an input type that accepts SubscriptionStatusDetailsPausedArgs and SubscriptionStatusDetailsPausedOutput values.
+// You can construct a concrete instance of `SubscriptionStatusDetailsPausedInput` via:
+//
+//	SubscriptionStatusDetailsPausedArgs{...}
+type SubscriptionStatusDetailsPausedInput interface {
+	pulumi.Input
+
+	ToSubscriptionStatusDetailsPausedOutput() SubscriptionStatusDetailsPausedOutput
+	ToSubscriptionStatusDetailsPausedOutputWithContext(context.Context) SubscriptionStatusDetailsPausedOutput
+}
+
+type SubscriptionStatusDetailsPausedArgs struct {
+	// Information on the `type=subscription` pause.
+	Subscription SubscriptionStatusDetailsPausedSubscriptionPtrInput `pulumi:"subscription"`
+	// Unix timestamp in seconds of when the subscription status transitioned to <span pulumi-lang-nodejs="`paused`" pulumi-lang-dotnet="`Paused`" pulumi-lang-go="`paused`" pulumi-lang-python="`paused`" pulumi-lang-yaml="`paused`" pulumi-lang-java="`paused`" pulumi-lang-hcl="`paused`">`paused`</span>.
+	TransitionedAt pulumi.Float64PtrInput `pulumi:"transitionedAt"`
+	// The type of pause.
+	Type pulumi.StringPtrInput `pulumi:"type"`
+}
+
+func (SubscriptionStatusDetailsPausedArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionStatusDetailsPaused)(nil)).Elem()
+}
+
+func (i SubscriptionStatusDetailsPausedArgs) ToSubscriptionStatusDetailsPausedOutput() SubscriptionStatusDetailsPausedOutput {
+	return i.ToSubscriptionStatusDetailsPausedOutputWithContext(context.Background())
+}
+
+func (i SubscriptionStatusDetailsPausedArgs) ToSubscriptionStatusDetailsPausedOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPausedOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionStatusDetailsPausedOutput)
+}
+
+func (i SubscriptionStatusDetailsPausedArgs) ToSubscriptionStatusDetailsPausedPtrOutput() SubscriptionStatusDetailsPausedPtrOutput {
+	return i.ToSubscriptionStatusDetailsPausedPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionStatusDetailsPausedArgs) ToSubscriptionStatusDetailsPausedPtrOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPausedPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionStatusDetailsPausedOutput).ToSubscriptionStatusDetailsPausedPtrOutputWithContext(ctx)
+}
+
+// SubscriptionStatusDetailsPausedPtrInput is an input type that accepts SubscriptionStatusDetailsPausedArgs, SubscriptionStatusDetailsPausedPtr and SubscriptionStatusDetailsPausedPtrOutput values.
+// You can construct a concrete instance of `SubscriptionStatusDetailsPausedPtrInput` via:
+//
+//	        SubscriptionStatusDetailsPausedArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionStatusDetailsPausedPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionStatusDetailsPausedPtrOutput() SubscriptionStatusDetailsPausedPtrOutput
+	ToSubscriptionStatusDetailsPausedPtrOutputWithContext(context.Context) SubscriptionStatusDetailsPausedPtrOutput
+}
+
+type subscriptionStatusDetailsPausedPtrType SubscriptionStatusDetailsPausedArgs
+
+func SubscriptionStatusDetailsPausedPtr(v *SubscriptionStatusDetailsPausedArgs) SubscriptionStatusDetailsPausedPtrInput {
+	return (*subscriptionStatusDetailsPausedPtrType)(v)
+}
+
+func (*subscriptionStatusDetailsPausedPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionStatusDetailsPaused)(nil)).Elem()
+}
+
+func (i *subscriptionStatusDetailsPausedPtrType) ToSubscriptionStatusDetailsPausedPtrOutput() SubscriptionStatusDetailsPausedPtrOutput {
+	return i.ToSubscriptionStatusDetailsPausedPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionStatusDetailsPausedPtrType) ToSubscriptionStatusDetailsPausedPtrOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPausedPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionStatusDetailsPausedPtrOutput)
+}
+
+type SubscriptionStatusDetailsPausedOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionStatusDetailsPausedOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionStatusDetailsPaused)(nil)).Elem()
+}
+
+func (o SubscriptionStatusDetailsPausedOutput) ToSubscriptionStatusDetailsPausedOutput() SubscriptionStatusDetailsPausedOutput {
+	return o
+}
+
+func (o SubscriptionStatusDetailsPausedOutput) ToSubscriptionStatusDetailsPausedOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPausedOutput {
+	return o
+}
+
+func (o SubscriptionStatusDetailsPausedOutput) ToSubscriptionStatusDetailsPausedPtrOutput() SubscriptionStatusDetailsPausedPtrOutput {
+	return o.ToSubscriptionStatusDetailsPausedPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionStatusDetailsPausedOutput) ToSubscriptionStatusDetailsPausedPtrOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPausedPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionStatusDetailsPaused) *SubscriptionStatusDetailsPaused {
+		return &v
+	}).(SubscriptionStatusDetailsPausedPtrOutput)
+}
+
+// Information on the `type=subscription` pause.
+func (o SubscriptionStatusDetailsPausedOutput) Subscription() SubscriptionStatusDetailsPausedSubscriptionPtrOutput {
+	return o.ApplyT(func(v SubscriptionStatusDetailsPaused) *SubscriptionStatusDetailsPausedSubscription {
+		return v.Subscription
+	}).(SubscriptionStatusDetailsPausedSubscriptionPtrOutput)
+}
+
+// Unix timestamp in seconds of when the subscription status transitioned to <span pulumi-lang-nodejs="`paused`" pulumi-lang-dotnet="`Paused`" pulumi-lang-go="`paused`" pulumi-lang-python="`paused`" pulumi-lang-yaml="`paused`" pulumi-lang-java="`paused`" pulumi-lang-hcl="`paused`">`paused`</span>.
+func (o SubscriptionStatusDetailsPausedOutput) TransitionedAt() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionStatusDetailsPaused) *float64 { return v.TransitionedAt }).(pulumi.Float64PtrOutput)
+}
+
+// The type of pause.
+func (o SubscriptionStatusDetailsPausedOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionStatusDetailsPaused) *string { return v.Type }).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionStatusDetailsPausedPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionStatusDetailsPausedPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionStatusDetailsPaused)(nil)).Elem()
+}
+
+func (o SubscriptionStatusDetailsPausedPtrOutput) ToSubscriptionStatusDetailsPausedPtrOutput() SubscriptionStatusDetailsPausedPtrOutput {
+	return o
+}
+
+func (o SubscriptionStatusDetailsPausedPtrOutput) ToSubscriptionStatusDetailsPausedPtrOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPausedPtrOutput {
+	return o
+}
+
+func (o SubscriptionStatusDetailsPausedPtrOutput) Elem() SubscriptionStatusDetailsPausedOutput {
+	return o.ApplyT(func(v *SubscriptionStatusDetailsPaused) SubscriptionStatusDetailsPaused {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionStatusDetailsPaused
+		return ret
+	}).(SubscriptionStatusDetailsPausedOutput)
+}
+
+// Information on the `type=subscription` pause.
+func (o SubscriptionStatusDetailsPausedPtrOutput) Subscription() SubscriptionStatusDetailsPausedSubscriptionPtrOutput {
+	return o.ApplyT(func(v *SubscriptionStatusDetailsPaused) *SubscriptionStatusDetailsPausedSubscription {
+		if v == nil {
+			return nil
+		}
+		return v.Subscription
+	}).(SubscriptionStatusDetailsPausedSubscriptionPtrOutput)
+}
+
+// Unix timestamp in seconds of when the subscription status transitioned to <span pulumi-lang-nodejs="`paused`" pulumi-lang-dotnet="`Paused`" pulumi-lang-go="`paused`" pulumi-lang-python="`paused`" pulumi-lang-yaml="`paused`" pulumi-lang-java="`paused`" pulumi-lang-hcl="`paused`">`paused`</span>.
+func (o SubscriptionStatusDetailsPausedPtrOutput) TransitionedAt() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionStatusDetailsPaused) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.TransitionedAt
+	}).(pulumi.Float64PtrOutput)
+}
+
+// The type of pause.
+func (o SubscriptionStatusDetailsPausedPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionStatusDetailsPaused) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionStatusDetailsPausedSubscription struct {
+	// The reason that the subscription was paused.
+	Type *string `pulumi:"type"`
+}
+
+// SubscriptionStatusDetailsPausedSubscriptionInput is an input type that accepts SubscriptionStatusDetailsPausedSubscriptionArgs and SubscriptionStatusDetailsPausedSubscriptionOutput values.
+// You can construct a concrete instance of `SubscriptionStatusDetailsPausedSubscriptionInput` via:
+//
+//	SubscriptionStatusDetailsPausedSubscriptionArgs{...}
+type SubscriptionStatusDetailsPausedSubscriptionInput interface {
+	pulumi.Input
+
+	ToSubscriptionStatusDetailsPausedSubscriptionOutput() SubscriptionStatusDetailsPausedSubscriptionOutput
+	ToSubscriptionStatusDetailsPausedSubscriptionOutputWithContext(context.Context) SubscriptionStatusDetailsPausedSubscriptionOutput
+}
+
+type SubscriptionStatusDetailsPausedSubscriptionArgs struct {
+	// The reason that the subscription was paused.
+	Type pulumi.StringPtrInput `pulumi:"type"`
+}
+
+func (SubscriptionStatusDetailsPausedSubscriptionArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionStatusDetailsPausedSubscription)(nil)).Elem()
+}
+
+func (i SubscriptionStatusDetailsPausedSubscriptionArgs) ToSubscriptionStatusDetailsPausedSubscriptionOutput() SubscriptionStatusDetailsPausedSubscriptionOutput {
+	return i.ToSubscriptionStatusDetailsPausedSubscriptionOutputWithContext(context.Background())
+}
+
+func (i SubscriptionStatusDetailsPausedSubscriptionArgs) ToSubscriptionStatusDetailsPausedSubscriptionOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPausedSubscriptionOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionStatusDetailsPausedSubscriptionOutput)
+}
+
+func (i SubscriptionStatusDetailsPausedSubscriptionArgs) ToSubscriptionStatusDetailsPausedSubscriptionPtrOutput() SubscriptionStatusDetailsPausedSubscriptionPtrOutput {
+	return i.ToSubscriptionStatusDetailsPausedSubscriptionPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionStatusDetailsPausedSubscriptionArgs) ToSubscriptionStatusDetailsPausedSubscriptionPtrOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPausedSubscriptionPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionStatusDetailsPausedSubscriptionOutput).ToSubscriptionStatusDetailsPausedSubscriptionPtrOutputWithContext(ctx)
+}
+
+// SubscriptionStatusDetailsPausedSubscriptionPtrInput is an input type that accepts SubscriptionStatusDetailsPausedSubscriptionArgs, SubscriptionStatusDetailsPausedSubscriptionPtr and SubscriptionStatusDetailsPausedSubscriptionPtrOutput values.
+// You can construct a concrete instance of `SubscriptionStatusDetailsPausedSubscriptionPtrInput` via:
+//
+//	        SubscriptionStatusDetailsPausedSubscriptionArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionStatusDetailsPausedSubscriptionPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionStatusDetailsPausedSubscriptionPtrOutput() SubscriptionStatusDetailsPausedSubscriptionPtrOutput
+	ToSubscriptionStatusDetailsPausedSubscriptionPtrOutputWithContext(context.Context) SubscriptionStatusDetailsPausedSubscriptionPtrOutput
+}
+
+type subscriptionStatusDetailsPausedSubscriptionPtrType SubscriptionStatusDetailsPausedSubscriptionArgs
+
+func SubscriptionStatusDetailsPausedSubscriptionPtr(v *SubscriptionStatusDetailsPausedSubscriptionArgs) SubscriptionStatusDetailsPausedSubscriptionPtrInput {
+	return (*subscriptionStatusDetailsPausedSubscriptionPtrType)(v)
+}
+
+func (*subscriptionStatusDetailsPausedSubscriptionPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionStatusDetailsPausedSubscription)(nil)).Elem()
+}
+
+func (i *subscriptionStatusDetailsPausedSubscriptionPtrType) ToSubscriptionStatusDetailsPausedSubscriptionPtrOutput() SubscriptionStatusDetailsPausedSubscriptionPtrOutput {
+	return i.ToSubscriptionStatusDetailsPausedSubscriptionPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionStatusDetailsPausedSubscriptionPtrType) ToSubscriptionStatusDetailsPausedSubscriptionPtrOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPausedSubscriptionPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionStatusDetailsPausedSubscriptionPtrOutput)
+}
+
+type SubscriptionStatusDetailsPausedSubscriptionOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionStatusDetailsPausedSubscriptionOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionStatusDetailsPausedSubscription)(nil)).Elem()
+}
+
+func (o SubscriptionStatusDetailsPausedSubscriptionOutput) ToSubscriptionStatusDetailsPausedSubscriptionOutput() SubscriptionStatusDetailsPausedSubscriptionOutput {
+	return o
+}
+
+func (o SubscriptionStatusDetailsPausedSubscriptionOutput) ToSubscriptionStatusDetailsPausedSubscriptionOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPausedSubscriptionOutput {
+	return o
+}
+
+func (o SubscriptionStatusDetailsPausedSubscriptionOutput) ToSubscriptionStatusDetailsPausedSubscriptionPtrOutput() SubscriptionStatusDetailsPausedSubscriptionPtrOutput {
+	return o.ToSubscriptionStatusDetailsPausedSubscriptionPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionStatusDetailsPausedSubscriptionOutput) ToSubscriptionStatusDetailsPausedSubscriptionPtrOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPausedSubscriptionPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionStatusDetailsPausedSubscription) *SubscriptionStatusDetailsPausedSubscription {
+		return &v
+	}).(SubscriptionStatusDetailsPausedSubscriptionPtrOutput)
+}
+
+// The reason that the subscription was paused.
+func (o SubscriptionStatusDetailsPausedSubscriptionOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionStatusDetailsPausedSubscription) *string { return v.Type }).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionStatusDetailsPausedSubscriptionPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionStatusDetailsPausedSubscriptionPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionStatusDetailsPausedSubscription)(nil)).Elem()
+}
+
+func (o SubscriptionStatusDetailsPausedSubscriptionPtrOutput) ToSubscriptionStatusDetailsPausedSubscriptionPtrOutput() SubscriptionStatusDetailsPausedSubscriptionPtrOutput {
+	return o
+}
+
+func (o SubscriptionStatusDetailsPausedSubscriptionPtrOutput) ToSubscriptionStatusDetailsPausedSubscriptionPtrOutputWithContext(ctx context.Context) SubscriptionStatusDetailsPausedSubscriptionPtrOutput {
+	return o
+}
+
+func (o SubscriptionStatusDetailsPausedSubscriptionPtrOutput) Elem() SubscriptionStatusDetailsPausedSubscriptionOutput {
+	return o.ApplyT(func(v *SubscriptionStatusDetailsPausedSubscription) SubscriptionStatusDetailsPausedSubscription {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionStatusDetailsPausedSubscription
+		return ret
+	}).(SubscriptionStatusDetailsPausedSubscriptionOutput)
+}
+
+// The reason that the subscription was paused.
+func (o SubscriptionStatusDetailsPausedSubscriptionPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionStatusDetailsPausedSubscription) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionTransferData struct {
+	// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the destination account. By default, the entire amount is transferred to the destination.
+	AmountPercent *float64 `pulumi:"amountPercent"`
+	// The account where funds from the payment will be transferred to upon payment success.
+	Destination string `pulumi:"destination"`
+}
+
+// SubscriptionTransferDataInput is an input type that accepts SubscriptionTransferDataArgs and SubscriptionTransferDataOutput values.
+// You can construct a concrete instance of `SubscriptionTransferDataInput` via:
+//
+//	SubscriptionTransferDataArgs{...}
+type SubscriptionTransferDataInput interface {
+	pulumi.Input
+
+	ToSubscriptionTransferDataOutput() SubscriptionTransferDataOutput
+	ToSubscriptionTransferDataOutputWithContext(context.Context) SubscriptionTransferDataOutput
+}
+
+type SubscriptionTransferDataArgs struct {
+	// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the destination account. By default, the entire amount is transferred to the destination.
+	AmountPercent pulumi.Float64PtrInput `pulumi:"amountPercent"`
+	// The account where funds from the payment will be transferred to upon payment success.
+	Destination pulumi.StringInput `pulumi:"destination"`
+}
+
+func (SubscriptionTransferDataArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionTransferData)(nil)).Elem()
+}
+
+func (i SubscriptionTransferDataArgs) ToSubscriptionTransferDataOutput() SubscriptionTransferDataOutput {
+	return i.ToSubscriptionTransferDataOutputWithContext(context.Background())
+}
+
+func (i SubscriptionTransferDataArgs) ToSubscriptionTransferDataOutputWithContext(ctx context.Context) SubscriptionTransferDataOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionTransferDataOutput)
+}
+
+func (i SubscriptionTransferDataArgs) ToSubscriptionTransferDataPtrOutput() SubscriptionTransferDataPtrOutput {
+	return i.ToSubscriptionTransferDataPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionTransferDataArgs) ToSubscriptionTransferDataPtrOutputWithContext(ctx context.Context) SubscriptionTransferDataPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionTransferDataOutput).ToSubscriptionTransferDataPtrOutputWithContext(ctx)
+}
+
+// SubscriptionTransferDataPtrInput is an input type that accepts SubscriptionTransferDataArgs, SubscriptionTransferDataPtr and SubscriptionTransferDataPtrOutput values.
+// You can construct a concrete instance of `SubscriptionTransferDataPtrInput` via:
+//
+//	        SubscriptionTransferDataArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionTransferDataPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionTransferDataPtrOutput() SubscriptionTransferDataPtrOutput
+	ToSubscriptionTransferDataPtrOutputWithContext(context.Context) SubscriptionTransferDataPtrOutput
+}
+
+type subscriptionTransferDataPtrType SubscriptionTransferDataArgs
+
+func SubscriptionTransferDataPtr(v *SubscriptionTransferDataArgs) SubscriptionTransferDataPtrInput {
+	return (*subscriptionTransferDataPtrType)(v)
+}
+
+func (*subscriptionTransferDataPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionTransferData)(nil)).Elem()
+}
+
+func (i *subscriptionTransferDataPtrType) ToSubscriptionTransferDataPtrOutput() SubscriptionTransferDataPtrOutput {
+	return i.ToSubscriptionTransferDataPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionTransferDataPtrType) ToSubscriptionTransferDataPtrOutputWithContext(ctx context.Context) SubscriptionTransferDataPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionTransferDataPtrOutput)
+}
+
+type SubscriptionTransferDataOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionTransferDataOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionTransferData)(nil)).Elem()
+}
+
+func (o SubscriptionTransferDataOutput) ToSubscriptionTransferDataOutput() SubscriptionTransferDataOutput {
+	return o
+}
+
+func (o SubscriptionTransferDataOutput) ToSubscriptionTransferDataOutputWithContext(ctx context.Context) SubscriptionTransferDataOutput {
+	return o
+}
+
+func (o SubscriptionTransferDataOutput) ToSubscriptionTransferDataPtrOutput() SubscriptionTransferDataPtrOutput {
+	return o.ToSubscriptionTransferDataPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionTransferDataOutput) ToSubscriptionTransferDataPtrOutputWithContext(ctx context.Context) SubscriptionTransferDataPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionTransferData) *SubscriptionTransferData {
+		return &v
+	}).(SubscriptionTransferDataPtrOutput)
+}
+
+// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the destination account. By default, the entire amount is transferred to the destination.
+func (o SubscriptionTransferDataOutput) AmountPercent() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v SubscriptionTransferData) *float64 { return v.AmountPercent }).(pulumi.Float64PtrOutput)
+}
+
+// The account where funds from the payment will be transferred to upon payment success.
+func (o SubscriptionTransferDataOutput) Destination() pulumi.StringOutput {
+	return o.ApplyT(func(v SubscriptionTransferData) string { return v.Destination }).(pulumi.StringOutput)
+}
+
+type SubscriptionTransferDataPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionTransferDataPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionTransferData)(nil)).Elem()
+}
+
+func (o SubscriptionTransferDataPtrOutput) ToSubscriptionTransferDataPtrOutput() SubscriptionTransferDataPtrOutput {
+	return o
+}
+
+func (o SubscriptionTransferDataPtrOutput) ToSubscriptionTransferDataPtrOutputWithContext(ctx context.Context) SubscriptionTransferDataPtrOutput {
+	return o
+}
+
+func (o SubscriptionTransferDataPtrOutput) Elem() SubscriptionTransferDataOutput {
+	return o.ApplyT(func(v *SubscriptionTransferData) SubscriptionTransferData {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionTransferData
+		return ret
+	}).(SubscriptionTransferDataOutput)
+}
+
+// A non-negative decimal between 0 and 100, with at most two decimal places. This represents the percentage of the subscription invoice total that will be transferred to the destination account. By default, the entire amount is transferred to the destination.
+func (o SubscriptionTransferDataPtrOutput) AmountPercent() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *SubscriptionTransferData) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.AmountPercent
+	}).(pulumi.Float64PtrOutput)
+}
+
+// The account where funds from the payment will be transferred to upon payment success.
+func (o SubscriptionTransferDataPtrOutput) Destination() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionTransferData) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Destination
+	}).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionTrialSettings struct {
+	// Defines how a subscription behaves when a trial ends.
+	EndBehavior SubscriptionTrialSettingsEndBehavior `pulumi:"endBehavior"`
+}
+
+// SubscriptionTrialSettingsInput is an input type that accepts SubscriptionTrialSettingsArgs and SubscriptionTrialSettingsOutput values.
+// You can construct a concrete instance of `SubscriptionTrialSettingsInput` via:
+//
+//	SubscriptionTrialSettingsArgs{...}
+type SubscriptionTrialSettingsInput interface {
+	pulumi.Input
+
+	ToSubscriptionTrialSettingsOutput() SubscriptionTrialSettingsOutput
+	ToSubscriptionTrialSettingsOutputWithContext(context.Context) SubscriptionTrialSettingsOutput
+}
+
+type SubscriptionTrialSettingsArgs struct {
+	// Defines how a subscription behaves when a trial ends.
+	EndBehavior SubscriptionTrialSettingsEndBehaviorInput `pulumi:"endBehavior"`
+}
+
+func (SubscriptionTrialSettingsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionTrialSettings)(nil)).Elem()
+}
+
+func (i SubscriptionTrialSettingsArgs) ToSubscriptionTrialSettingsOutput() SubscriptionTrialSettingsOutput {
+	return i.ToSubscriptionTrialSettingsOutputWithContext(context.Background())
+}
+
+func (i SubscriptionTrialSettingsArgs) ToSubscriptionTrialSettingsOutputWithContext(ctx context.Context) SubscriptionTrialSettingsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionTrialSettingsOutput)
+}
+
+func (i SubscriptionTrialSettingsArgs) ToSubscriptionTrialSettingsPtrOutput() SubscriptionTrialSettingsPtrOutput {
+	return i.ToSubscriptionTrialSettingsPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionTrialSettingsArgs) ToSubscriptionTrialSettingsPtrOutputWithContext(ctx context.Context) SubscriptionTrialSettingsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionTrialSettingsOutput).ToSubscriptionTrialSettingsPtrOutputWithContext(ctx)
+}
+
+// SubscriptionTrialSettingsPtrInput is an input type that accepts SubscriptionTrialSettingsArgs, SubscriptionTrialSettingsPtr and SubscriptionTrialSettingsPtrOutput values.
+// You can construct a concrete instance of `SubscriptionTrialSettingsPtrInput` via:
+//
+//	        SubscriptionTrialSettingsArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionTrialSettingsPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionTrialSettingsPtrOutput() SubscriptionTrialSettingsPtrOutput
+	ToSubscriptionTrialSettingsPtrOutputWithContext(context.Context) SubscriptionTrialSettingsPtrOutput
+}
+
+type subscriptionTrialSettingsPtrType SubscriptionTrialSettingsArgs
+
+func SubscriptionTrialSettingsPtr(v *SubscriptionTrialSettingsArgs) SubscriptionTrialSettingsPtrInput {
+	return (*subscriptionTrialSettingsPtrType)(v)
+}
+
+func (*subscriptionTrialSettingsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionTrialSettings)(nil)).Elem()
+}
+
+func (i *subscriptionTrialSettingsPtrType) ToSubscriptionTrialSettingsPtrOutput() SubscriptionTrialSettingsPtrOutput {
+	return i.ToSubscriptionTrialSettingsPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionTrialSettingsPtrType) ToSubscriptionTrialSettingsPtrOutputWithContext(ctx context.Context) SubscriptionTrialSettingsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionTrialSettingsPtrOutput)
+}
+
+type SubscriptionTrialSettingsOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionTrialSettingsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionTrialSettings)(nil)).Elem()
+}
+
+func (o SubscriptionTrialSettingsOutput) ToSubscriptionTrialSettingsOutput() SubscriptionTrialSettingsOutput {
+	return o
+}
+
+func (o SubscriptionTrialSettingsOutput) ToSubscriptionTrialSettingsOutputWithContext(ctx context.Context) SubscriptionTrialSettingsOutput {
+	return o
+}
+
+func (o SubscriptionTrialSettingsOutput) ToSubscriptionTrialSettingsPtrOutput() SubscriptionTrialSettingsPtrOutput {
+	return o.ToSubscriptionTrialSettingsPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionTrialSettingsOutput) ToSubscriptionTrialSettingsPtrOutputWithContext(ctx context.Context) SubscriptionTrialSettingsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionTrialSettings) *SubscriptionTrialSettings {
+		return &v
+	}).(SubscriptionTrialSettingsPtrOutput)
+}
+
+// Defines how a subscription behaves when a trial ends.
+func (o SubscriptionTrialSettingsOutput) EndBehavior() SubscriptionTrialSettingsEndBehaviorOutput {
+	return o.ApplyT(func(v SubscriptionTrialSettings) SubscriptionTrialSettingsEndBehavior { return v.EndBehavior }).(SubscriptionTrialSettingsEndBehaviorOutput)
+}
+
+type SubscriptionTrialSettingsPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionTrialSettingsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionTrialSettings)(nil)).Elem()
+}
+
+func (o SubscriptionTrialSettingsPtrOutput) ToSubscriptionTrialSettingsPtrOutput() SubscriptionTrialSettingsPtrOutput {
+	return o
+}
+
+func (o SubscriptionTrialSettingsPtrOutput) ToSubscriptionTrialSettingsPtrOutputWithContext(ctx context.Context) SubscriptionTrialSettingsPtrOutput {
+	return o
+}
+
+func (o SubscriptionTrialSettingsPtrOutput) Elem() SubscriptionTrialSettingsOutput {
+	return o.ApplyT(func(v *SubscriptionTrialSettings) SubscriptionTrialSettings {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionTrialSettings
+		return ret
+	}).(SubscriptionTrialSettingsOutput)
+}
+
+// Defines how a subscription behaves when a trial ends.
+func (o SubscriptionTrialSettingsPtrOutput) EndBehavior() SubscriptionTrialSettingsEndBehaviorPtrOutput {
+	return o.ApplyT(func(v *SubscriptionTrialSettings) *SubscriptionTrialSettingsEndBehavior {
+		if v == nil {
+			return nil
+		}
+		return &v.EndBehavior
+	}).(SubscriptionTrialSettingsEndBehaviorPtrOutput)
+}
+
+type SubscriptionTrialSettingsEndBehavior struct {
+	// Indicates how the subscription's billing cycle anchor is reset when a trial ends. If not set, the default is <span pulumi-lang-nodejs="`now`" pulumi-lang-dotnet="`Now`" pulumi-lang-go="`now`" pulumi-lang-python="`now`" pulumi-lang-yaml="`now`" pulumi-lang-java="`now`" pulumi-lang-hcl="`now`">`now`</span>.
+	BillingCycleAnchor *string `pulumi:"billingCycleAnchor"`
+	// Indicates how the subscription should change when the trial ends if the user did not provide a payment method.
+	MissingPaymentMethod *string `pulumi:"missingPaymentMethod"`
+}
+
+// SubscriptionTrialSettingsEndBehaviorInput is an input type that accepts SubscriptionTrialSettingsEndBehaviorArgs and SubscriptionTrialSettingsEndBehaviorOutput values.
+// You can construct a concrete instance of `SubscriptionTrialSettingsEndBehaviorInput` via:
+//
+//	SubscriptionTrialSettingsEndBehaviorArgs{...}
+type SubscriptionTrialSettingsEndBehaviorInput interface {
+	pulumi.Input
+
+	ToSubscriptionTrialSettingsEndBehaviorOutput() SubscriptionTrialSettingsEndBehaviorOutput
+	ToSubscriptionTrialSettingsEndBehaviorOutputWithContext(context.Context) SubscriptionTrialSettingsEndBehaviorOutput
+}
+
+type SubscriptionTrialSettingsEndBehaviorArgs struct {
+	// Indicates how the subscription's billing cycle anchor is reset when a trial ends. If not set, the default is <span pulumi-lang-nodejs="`now`" pulumi-lang-dotnet="`Now`" pulumi-lang-go="`now`" pulumi-lang-python="`now`" pulumi-lang-yaml="`now`" pulumi-lang-java="`now`" pulumi-lang-hcl="`now`">`now`</span>.
+	BillingCycleAnchor pulumi.StringPtrInput `pulumi:"billingCycleAnchor"`
+	// Indicates how the subscription should change when the trial ends if the user did not provide a payment method.
+	MissingPaymentMethod pulumi.StringPtrInput `pulumi:"missingPaymentMethod"`
+}
+
+func (SubscriptionTrialSettingsEndBehaviorArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionTrialSettingsEndBehavior)(nil)).Elem()
+}
+
+func (i SubscriptionTrialSettingsEndBehaviorArgs) ToSubscriptionTrialSettingsEndBehaviorOutput() SubscriptionTrialSettingsEndBehaviorOutput {
+	return i.ToSubscriptionTrialSettingsEndBehaviorOutputWithContext(context.Background())
+}
+
+func (i SubscriptionTrialSettingsEndBehaviorArgs) ToSubscriptionTrialSettingsEndBehaviorOutputWithContext(ctx context.Context) SubscriptionTrialSettingsEndBehaviorOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionTrialSettingsEndBehaviorOutput)
+}
+
+func (i SubscriptionTrialSettingsEndBehaviorArgs) ToSubscriptionTrialSettingsEndBehaviorPtrOutput() SubscriptionTrialSettingsEndBehaviorPtrOutput {
+	return i.ToSubscriptionTrialSettingsEndBehaviorPtrOutputWithContext(context.Background())
+}
+
+func (i SubscriptionTrialSettingsEndBehaviorArgs) ToSubscriptionTrialSettingsEndBehaviorPtrOutputWithContext(ctx context.Context) SubscriptionTrialSettingsEndBehaviorPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionTrialSettingsEndBehaviorOutput).ToSubscriptionTrialSettingsEndBehaviorPtrOutputWithContext(ctx)
+}
+
+// SubscriptionTrialSettingsEndBehaviorPtrInput is an input type that accepts SubscriptionTrialSettingsEndBehaviorArgs, SubscriptionTrialSettingsEndBehaviorPtr and SubscriptionTrialSettingsEndBehaviorPtrOutput values.
+// You can construct a concrete instance of `SubscriptionTrialSettingsEndBehaviorPtrInput` via:
+//
+//	        SubscriptionTrialSettingsEndBehaviorArgs{...}
+//
+//	or:
+//
+//	        nil
+type SubscriptionTrialSettingsEndBehaviorPtrInput interface {
+	pulumi.Input
+
+	ToSubscriptionTrialSettingsEndBehaviorPtrOutput() SubscriptionTrialSettingsEndBehaviorPtrOutput
+	ToSubscriptionTrialSettingsEndBehaviorPtrOutputWithContext(context.Context) SubscriptionTrialSettingsEndBehaviorPtrOutput
+}
+
+type subscriptionTrialSettingsEndBehaviorPtrType SubscriptionTrialSettingsEndBehaviorArgs
+
+func SubscriptionTrialSettingsEndBehaviorPtr(v *SubscriptionTrialSettingsEndBehaviorArgs) SubscriptionTrialSettingsEndBehaviorPtrInput {
+	return (*subscriptionTrialSettingsEndBehaviorPtrType)(v)
+}
+
+func (*subscriptionTrialSettingsEndBehaviorPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionTrialSettingsEndBehavior)(nil)).Elem()
+}
+
+func (i *subscriptionTrialSettingsEndBehaviorPtrType) ToSubscriptionTrialSettingsEndBehaviorPtrOutput() SubscriptionTrialSettingsEndBehaviorPtrOutput {
+	return i.ToSubscriptionTrialSettingsEndBehaviorPtrOutputWithContext(context.Background())
+}
+
+func (i *subscriptionTrialSettingsEndBehaviorPtrType) ToSubscriptionTrialSettingsEndBehaviorPtrOutputWithContext(ctx context.Context) SubscriptionTrialSettingsEndBehaviorPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(SubscriptionTrialSettingsEndBehaviorPtrOutput)
+}
+
+type SubscriptionTrialSettingsEndBehaviorOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionTrialSettingsEndBehaviorOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*SubscriptionTrialSettingsEndBehavior)(nil)).Elem()
+}
+
+func (o SubscriptionTrialSettingsEndBehaviorOutput) ToSubscriptionTrialSettingsEndBehaviorOutput() SubscriptionTrialSettingsEndBehaviorOutput {
+	return o
+}
+
+func (o SubscriptionTrialSettingsEndBehaviorOutput) ToSubscriptionTrialSettingsEndBehaviorOutputWithContext(ctx context.Context) SubscriptionTrialSettingsEndBehaviorOutput {
+	return o
+}
+
+func (o SubscriptionTrialSettingsEndBehaviorOutput) ToSubscriptionTrialSettingsEndBehaviorPtrOutput() SubscriptionTrialSettingsEndBehaviorPtrOutput {
+	return o.ToSubscriptionTrialSettingsEndBehaviorPtrOutputWithContext(context.Background())
+}
+
+func (o SubscriptionTrialSettingsEndBehaviorOutput) ToSubscriptionTrialSettingsEndBehaviorPtrOutputWithContext(ctx context.Context) SubscriptionTrialSettingsEndBehaviorPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v SubscriptionTrialSettingsEndBehavior) *SubscriptionTrialSettingsEndBehavior {
+		return &v
+	}).(SubscriptionTrialSettingsEndBehaviorPtrOutput)
+}
+
+// Indicates how the subscription's billing cycle anchor is reset when a trial ends. If not set, the default is <span pulumi-lang-nodejs="`now`" pulumi-lang-dotnet="`Now`" pulumi-lang-go="`now`" pulumi-lang-python="`now`" pulumi-lang-yaml="`now`" pulumi-lang-java="`now`" pulumi-lang-hcl="`now`">`now`</span>.
+func (o SubscriptionTrialSettingsEndBehaviorOutput) BillingCycleAnchor() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionTrialSettingsEndBehavior) *string { return v.BillingCycleAnchor }).(pulumi.StringPtrOutput)
+}
+
+// Indicates how the subscription should change when the trial ends if the user did not provide a payment method.
+func (o SubscriptionTrialSettingsEndBehaviorOutput) MissingPaymentMethod() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v SubscriptionTrialSettingsEndBehavior) *string { return v.MissingPaymentMethod }).(pulumi.StringPtrOutput)
+}
+
+type SubscriptionTrialSettingsEndBehaviorPtrOutput struct{ *pulumi.OutputState }
+
+func (SubscriptionTrialSettingsEndBehaviorPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**SubscriptionTrialSettingsEndBehavior)(nil)).Elem()
+}
+
+func (o SubscriptionTrialSettingsEndBehaviorPtrOutput) ToSubscriptionTrialSettingsEndBehaviorPtrOutput() SubscriptionTrialSettingsEndBehaviorPtrOutput {
+	return o
+}
+
+func (o SubscriptionTrialSettingsEndBehaviorPtrOutput) ToSubscriptionTrialSettingsEndBehaviorPtrOutputWithContext(ctx context.Context) SubscriptionTrialSettingsEndBehaviorPtrOutput {
+	return o
+}
+
+func (o SubscriptionTrialSettingsEndBehaviorPtrOutput) Elem() SubscriptionTrialSettingsEndBehaviorOutput {
+	return o.ApplyT(func(v *SubscriptionTrialSettingsEndBehavior) SubscriptionTrialSettingsEndBehavior {
+		if v != nil {
+			return *v
+		}
+		var ret SubscriptionTrialSettingsEndBehavior
+		return ret
+	}).(SubscriptionTrialSettingsEndBehaviorOutput)
+}
+
+// Indicates how the subscription's billing cycle anchor is reset when a trial ends. If not set, the default is <span pulumi-lang-nodejs="`now`" pulumi-lang-dotnet="`Now`" pulumi-lang-go="`now`" pulumi-lang-python="`now`" pulumi-lang-yaml="`now`" pulumi-lang-java="`now`" pulumi-lang-hcl="`now`">`now`</span>.
+func (o SubscriptionTrialSettingsEndBehaviorPtrOutput) BillingCycleAnchor() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionTrialSettingsEndBehavior) *string {
+		if v == nil {
+			return nil
+		}
+		return v.BillingCycleAnchor
+	}).(pulumi.StringPtrOutput)
+}
+
+// Indicates how the subscription should change when the trial ends if the user did not provide a payment method.
+func (o SubscriptionTrialSettingsEndBehaviorPtrOutput) MissingPaymentMethod() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *SubscriptionTrialSettingsEndBehavior) *string {
+		if v == nil {
+			return nil
+		}
+		return v.MissingPaymentMethod
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxIdOwner struct {
+	// The account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+	Account *string `pulumi:"account"`
+	// The Connect Application being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`application`" pulumi-lang-dotnet="`Application`" pulumi-lang-go="`application`" pulumi-lang-python="`application`" pulumi-lang-yaml="`application`" pulumi-lang-java="`application`" pulumi-lang-hcl="`application`">`application`</span>.
+	Application *string `pulumi:"application"`
+	// The customer being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`customer`" pulumi-lang-dotnet="`Customer`" pulumi-lang-go="`customer`" pulumi-lang-python="`customer`" pulumi-lang-yaml="`customer`" pulumi-lang-java="`customer`" pulumi-lang-hcl="`customer`">`customer`</span>.
+	Customer *string `pulumi:"customer"`
+	// The Account representing the customer being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`customer`" pulumi-lang-dotnet="`Customer`" pulumi-lang-go="`customer`" pulumi-lang-python="`customer`" pulumi-lang-yaml="`customer`" pulumi-lang-java="`customer`" pulumi-lang-hcl="`customer`">`customer`</span>.
+	CustomerAccount *string `pulumi:"customerAccount"`
+	// Type of owner referenced.
+	Type *string `pulumi:"type"`
+}
+
+// TaxIdOwnerInput is an input type that accepts TaxIdOwnerArgs and TaxIdOwnerOutput values.
+// You can construct a concrete instance of `TaxIdOwnerInput` via:
+//
+//	TaxIdOwnerArgs{...}
+type TaxIdOwnerInput interface {
+	pulumi.Input
+
+	ToTaxIdOwnerOutput() TaxIdOwnerOutput
+	ToTaxIdOwnerOutputWithContext(context.Context) TaxIdOwnerOutput
+}
+
+type TaxIdOwnerArgs struct {
+	// The account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+	Account pulumi.StringPtrInput `pulumi:"account"`
+	// The Connect Application being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`application`" pulumi-lang-dotnet="`Application`" pulumi-lang-go="`application`" pulumi-lang-python="`application`" pulumi-lang-yaml="`application`" pulumi-lang-java="`application`" pulumi-lang-hcl="`application`">`application`</span>.
+	Application pulumi.StringPtrInput `pulumi:"application"`
+	// The customer being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`customer`" pulumi-lang-dotnet="`Customer`" pulumi-lang-go="`customer`" pulumi-lang-python="`customer`" pulumi-lang-yaml="`customer`" pulumi-lang-java="`customer`" pulumi-lang-hcl="`customer`">`customer`</span>.
+	Customer pulumi.StringPtrInput `pulumi:"customer"`
+	// The Account representing the customer being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`customer`" pulumi-lang-dotnet="`Customer`" pulumi-lang-go="`customer`" pulumi-lang-python="`customer`" pulumi-lang-yaml="`customer`" pulumi-lang-java="`customer`" pulumi-lang-hcl="`customer`">`customer`</span>.
+	CustomerAccount pulumi.StringPtrInput `pulumi:"customerAccount"`
+	// Type of owner referenced.
+	Type pulumi.StringPtrInput `pulumi:"type"`
+}
+
+func (TaxIdOwnerArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxIdOwner)(nil)).Elem()
+}
+
+func (i TaxIdOwnerArgs) ToTaxIdOwnerOutput() TaxIdOwnerOutput {
+	return i.ToTaxIdOwnerOutputWithContext(context.Background())
+}
+
+func (i TaxIdOwnerArgs) ToTaxIdOwnerOutputWithContext(ctx context.Context) TaxIdOwnerOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxIdOwnerOutput)
+}
+
+func (i TaxIdOwnerArgs) ToTaxIdOwnerPtrOutput() TaxIdOwnerPtrOutput {
+	return i.ToTaxIdOwnerPtrOutputWithContext(context.Background())
+}
+
+func (i TaxIdOwnerArgs) ToTaxIdOwnerPtrOutputWithContext(ctx context.Context) TaxIdOwnerPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxIdOwnerOutput).ToTaxIdOwnerPtrOutputWithContext(ctx)
+}
+
+// TaxIdOwnerPtrInput is an input type that accepts TaxIdOwnerArgs, TaxIdOwnerPtr and TaxIdOwnerPtrOutput values.
+// You can construct a concrete instance of `TaxIdOwnerPtrInput` via:
+//
+//	        TaxIdOwnerArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxIdOwnerPtrInput interface {
+	pulumi.Input
+
+	ToTaxIdOwnerPtrOutput() TaxIdOwnerPtrOutput
+	ToTaxIdOwnerPtrOutputWithContext(context.Context) TaxIdOwnerPtrOutput
+}
+
+type taxIdOwnerPtrType TaxIdOwnerArgs
+
+func TaxIdOwnerPtr(v *TaxIdOwnerArgs) TaxIdOwnerPtrInput {
+	return (*taxIdOwnerPtrType)(v)
+}
+
+func (*taxIdOwnerPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxIdOwner)(nil)).Elem()
+}
+
+func (i *taxIdOwnerPtrType) ToTaxIdOwnerPtrOutput() TaxIdOwnerPtrOutput {
+	return i.ToTaxIdOwnerPtrOutputWithContext(context.Background())
+}
+
+func (i *taxIdOwnerPtrType) ToTaxIdOwnerPtrOutputWithContext(ctx context.Context) TaxIdOwnerPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxIdOwnerPtrOutput)
+}
+
+type TaxIdOwnerOutput struct{ *pulumi.OutputState }
+
+func (TaxIdOwnerOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxIdOwner)(nil)).Elem()
+}
+
+func (o TaxIdOwnerOutput) ToTaxIdOwnerOutput() TaxIdOwnerOutput {
+	return o
+}
+
+func (o TaxIdOwnerOutput) ToTaxIdOwnerOutputWithContext(ctx context.Context) TaxIdOwnerOutput {
+	return o
+}
+
+func (o TaxIdOwnerOutput) ToTaxIdOwnerPtrOutput() TaxIdOwnerPtrOutput {
+	return o.ToTaxIdOwnerPtrOutputWithContext(context.Background())
+}
+
+func (o TaxIdOwnerOutput) ToTaxIdOwnerPtrOutputWithContext(ctx context.Context) TaxIdOwnerPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxIdOwner) *TaxIdOwner {
+		return &v
+	}).(TaxIdOwnerPtrOutput)
+}
+
+// The account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+func (o TaxIdOwnerOutput) Account() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxIdOwner) *string { return v.Account }).(pulumi.StringPtrOutput)
+}
+
+// The Connect Application being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`application`" pulumi-lang-dotnet="`Application`" pulumi-lang-go="`application`" pulumi-lang-python="`application`" pulumi-lang-yaml="`application`" pulumi-lang-java="`application`" pulumi-lang-hcl="`application`">`application`</span>.
+func (o TaxIdOwnerOutput) Application() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxIdOwner) *string { return v.Application }).(pulumi.StringPtrOutput)
+}
+
+// The customer being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`customer`" pulumi-lang-dotnet="`Customer`" pulumi-lang-go="`customer`" pulumi-lang-python="`customer`" pulumi-lang-yaml="`customer`" pulumi-lang-java="`customer`" pulumi-lang-hcl="`customer`">`customer`</span>.
+func (o TaxIdOwnerOutput) Customer() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxIdOwner) *string { return v.Customer }).(pulumi.StringPtrOutput)
+}
+
+// The Account representing the customer being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`customer`" pulumi-lang-dotnet="`Customer`" pulumi-lang-go="`customer`" pulumi-lang-python="`customer`" pulumi-lang-yaml="`customer`" pulumi-lang-java="`customer`" pulumi-lang-hcl="`customer`">`customer`</span>.
+func (o TaxIdOwnerOutput) CustomerAccount() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxIdOwner) *string { return v.CustomerAccount }).(pulumi.StringPtrOutput)
+}
+
+// Type of owner referenced.
+func (o TaxIdOwnerOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxIdOwner) *string { return v.Type }).(pulumi.StringPtrOutput)
+}
+
+type TaxIdOwnerPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxIdOwnerPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxIdOwner)(nil)).Elem()
+}
+
+func (o TaxIdOwnerPtrOutput) ToTaxIdOwnerPtrOutput() TaxIdOwnerPtrOutput {
+	return o
+}
+
+func (o TaxIdOwnerPtrOutput) ToTaxIdOwnerPtrOutputWithContext(ctx context.Context) TaxIdOwnerPtrOutput {
+	return o
+}
+
+func (o TaxIdOwnerPtrOutput) Elem() TaxIdOwnerOutput {
+	return o.ApplyT(func(v *TaxIdOwner) TaxIdOwner {
+		if v != nil {
+			return *v
+		}
+		var ret TaxIdOwner
+		return ret
+	}).(TaxIdOwnerOutput)
+}
+
+// The account being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`account`" pulumi-lang-dotnet="`Account`" pulumi-lang-go="`account`" pulumi-lang-python="`account`" pulumi-lang-yaml="`account`" pulumi-lang-java="`account`" pulumi-lang-hcl="`account`">`account`</span>.
+func (o TaxIdOwnerPtrOutput) Account() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxIdOwner) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Account
+	}).(pulumi.StringPtrOutput)
+}
+
+// The Connect Application being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`application`" pulumi-lang-dotnet="`Application`" pulumi-lang-go="`application`" pulumi-lang-python="`application`" pulumi-lang-yaml="`application`" pulumi-lang-java="`application`" pulumi-lang-hcl="`application`">`application`</span>.
+func (o TaxIdOwnerPtrOutput) Application() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxIdOwner) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Application
+	}).(pulumi.StringPtrOutput)
+}
+
+// The customer being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`customer`" pulumi-lang-dotnet="`Customer`" pulumi-lang-go="`customer`" pulumi-lang-python="`customer`" pulumi-lang-yaml="`customer`" pulumi-lang-java="`customer`" pulumi-lang-hcl="`customer`">`customer`</span>.
+func (o TaxIdOwnerPtrOutput) Customer() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxIdOwner) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Customer
+	}).(pulumi.StringPtrOutput)
+}
+
+// The Account representing the customer being referenced when <span pulumi-lang-nodejs="`type`" pulumi-lang-dotnet="`Type`" pulumi-lang-go="`type`" pulumi-lang-python="`type`" pulumi-lang-yaml="`type`" pulumi-lang-java="`type`" pulumi-lang-hcl="`type`">`type`</span> is <span pulumi-lang-nodejs="`customer`" pulumi-lang-dotnet="`Customer`" pulumi-lang-go="`customer`" pulumi-lang-python="`customer`" pulumi-lang-yaml="`customer`" pulumi-lang-java="`customer`" pulumi-lang-hcl="`customer`">`customer`</span>.
+func (o TaxIdOwnerPtrOutput) CustomerAccount() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxIdOwner) *string {
+		if v == nil {
+			return nil
+		}
+		return v.CustomerAccount
+	}).(pulumi.StringPtrOutput)
+}
+
+// Type of owner referenced.
+func (o TaxIdOwnerPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxIdOwner) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxIdVerification struct {
+	// Verification status, one of <span pulumi-lang-nodejs="`pending`" pulumi-lang-dotnet="`Pending`" pulumi-lang-go="`pending`" pulumi-lang-python="`pending`" pulumi-lang-yaml="`pending`" pulumi-lang-java="`pending`" pulumi-lang-hcl="`pending`">`pending`</span>, <span pulumi-lang-nodejs="`verified`" pulumi-lang-dotnet="`Verified`" pulumi-lang-go="`verified`" pulumi-lang-python="`verified`" pulumi-lang-yaml="`verified`" pulumi-lang-java="`verified`" pulumi-lang-hcl="`verified`">`verified`</span>, <span pulumi-lang-nodejs="`unverified`" pulumi-lang-dotnet="`Unverified`" pulumi-lang-go="`unverified`" pulumi-lang-python="`unverified`" pulumi-lang-yaml="`unverified`" pulumi-lang-java="`unverified`" pulumi-lang-hcl="`unverified`">`unverified`</span>, or <span pulumi-lang-nodejs="`unavailable`" pulumi-lang-dotnet="`Unavailable`" pulumi-lang-go="`unavailable`" pulumi-lang-python="`unavailable`" pulumi-lang-yaml="`unavailable`" pulumi-lang-java="`unavailable`" pulumi-lang-hcl="`unavailable`">`unavailable`</span>.
+	Status *string `pulumi:"status"`
+	// Verified address.
+	VerifiedAddress *string `pulumi:"verifiedAddress"`
+	// Verified name.
+	VerifiedName *string `pulumi:"verifiedName"`
+}
+
+// TaxIdVerificationInput is an input type that accepts TaxIdVerificationArgs and TaxIdVerificationOutput values.
+// You can construct a concrete instance of `TaxIdVerificationInput` via:
+//
+//	TaxIdVerificationArgs{...}
+type TaxIdVerificationInput interface {
+	pulumi.Input
+
+	ToTaxIdVerificationOutput() TaxIdVerificationOutput
+	ToTaxIdVerificationOutputWithContext(context.Context) TaxIdVerificationOutput
+}
+
+type TaxIdVerificationArgs struct {
+	// Verification status, one of <span pulumi-lang-nodejs="`pending`" pulumi-lang-dotnet="`Pending`" pulumi-lang-go="`pending`" pulumi-lang-python="`pending`" pulumi-lang-yaml="`pending`" pulumi-lang-java="`pending`" pulumi-lang-hcl="`pending`">`pending`</span>, <span pulumi-lang-nodejs="`verified`" pulumi-lang-dotnet="`Verified`" pulumi-lang-go="`verified`" pulumi-lang-python="`verified`" pulumi-lang-yaml="`verified`" pulumi-lang-java="`verified`" pulumi-lang-hcl="`verified`">`verified`</span>, <span pulumi-lang-nodejs="`unverified`" pulumi-lang-dotnet="`Unverified`" pulumi-lang-go="`unverified`" pulumi-lang-python="`unverified`" pulumi-lang-yaml="`unverified`" pulumi-lang-java="`unverified`" pulumi-lang-hcl="`unverified`">`unverified`</span>, or <span pulumi-lang-nodejs="`unavailable`" pulumi-lang-dotnet="`Unavailable`" pulumi-lang-go="`unavailable`" pulumi-lang-python="`unavailable`" pulumi-lang-yaml="`unavailable`" pulumi-lang-java="`unavailable`" pulumi-lang-hcl="`unavailable`">`unavailable`</span>.
+	Status pulumi.StringPtrInput `pulumi:"status"`
+	// Verified address.
+	VerifiedAddress pulumi.StringPtrInput `pulumi:"verifiedAddress"`
+	// Verified name.
+	VerifiedName pulumi.StringPtrInput `pulumi:"verifiedName"`
+}
+
+func (TaxIdVerificationArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxIdVerification)(nil)).Elem()
+}
+
+func (i TaxIdVerificationArgs) ToTaxIdVerificationOutput() TaxIdVerificationOutput {
+	return i.ToTaxIdVerificationOutputWithContext(context.Background())
+}
+
+func (i TaxIdVerificationArgs) ToTaxIdVerificationOutputWithContext(ctx context.Context) TaxIdVerificationOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxIdVerificationOutput)
+}
+
+func (i TaxIdVerificationArgs) ToTaxIdVerificationPtrOutput() TaxIdVerificationPtrOutput {
+	return i.ToTaxIdVerificationPtrOutputWithContext(context.Background())
+}
+
+func (i TaxIdVerificationArgs) ToTaxIdVerificationPtrOutputWithContext(ctx context.Context) TaxIdVerificationPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxIdVerificationOutput).ToTaxIdVerificationPtrOutputWithContext(ctx)
+}
+
+// TaxIdVerificationPtrInput is an input type that accepts TaxIdVerificationArgs, TaxIdVerificationPtr and TaxIdVerificationPtrOutput values.
+// You can construct a concrete instance of `TaxIdVerificationPtrInput` via:
+//
+//	        TaxIdVerificationArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxIdVerificationPtrInput interface {
+	pulumi.Input
+
+	ToTaxIdVerificationPtrOutput() TaxIdVerificationPtrOutput
+	ToTaxIdVerificationPtrOutputWithContext(context.Context) TaxIdVerificationPtrOutput
+}
+
+type taxIdVerificationPtrType TaxIdVerificationArgs
+
+func TaxIdVerificationPtr(v *TaxIdVerificationArgs) TaxIdVerificationPtrInput {
+	return (*taxIdVerificationPtrType)(v)
+}
+
+func (*taxIdVerificationPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxIdVerification)(nil)).Elem()
+}
+
+func (i *taxIdVerificationPtrType) ToTaxIdVerificationPtrOutput() TaxIdVerificationPtrOutput {
+	return i.ToTaxIdVerificationPtrOutputWithContext(context.Background())
+}
+
+func (i *taxIdVerificationPtrType) ToTaxIdVerificationPtrOutputWithContext(ctx context.Context) TaxIdVerificationPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxIdVerificationPtrOutput)
+}
+
+type TaxIdVerificationOutput struct{ *pulumi.OutputState }
+
+func (TaxIdVerificationOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxIdVerification)(nil)).Elem()
+}
+
+func (o TaxIdVerificationOutput) ToTaxIdVerificationOutput() TaxIdVerificationOutput {
+	return o
+}
+
+func (o TaxIdVerificationOutput) ToTaxIdVerificationOutputWithContext(ctx context.Context) TaxIdVerificationOutput {
+	return o
+}
+
+func (o TaxIdVerificationOutput) ToTaxIdVerificationPtrOutput() TaxIdVerificationPtrOutput {
+	return o.ToTaxIdVerificationPtrOutputWithContext(context.Background())
+}
+
+func (o TaxIdVerificationOutput) ToTaxIdVerificationPtrOutputWithContext(ctx context.Context) TaxIdVerificationPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxIdVerification) *TaxIdVerification {
+		return &v
+	}).(TaxIdVerificationPtrOutput)
+}
+
+// Verification status, one of <span pulumi-lang-nodejs="`pending`" pulumi-lang-dotnet="`Pending`" pulumi-lang-go="`pending`" pulumi-lang-python="`pending`" pulumi-lang-yaml="`pending`" pulumi-lang-java="`pending`" pulumi-lang-hcl="`pending`">`pending`</span>, <span pulumi-lang-nodejs="`verified`" pulumi-lang-dotnet="`Verified`" pulumi-lang-go="`verified`" pulumi-lang-python="`verified`" pulumi-lang-yaml="`verified`" pulumi-lang-java="`verified`" pulumi-lang-hcl="`verified`">`verified`</span>, <span pulumi-lang-nodejs="`unverified`" pulumi-lang-dotnet="`Unverified`" pulumi-lang-go="`unverified`" pulumi-lang-python="`unverified`" pulumi-lang-yaml="`unverified`" pulumi-lang-java="`unverified`" pulumi-lang-hcl="`unverified`">`unverified`</span>, or <span pulumi-lang-nodejs="`unavailable`" pulumi-lang-dotnet="`Unavailable`" pulumi-lang-go="`unavailable`" pulumi-lang-python="`unavailable`" pulumi-lang-yaml="`unavailable`" pulumi-lang-java="`unavailable`" pulumi-lang-hcl="`unavailable`">`unavailable`</span>.
+func (o TaxIdVerificationOutput) Status() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxIdVerification) *string { return v.Status }).(pulumi.StringPtrOutput)
+}
+
+// Verified address.
+func (o TaxIdVerificationOutput) VerifiedAddress() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxIdVerification) *string { return v.VerifiedAddress }).(pulumi.StringPtrOutput)
+}
+
+// Verified name.
+func (o TaxIdVerificationOutput) VerifiedName() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxIdVerification) *string { return v.VerifiedName }).(pulumi.StringPtrOutput)
+}
+
+type TaxIdVerificationPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxIdVerificationPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxIdVerification)(nil)).Elem()
+}
+
+func (o TaxIdVerificationPtrOutput) ToTaxIdVerificationPtrOutput() TaxIdVerificationPtrOutput {
+	return o
+}
+
+func (o TaxIdVerificationPtrOutput) ToTaxIdVerificationPtrOutputWithContext(ctx context.Context) TaxIdVerificationPtrOutput {
+	return o
+}
+
+func (o TaxIdVerificationPtrOutput) Elem() TaxIdVerificationOutput {
+	return o.ApplyT(func(v *TaxIdVerification) TaxIdVerification {
+		if v != nil {
+			return *v
+		}
+		var ret TaxIdVerification
+		return ret
+	}).(TaxIdVerificationOutput)
+}
+
+// Verification status, one of <span pulumi-lang-nodejs="`pending`" pulumi-lang-dotnet="`Pending`" pulumi-lang-go="`pending`" pulumi-lang-python="`pending`" pulumi-lang-yaml="`pending`" pulumi-lang-java="`pending`" pulumi-lang-hcl="`pending`">`pending`</span>, <span pulumi-lang-nodejs="`verified`" pulumi-lang-dotnet="`Verified`" pulumi-lang-go="`verified`" pulumi-lang-python="`verified`" pulumi-lang-yaml="`verified`" pulumi-lang-java="`verified`" pulumi-lang-hcl="`verified`">`verified`</span>, <span pulumi-lang-nodejs="`unverified`" pulumi-lang-dotnet="`Unverified`" pulumi-lang-go="`unverified`" pulumi-lang-python="`unverified`" pulumi-lang-yaml="`unverified`" pulumi-lang-java="`unverified`" pulumi-lang-hcl="`unverified`">`unverified`</span>, or <span pulumi-lang-nodejs="`unavailable`" pulumi-lang-dotnet="`Unavailable`" pulumi-lang-go="`unavailable`" pulumi-lang-python="`unavailable`" pulumi-lang-yaml="`unavailable`" pulumi-lang-java="`unavailable`" pulumi-lang-hcl="`unavailable`">`unavailable`</span>.
+func (o TaxIdVerificationPtrOutput) Status() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxIdVerification) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Status
+	}).(pulumi.StringPtrOutput)
+}
+
+// Verified address.
+func (o TaxIdVerificationPtrOutput) VerifiedAddress() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxIdVerification) *string {
+		if v == nil {
+			return nil
+		}
+		return v.VerifiedAddress
+	}).(pulumi.StringPtrOutput)
+}
+
+// Verified name.
+func (o TaxIdVerificationPtrOutput) VerifiedName() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxIdVerification) *string {
+		if v == nil {
+			return nil
+		}
+		return v.VerifiedName
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxLocationAddress struct {
+	// City, district, suburb, town, or village.
+	City *string `pulumi:"city"`
+	// Two-letter country code ([ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)).
+	Country string `pulumi:"country"`
+	// Address line 1, such as the street, PO Box, or company name.
+	Line1 *string `pulumi:"line1"`
+	// Address line 2, such as the apartment, suite, unit, or building.
+	Line2 *string `pulumi:"line2"`
+	// ZIP or postal code.
+	PostalCode *string `pulumi:"postalCode"`
+	// State, county, province, or region ([ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2)).
+	State *string `pulumi:"state"`
+}
+
+// TaxLocationAddressInput is an input type that accepts TaxLocationAddressArgs and TaxLocationAddressOutput values.
+// You can construct a concrete instance of `TaxLocationAddressInput` via:
+//
+//	TaxLocationAddressArgs{...}
+type TaxLocationAddressInput interface {
+	pulumi.Input
+
+	ToTaxLocationAddressOutput() TaxLocationAddressOutput
+	ToTaxLocationAddressOutputWithContext(context.Context) TaxLocationAddressOutput
+}
+
+type TaxLocationAddressArgs struct {
+	// City, district, suburb, town, or village.
+	City pulumi.StringPtrInput `pulumi:"city"`
+	// Two-letter country code ([ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)).
+	Country pulumi.StringInput `pulumi:"country"`
+	// Address line 1, such as the street, PO Box, or company name.
+	Line1 pulumi.StringPtrInput `pulumi:"line1"`
+	// Address line 2, such as the apartment, suite, unit, or building.
+	Line2 pulumi.StringPtrInput `pulumi:"line2"`
+	// ZIP or postal code.
+	PostalCode pulumi.StringPtrInput `pulumi:"postalCode"`
+	// State, county, province, or region ([ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2)).
+	State pulumi.StringPtrInput `pulumi:"state"`
+}
+
+func (TaxLocationAddressArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxLocationAddress)(nil)).Elem()
+}
+
+func (i TaxLocationAddressArgs) ToTaxLocationAddressOutput() TaxLocationAddressOutput {
+	return i.ToTaxLocationAddressOutputWithContext(context.Background())
+}
+
+func (i TaxLocationAddressArgs) ToTaxLocationAddressOutputWithContext(ctx context.Context) TaxLocationAddressOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxLocationAddressOutput)
+}
+
+func (i TaxLocationAddressArgs) ToTaxLocationAddressPtrOutput() TaxLocationAddressPtrOutput {
+	return i.ToTaxLocationAddressPtrOutputWithContext(context.Background())
+}
+
+func (i TaxLocationAddressArgs) ToTaxLocationAddressPtrOutputWithContext(ctx context.Context) TaxLocationAddressPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxLocationAddressOutput).ToTaxLocationAddressPtrOutputWithContext(ctx)
+}
+
+// TaxLocationAddressPtrInput is an input type that accepts TaxLocationAddressArgs, TaxLocationAddressPtr and TaxLocationAddressPtrOutput values.
+// You can construct a concrete instance of `TaxLocationAddressPtrInput` via:
+//
+//	        TaxLocationAddressArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxLocationAddressPtrInput interface {
+	pulumi.Input
+
+	ToTaxLocationAddressPtrOutput() TaxLocationAddressPtrOutput
+	ToTaxLocationAddressPtrOutputWithContext(context.Context) TaxLocationAddressPtrOutput
+}
+
+type taxLocationAddressPtrType TaxLocationAddressArgs
+
+func TaxLocationAddressPtr(v *TaxLocationAddressArgs) TaxLocationAddressPtrInput {
+	return (*taxLocationAddressPtrType)(v)
+}
+
+func (*taxLocationAddressPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxLocationAddress)(nil)).Elem()
+}
+
+func (i *taxLocationAddressPtrType) ToTaxLocationAddressPtrOutput() TaxLocationAddressPtrOutput {
+	return i.ToTaxLocationAddressPtrOutputWithContext(context.Background())
+}
+
+func (i *taxLocationAddressPtrType) ToTaxLocationAddressPtrOutputWithContext(ctx context.Context) TaxLocationAddressPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxLocationAddressPtrOutput)
+}
+
+type TaxLocationAddressOutput struct{ *pulumi.OutputState }
+
+func (TaxLocationAddressOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxLocationAddress)(nil)).Elem()
+}
+
+func (o TaxLocationAddressOutput) ToTaxLocationAddressOutput() TaxLocationAddressOutput {
+	return o
+}
+
+func (o TaxLocationAddressOutput) ToTaxLocationAddressOutputWithContext(ctx context.Context) TaxLocationAddressOutput {
+	return o
+}
+
+func (o TaxLocationAddressOutput) ToTaxLocationAddressPtrOutput() TaxLocationAddressPtrOutput {
+	return o.ToTaxLocationAddressPtrOutputWithContext(context.Background())
+}
+
+func (o TaxLocationAddressOutput) ToTaxLocationAddressPtrOutputWithContext(ctx context.Context) TaxLocationAddressPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxLocationAddress) *TaxLocationAddress {
+		return &v
+	}).(TaxLocationAddressPtrOutput)
+}
+
+// City, district, suburb, town, or village.
+func (o TaxLocationAddressOutput) City() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxLocationAddress) *string { return v.City }).(pulumi.StringPtrOutput)
+}
+
+// Two-letter country code ([ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)).
+func (o TaxLocationAddressOutput) Country() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxLocationAddress) string { return v.Country }).(pulumi.StringOutput)
+}
+
+// Address line 1, such as the street, PO Box, or company name.
+func (o TaxLocationAddressOutput) Line1() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxLocationAddress) *string { return v.Line1 }).(pulumi.StringPtrOutput)
+}
+
+// Address line 2, such as the apartment, suite, unit, or building.
+func (o TaxLocationAddressOutput) Line2() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxLocationAddress) *string { return v.Line2 }).(pulumi.StringPtrOutput)
+}
+
+// ZIP or postal code.
+func (o TaxLocationAddressOutput) PostalCode() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxLocationAddress) *string { return v.PostalCode }).(pulumi.StringPtrOutput)
+}
+
+// State, county, province, or region ([ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2)).
+func (o TaxLocationAddressOutput) State() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxLocationAddress) *string { return v.State }).(pulumi.StringPtrOutput)
+}
+
+type TaxLocationAddressPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxLocationAddressPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxLocationAddress)(nil)).Elem()
+}
+
+func (o TaxLocationAddressPtrOutput) ToTaxLocationAddressPtrOutput() TaxLocationAddressPtrOutput {
+	return o
+}
+
+func (o TaxLocationAddressPtrOutput) ToTaxLocationAddressPtrOutputWithContext(ctx context.Context) TaxLocationAddressPtrOutput {
+	return o
+}
+
+func (o TaxLocationAddressPtrOutput) Elem() TaxLocationAddressOutput {
+	return o.ApplyT(func(v *TaxLocationAddress) TaxLocationAddress {
+		if v != nil {
+			return *v
+		}
+		var ret TaxLocationAddress
+		return ret
+	}).(TaxLocationAddressOutput)
+}
+
+// City, district, suburb, town, or village.
+func (o TaxLocationAddressPtrOutput) City() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxLocationAddress) *string {
+		if v == nil {
+			return nil
+		}
+		return v.City
+	}).(pulumi.StringPtrOutput)
+}
+
+// Two-letter country code ([ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)).
+func (o TaxLocationAddressPtrOutput) Country() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxLocationAddress) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Country
+	}).(pulumi.StringPtrOutput)
+}
+
+// Address line 1, such as the street, PO Box, or company name.
+func (o TaxLocationAddressPtrOutput) Line1() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxLocationAddress) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Line1
+	}).(pulumi.StringPtrOutput)
+}
+
+// Address line 2, such as the apartment, suite, unit, or building.
+func (o TaxLocationAddressPtrOutput) Line2() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxLocationAddress) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Line2
+	}).(pulumi.StringPtrOutput)
+}
+
+// ZIP or postal code.
+func (o TaxLocationAddressPtrOutput) PostalCode() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxLocationAddress) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PostalCode
+	}).(pulumi.StringPtrOutput)
+}
+
+// State, county, province, or region ([ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2)).
+func (o TaxLocationAddressPtrOutput) State() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxLocationAddress) *string {
+		if v == nil {
+			return nil
+		}
+		return v.State
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRateFlatAmount struct {
+	// Amount of the tax when the <span pulumi-lang-nodejs="`rateType`" pulumi-lang-dotnet="`RateType`" pulumi-lang-go="`rateType`" pulumi-lang-python="`rate_type`" pulumi-lang-yaml="`rateType`" pulumi-lang-java="`rateType`" pulumi-lang-hcl="`rate_type`">`rateType`</span> is <span pulumi-lang-nodejs="`flatAmount`" pulumi-lang-dotnet="`FlatAmount`" pulumi-lang-go="`flatAmount`" pulumi-lang-python="`flat_amount`" pulumi-lang-yaml="`flatAmount`" pulumi-lang-java="`flatAmount`" pulumi-lang-hcl="`flat_amount`">`flatAmount`</span>. This positive integer represents how much to charge in the smallest currency unit (e.g., 100 cents to charge $1.00 or 100 to charge ¥100, a zero-decimal currency). The amount value supports up to eight digits (e.g., a value of 99999999 for a USD charge of $999,999.99).
+	Amount *float64 `pulumi:"amount"`
+	// Three-letter ISO currency code, in lowercase.
+	Currency *string `pulumi:"currency"`
+}
+
+// TaxRateFlatAmountInput is an input type that accepts TaxRateFlatAmountArgs and TaxRateFlatAmountOutput values.
+// You can construct a concrete instance of `TaxRateFlatAmountInput` via:
+//
+//	TaxRateFlatAmountArgs{...}
+type TaxRateFlatAmountInput interface {
+	pulumi.Input
+
+	ToTaxRateFlatAmountOutput() TaxRateFlatAmountOutput
+	ToTaxRateFlatAmountOutputWithContext(context.Context) TaxRateFlatAmountOutput
+}
+
+type TaxRateFlatAmountArgs struct {
+	// Amount of the tax when the <span pulumi-lang-nodejs="`rateType`" pulumi-lang-dotnet="`RateType`" pulumi-lang-go="`rateType`" pulumi-lang-python="`rate_type`" pulumi-lang-yaml="`rateType`" pulumi-lang-java="`rateType`" pulumi-lang-hcl="`rate_type`">`rateType`</span> is <span pulumi-lang-nodejs="`flatAmount`" pulumi-lang-dotnet="`FlatAmount`" pulumi-lang-go="`flatAmount`" pulumi-lang-python="`flat_amount`" pulumi-lang-yaml="`flatAmount`" pulumi-lang-java="`flatAmount`" pulumi-lang-hcl="`flat_amount`">`flatAmount`</span>. This positive integer represents how much to charge in the smallest currency unit (e.g., 100 cents to charge $1.00 or 100 to charge ¥100, a zero-decimal currency). The amount value supports up to eight digits (e.g., a value of 99999999 for a USD charge of $999,999.99).
+	Amount pulumi.Float64PtrInput `pulumi:"amount"`
+	// Three-letter ISO currency code, in lowercase.
+	Currency pulumi.StringPtrInput `pulumi:"currency"`
+}
+
+func (TaxRateFlatAmountArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRateFlatAmount)(nil)).Elem()
+}
+
+func (i TaxRateFlatAmountArgs) ToTaxRateFlatAmountOutput() TaxRateFlatAmountOutput {
+	return i.ToTaxRateFlatAmountOutputWithContext(context.Background())
+}
+
+func (i TaxRateFlatAmountArgs) ToTaxRateFlatAmountOutputWithContext(ctx context.Context) TaxRateFlatAmountOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRateFlatAmountOutput)
+}
+
+func (i TaxRateFlatAmountArgs) ToTaxRateFlatAmountPtrOutput() TaxRateFlatAmountPtrOutput {
+	return i.ToTaxRateFlatAmountPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRateFlatAmountArgs) ToTaxRateFlatAmountPtrOutputWithContext(ctx context.Context) TaxRateFlatAmountPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRateFlatAmountOutput).ToTaxRateFlatAmountPtrOutputWithContext(ctx)
+}
+
+// TaxRateFlatAmountPtrInput is an input type that accepts TaxRateFlatAmountArgs, TaxRateFlatAmountPtr and TaxRateFlatAmountPtrOutput values.
+// You can construct a concrete instance of `TaxRateFlatAmountPtrInput` via:
+//
+//	        TaxRateFlatAmountArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRateFlatAmountPtrInput interface {
+	pulumi.Input
+
+	ToTaxRateFlatAmountPtrOutput() TaxRateFlatAmountPtrOutput
+	ToTaxRateFlatAmountPtrOutputWithContext(context.Context) TaxRateFlatAmountPtrOutput
+}
+
+type taxRateFlatAmountPtrType TaxRateFlatAmountArgs
+
+func TaxRateFlatAmountPtr(v *TaxRateFlatAmountArgs) TaxRateFlatAmountPtrInput {
+	return (*taxRateFlatAmountPtrType)(v)
+}
+
+func (*taxRateFlatAmountPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRateFlatAmount)(nil)).Elem()
+}
+
+func (i *taxRateFlatAmountPtrType) ToTaxRateFlatAmountPtrOutput() TaxRateFlatAmountPtrOutput {
+	return i.ToTaxRateFlatAmountPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRateFlatAmountPtrType) ToTaxRateFlatAmountPtrOutputWithContext(ctx context.Context) TaxRateFlatAmountPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRateFlatAmountPtrOutput)
+}
+
+type TaxRateFlatAmountOutput struct{ *pulumi.OutputState }
+
+func (TaxRateFlatAmountOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRateFlatAmount)(nil)).Elem()
+}
+
+func (o TaxRateFlatAmountOutput) ToTaxRateFlatAmountOutput() TaxRateFlatAmountOutput {
+	return o
+}
+
+func (o TaxRateFlatAmountOutput) ToTaxRateFlatAmountOutputWithContext(ctx context.Context) TaxRateFlatAmountOutput {
+	return o
+}
+
+func (o TaxRateFlatAmountOutput) ToTaxRateFlatAmountPtrOutput() TaxRateFlatAmountPtrOutput {
+	return o.ToTaxRateFlatAmountPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRateFlatAmountOutput) ToTaxRateFlatAmountPtrOutputWithContext(ctx context.Context) TaxRateFlatAmountPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRateFlatAmount) *TaxRateFlatAmount {
+		return &v
+	}).(TaxRateFlatAmountPtrOutput)
+}
+
+// Amount of the tax when the <span pulumi-lang-nodejs="`rateType`" pulumi-lang-dotnet="`RateType`" pulumi-lang-go="`rateType`" pulumi-lang-python="`rate_type`" pulumi-lang-yaml="`rateType`" pulumi-lang-java="`rateType`" pulumi-lang-hcl="`rate_type`">`rateType`</span> is <span pulumi-lang-nodejs="`flatAmount`" pulumi-lang-dotnet="`FlatAmount`" pulumi-lang-go="`flatAmount`" pulumi-lang-python="`flat_amount`" pulumi-lang-yaml="`flatAmount`" pulumi-lang-java="`flatAmount`" pulumi-lang-hcl="`flat_amount`">`flatAmount`</span>. This positive integer represents how much to charge in the smallest currency unit (e.g., 100 cents to charge $1.00 or 100 to charge ¥100, a zero-decimal currency). The amount value supports up to eight digits (e.g., a value of 99999999 for a USD charge of $999,999.99).
+func (o TaxRateFlatAmountOutput) Amount() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v TaxRateFlatAmount) *float64 { return v.Amount }).(pulumi.Float64PtrOutput)
+}
+
+// Three-letter ISO currency code, in lowercase.
+func (o TaxRateFlatAmountOutput) Currency() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxRateFlatAmount) *string { return v.Currency }).(pulumi.StringPtrOutput)
+}
+
+type TaxRateFlatAmountPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRateFlatAmountPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRateFlatAmount)(nil)).Elem()
+}
+
+func (o TaxRateFlatAmountPtrOutput) ToTaxRateFlatAmountPtrOutput() TaxRateFlatAmountPtrOutput {
+	return o
+}
+
+func (o TaxRateFlatAmountPtrOutput) ToTaxRateFlatAmountPtrOutputWithContext(ctx context.Context) TaxRateFlatAmountPtrOutput {
+	return o
+}
+
+func (o TaxRateFlatAmountPtrOutput) Elem() TaxRateFlatAmountOutput {
+	return o.ApplyT(func(v *TaxRateFlatAmount) TaxRateFlatAmount {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRateFlatAmount
+		return ret
+	}).(TaxRateFlatAmountOutput)
+}
+
+// Amount of the tax when the <span pulumi-lang-nodejs="`rateType`" pulumi-lang-dotnet="`RateType`" pulumi-lang-go="`rateType`" pulumi-lang-python="`rate_type`" pulumi-lang-yaml="`rateType`" pulumi-lang-java="`rateType`" pulumi-lang-hcl="`rate_type`">`rateType`</span> is <span pulumi-lang-nodejs="`flatAmount`" pulumi-lang-dotnet="`FlatAmount`" pulumi-lang-go="`flatAmount`" pulumi-lang-python="`flat_amount`" pulumi-lang-yaml="`flatAmount`" pulumi-lang-java="`flatAmount`" pulumi-lang-hcl="`flat_amount`">`flatAmount`</span>. This positive integer represents how much to charge in the smallest currency unit (e.g., 100 cents to charge $1.00 or 100 to charge ¥100, a zero-decimal currency). The amount value supports up to eight digits (e.g., a value of 99999999 for a USD charge of $999,999.99).
+func (o TaxRateFlatAmountPtrOutput) Amount() pulumi.Float64PtrOutput {
+	return o.ApplyT(func(v *TaxRateFlatAmount) *float64 {
+		if v == nil {
+			return nil
+		}
+		return v.Amount
+	}).(pulumi.Float64PtrOutput)
+}
+
+// Three-letter ISO currency code, in lowercase.
+func (o TaxRateFlatAmountPtrOutput) Currency() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRateFlatAmount) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Currency
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptions struct {
+	Ae *TaxRegistrationCountryOptionsAe `pulumi:"ae"`
+	Al *TaxRegistrationCountryOptionsAl `pulumi:"al"`
+	Am *TaxRegistrationCountryOptionsAm `pulumi:"am"`
+	Ao *TaxRegistrationCountryOptionsAo `pulumi:"ao"`
+	At *TaxRegistrationCountryOptionsAt `pulumi:"at"`
+	Au *TaxRegistrationCountryOptionsAu `pulumi:"au"`
+	Aw *TaxRegistrationCountryOptionsAw `pulumi:"aw"`
+	Az *TaxRegistrationCountryOptionsAz `pulumi:"az"`
+	Ba *TaxRegistrationCountryOptionsBa `pulumi:"ba"`
+	Bb *TaxRegistrationCountryOptionsBb `pulumi:"bb"`
+	Bd *TaxRegistrationCountryOptionsBd `pulumi:"bd"`
+	Be *TaxRegistrationCountryOptionsBe `pulumi:"be"`
+	Bf *TaxRegistrationCountryOptionsBf `pulumi:"bf"`
+	Bg *TaxRegistrationCountryOptionsBg `pulumi:"bg"`
+	Bh *TaxRegistrationCountryOptionsBh `pulumi:"bh"`
+	Bj *TaxRegistrationCountryOptionsBj `pulumi:"bj"`
+	Bs *TaxRegistrationCountryOptionsBs `pulumi:"bs"`
+	Bw *TaxRegistrationCountryOptionsBw `pulumi:"bw"`
+	By *TaxRegistrationCountryOptionsBy `pulumi:"by"`
+	Ca *TaxRegistrationCountryOptionsCa `pulumi:"ca"`
+	Cd *TaxRegistrationCountryOptionsCd `pulumi:"cd"`
+	Ch *TaxRegistrationCountryOptionsCh `pulumi:"ch"`
+	Ci *TaxRegistrationCountryOptionsCi `pulumi:"ci"`
+	Cl *TaxRegistrationCountryOptionsCl `pulumi:"cl"`
+	Cm *TaxRegistrationCountryOptionsCm `pulumi:"cm"`
+	Co *TaxRegistrationCountryOptionsCo `pulumi:"co"`
+	Cr *TaxRegistrationCountryOptionsCr `pulumi:"cr"`
+	Cv *TaxRegistrationCountryOptionsCv `pulumi:"cv"`
+	Cy *TaxRegistrationCountryOptionsCy `pulumi:"cy"`
+	Cz *TaxRegistrationCountryOptionsCz `pulumi:"cz"`
+	De *TaxRegistrationCountryOptionsDe `pulumi:"de"`
+	Dk *TaxRegistrationCountryOptionsDk `pulumi:"dk"`
+	Ec *TaxRegistrationCountryOptionsEc `pulumi:"ec"`
+	Ee *TaxRegistrationCountryOptionsEe `pulumi:"ee"`
+	Eg *TaxRegistrationCountryOptionsEg `pulumi:"eg"`
+	Es *TaxRegistrationCountryOptionsEs `pulumi:"es"`
+	Et *TaxRegistrationCountryOptionsEt `pulumi:"et"`
+	Fi *TaxRegistrationCountryOptionsFi `pulumi:"fi"`
+	Fr *TaxRegistrationCountryOptionsFr `pulumi:"fr"`
+	Gb *TaxRegistrationCountryOptionsGb `pulumi:"gb"`
+	Ge *TaxRegistrationCountryOptionsGe `pulumi:"ge"`
+	Gh *TaxRegistrationCountryOptionsGh `pulumi:"gh"`
+	Gn *TaxRegistrationCountryOptionsGn `pulumi:"gn"`
+	Gr *TaxRegistrationCountryOptionsGr `pulumi:"gr"`
+	Hr *TaxRegistrationCountryOptionsHr `pulumi:"hr"`
+	Hu *TaxRegistrationCountryOptionsHu `pulumi:"hu"`
+	Id *TaxRegistrationCountryOptionsId `pulumi:"id"`
+	Ie *TaxRegistrationCountryOptionsIe `pulumi:"ie"`
+	In *TaxRegistrationCountryOptionsIn `pulumi:"in"`
+	Is *TaxRegistrationCountryOptionsIs `pulumi:"is"`
+	It *TaxRegistrationCountryOptionsIt `pulumi:"it"`
+	Jp *TaxRegistrationCountryOptionsJp `pulumi:"jp"`
+	Ke *TaxRegistrationCountryOptionsKe `pulumi:"ke"`
+	Kg *TaxRegistrationCountryOptionsKg `pulumi:"kg"`
+	Kh *TaxRegistrationCountryOptionsKh `pulumi:"kh"`
+	Kr *TaxRegistrationCountryOptionsKr `pulumi:"kr"`
+	Kz *TaxRegistrationCountryOptionsKz `pulumi:"kz"`
+	La *TaxRegistrationCountryOptionsLa `pulumi:"la"`
+	Lk *TaxRegistrationCountryOptionsLk `pulumi:"lk"`
+	Lt *TaxRegistrationCountryOptionsLt `pulumi:"lt"`
+	Lu *TaxRegistrationCountryOptionsLu `pulumi:"lu"`
+	Lv *TaxRegistrationCountryOptionsLv `pulumi:"lv"`
+	Ma *TaxRegistrationCountryOptionsMa `pulumi:"ma"`
+	Md *TaxRegistrationCountryOptionsMd `pulumi:"md"`
+	Me *TaxRegistrationCountryOptionsMe `pulumi:"me"`
+	Mk *TaxRegistrationCountryOptionsMk `pulumi:"mk"`
+	Mr *TaxRegistrationCountryOptionsMr `pulumi:"mr"`
+	Mt *TaxRegistrationCountryOptionsMt `pulumi:"mt"`
+	Mu *TaxRegistrationCountryOptionsMu `pulumi:"mu"`
+	Mx *TaxRegistrationCountryOptionsMx `pulumi:"mx"`
+	My *TaxRegistrationCountryOptionsMy `pulumi:"my"`
+	Ng *TaxRegistrationCountryOptionsNg `pulumi:"ng"`
+	Nl *TaxRegistrationCountryOptionsNl `pulumi:"nl"`
+	No *TaxRegistrationCountryOptionsNo `pulumi:"no"`
+	Np *TaxRegistrationCountryOptionsNp `pulumi:"np"`
+	Nz *TaxRegistrationCountryOptionsNz `pulumi:"nz"`
+	Om *TaxRegistrationCountryOptionsOm `pulumi:"om"`
+	Pe *TaxRegistrationCountryOptionsPe `pulumi:"pe"`
+	Ph *TaxRegistrationCountryOptionsPh `pulumi:"ph"`
+	Pl *TaxRegistrationCountryOptionsPl `pulumi:"pl"`
+	Pt *TaxRegistrationCountryOptionsPt `pulumi:"pt"`
+	Ro *TaxRegistrationCountryOptionsRo `pulumi:"ro"`
+	Rs *TaxRegistrationCountryOptionsRs `pulumi:"rs"`
+	Ru *TaxRegistrationCountryOptionsRu `pulumi:"ru"`
+	Sa *TaxRegistrationCountryOptionsSa `pulumi:"sa"`
+	Se *TaxRegistrationCountryOptionsSe `pulumi:"se"`
+	Sg *TaxRegistrationCountryOptionsSg `pulumi:"sg"`
+	Si *TaxRegistrationCountryOptionsSi `pulumi:"si"`
+	Sk *TaxRegistrationCountryOptionsSk `pulumi:"sk"`
+	Sn *TaxRegistrationCountryOptionsSn `pulumi:"sn"`
+	Sr *TaxRegistrationCountryOptionsSr `pulumi:"sr"`
+	Th *TaxRegistrationCountryOptionsTh `pulumi:"th"`
+	Tj *TaxRegistrationCountryOptionsTj `pulumi:"tj"`
+	Tr *TaxRegistrationCountryOptionsTr `pulumi:"tr"`
+	Tw *TaxRegistrationCountryOptionsTw `pulumi:"tw"`
+	Tz *TaxRegistrationCountryOptionsTz `pulumi:"tz"`
+	Ua *TaxRegistrationCountryOptionsUa `pulumi:"ua"`
+	Ug *TaxRegistrationCountryOptionsUg `pulumi:"ug"`
+	Us *TaxRegistrationCountryOptionsUs `pulumi:"us"`
+	Uy *TaxRegistrationCountryOptionsUy `pulumi:"uy"`
+	Uz *TaxRegistrationCountryOptionsUz `pulumi:"uz"`
+	Vn *TaxRegistrationCountryOptionsVn `pulumi:"vn"`
+	Za *TaxRegistrationCountryOptionsZa `pulumi:"za"`
+	Zm *TaxRegistrationCountryOptionsZm `pulumi:"zm"`
+	Zw *TaxRegistrationCountryOptionsZw `pulumi:"zw"`
+}
+
+// TaxRegistrationCountryOptionsInput is an input type that accepts TaxRegistrationCountryOptionsArgs and TaxRegistrationCountryOptionsOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsInput` via:
+//
+//	TaxRegistrationCountryOptionsArgs{...}
+type TaxRegistrationCountryOptionsInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsOutput() TaxRegistrationCountryOptionsOutput
+	ToTaxRegistrationCountryOptionsOutputWithContext(context.Context) TaxRegistrationCountryOptionsOutput
+}
+
+type TaxRegistrationCountryOptionsArgs struct {
+	Ae TaxRegistrationCountryOptionsAePtrInput `pulumi:"ae"`
+	Al TaxRegistrationCountryOptionsAlPtrInput `pulumi:"al"`
+	Am TaxRegistrationCountryOptionsAmPtrInput `pulumi:"am"`
+	Ao TaxRegistrationCountryOptionsAoPtrInput `pulumi:"ao"`
+	At TaxRegistrationCountryOptionsAtPtrInput `pulumi:"at"`
+	Au TaxRegistrationCountryOptionsAuPtrInput `pulumi:"au"`
+	Aw TaxRegistrationCountryOptionsAwPtrInput `pulumi:"aw"`
+	Az TaxRegistrationCountryOptionsAzPtrInput `pulumi:"az"`
+	Ba TaxRegistrationCountryOptionsBaPtrInput `pulumi:"ba"`
+	Bb TaxRegistrationCountryOptionsBbPtrInput `pulumi:"bb"`
+	Bd TaxRegistrationCountryOptionsBdPtrInput `pulumi:"bd"`
+	Be TaxRegistrationCountryOptionsBePtrInput `pulumi:"be"`
+	Bf TaxRegistrationCountryOptionsBfPtrInput `pulumi:"bf"`
+	Bg TaxRegistrationCountryOptionsBgPtrInput `pulumi:"bg"`
+	Bh TaxRegistrationCountryOptionsBhPtrInput `pulumi:"bh"`
+	Bj TaxRegistrationCountryOptionsBjPtrInput `pulumi:"bj"`
+	Bs TaxRegistrationCountryOptionsBsPtrInput `pulumi:"bs"`
+	Bw TaxRegistrationCountryOptionsBwPtrInput `pulumi:"bw"`
+	By TaxRegistrationCountryOptionsByPtrInput `pulumi:"by"`
+	Ca TaxRegistrationCountryOptionsCaPtrInput `pulumi:"ca"`
+	Cd TaxRegistrationCountryOptionsCdPtrInput `pulumi:"cd"`
+	Ch TaxRegistrationCountryOptionsChPtrInput `pulumi:"ch"`
+	Ci TaxRegistrationCountryOptionsCiPtrInput `pulumi:"ci"`
+	Cl TaxRegistrationCountryOptionsClPtrInput `pulumi:"cl"`
+	Cm TaxRegistrationCountryOptionsCmPtrInput `pulumi:"cm"`
+	Co TaxRegistrationCountryOptionsCoPtrInput `pulumi:"co"`
+	Cr TaxRegistrationCountryOptionsCrPtrInput `pulumi:"cr"`
+	Cv TaxRegistrationCountryOptionsCvPtrInput `pulumi:"cv"`
+	Cy TaxRegistrationCountryOptionsCyPtrInput `pulumi:"cy"`
+	Cz TaxRegistrationCountryOptionsCzPtrInput `pulumi:"cz"`
+	De TaxRegistrationCountryOptionsDePtrInput `pulumi:"de"`
+	Dk TaxRegistrationCountryOptionsDkPtrInput `pulumi:"dk"`
+	Ec TaxRegistrationCountryOptionsEcPtrInput `pulumi:"ec"`
+	Ee TaxRegistrationCountryOptionsEePtrInput `pulumi:"ee"`
+	Eg TaxRegistrationCountryOptionsEgPtrInput `pulumi:"eg"`
+	Es TaxRegistrationCountryOptionsEsPtrInput `pulumi:"es"`
+	Et TaxRegistrationCountryOptionsEtPtrInput `pulumi:"et"`
+	Fi TaxRegistrationCountryOptionsFiPtrInput `pulumi:"fi"`
+	Fr TaxRegistrationCountryOptionsFrPtrInput `pulumi:"fr"`
+	Gb TaxRegistrationCountryOptionsGbPtrInput `pulumi:"gb"`
+	Ge TaxRegistrationCountryOptionsGePtrInput `pulumi:"ge"`
+	Gh TaxRegistrationCountryOptionsGhPtrInput `pulumi:"gh"`
+	Gn TaxRegistrationCountryOptionsGnPtrInput `pulumi:"gn"`
+	Gr TaxRegistrationCountryOptionsGrPtrInput `pulumi:"gr"`
+	Hr TaxRegistrationCountryOptionsHrPtrInput `pulumi:"hr"`
+	Hu TaxRegistrationCountryOptionsHuPtrInput `pulumi:"hu"`
+	Id TaxRegistrationCountryOptionsIdPtrInput `pulumi:"id"`
+	Ie TaxRegistrationCountryOptionsIePtrInput `pulumi:"ie"`
+	In TaxRegistrationCountryOptionsInPtrInput `pulumi:"in"`
+	Is TaxRegistrationCountryOptionsIsPtrInput `pulumi:"is"`
+	It TaxRegistrationCountryOptionsItPtrInput `pulumi:"it"`
+	Jp TaxRegistrationCountryOptionsJpPtrInput `pulumi:"jp"`
+	Ke TaxRegistrationCountryOptionsKePtrInput `pulumi:"ke"`
+	Kg TaxRegistrationCountryOptionsKgPtrInput `pulumi:"kg"`
+	Kh TaxRegistrationCountryOptionsKhPtrInput `pulumi:"kh"`
+	Kr TaxRegistrationCountryOptionsKrPtrInput `pulumi:"kr"`
+	Kz TaxRegistrationCountryOptionsKzPtrInput `pulumi:"kz"`
+	La TaxRegistrationCountryOptionsLaPtrInput `pulumi:"la"`
+	Lk TaxRegistrationCountryOptionsLkPtrInput `pulumi:"lk"`
+	Lt TaxRegistrationCountryOptionsLtPtrInput `pulumi:"lt"`
+	Lu TaxRegistrationCountryOptionsLuPtrInput `pulumi:"lu"`
+	Lv TaxRegistrationCountryOptionsLvPtrInput `pulumi:"lv"`
+	Ma TaxRegistrationCountryOptionsMaPtrInput `pulumi:"ma"`
+	Md TaxRegistrationCountryOptionsMdPtrInput `pulumi:"md"`
+	Me TaxRegistrationCountryOptionsMePtrInput `pulumi:"me"`
+	Mk TaxRegistrationCountryOptionsMkPtrInput `pulumi:"mk"`
+	Mr TaxRegistrationCountryOptionsMrPtrInput `pulumi:"mr"`
+	Mt TaxRegistrationCountryOptionsMtPtrInput `pulumi:"mt"`
+	Mu TaxRegistrationCountryOptionsMuPtrInput `pulumi:"mu"`
+	Mx TaxRegistrationCountryOptionsMxPtrInput `pulumi:"mx"`
+	My TaxRegistrationCountryOptionsMyPtrInput `pulumi:"my"`
+	Ng TaxRegistrationCountryOptionsNgPtrInput `pulumi:"ng"`
+	Nl TaxRegistrationCountryOptionsNlPtrInput `pulumi:"nl"`
+	No TaxRegistrationCountryOptionsNoPtrInput `pulumi:"no"`
+	Np TaxRegistrationCountryOptionsNpPtrInput `pulumi:"np"`
+	Nz TaxRegistrationCountryOptionsNzPtrInput `pulumi:"nz"`
+	Om TaxRegistrationCountryOptionsOmPtrInput `pulumi:"om"`
+	Pe TaxRegistrationCountryOptionsPePtrInput `pulumi:"pe"`
+	Ph TaxRegistrationCountryOptionsPhPtrInput `pulumi:"ph"`
+	Pl TaxRegistrationCountryOptionsPlPtrInput `pulumi:"pl"`
+	Pt TaxRegistrationCountryOptionsPtPtrInput `pulumi:"pt"`
+	Ro TaxRegistrationCountryOptionsRoPtrInput `pulumi:"ro"`
+	Rs TaxRegistrationCountryOptionsRsPtrInput `pulumi:"rs"`
+	Ru TaxRegistrationCountryOptionsRuPtrInput `pulumi:"ru"`
+	Sa TaxRegistrationCountryOptionsSaPtrInput `pulumi:"sa"`
+	Se TaxRegistrationCountryOptionsSePtrInput `pulumi:"se"`
+	Sg TaxRegistrationCountryOptionsSgPtrInput `pulumi:"sg"`
+	Si TaxRegistrationCountryOptionsSiPtrInput `pulumi:"si"`
+	Sk TaxRegistrationCountryOptionsSkPtrInput `pulumi:"sk"`
+	Sn TaxRegistrationCountryOptionsSnPtrInput `pulumi:"sn"`
+	Sr TaxRegistrationCountryOptionsSrPtrInput `pulumi:"sr"`
+	Th TaxRegistrationCountryOptionsThPtrInput `pulumi:"th"`
+	Tj TaxRegistrationCountryOptionsTjPtrInput `pulumi:"tj"`
+	Tr TaxRegistrationCountryOptionsTrPtrInput `pulumi:"tr"`
+	Tw TaxRegistrationCountryOptionsTwPtrInput `pulumi:"tw"`
+	Tz TaxRegistrationCountryOptionsTzPtrInput `pulumi:"tz"`
+	Ua TaxRegistrationCountryOptionsUaPtrInput `pulumi:"ua"`
+	Ug TaxRegistrationCountryOptionsUgPtrInput `pulumi:"ug"`
+	Us TaxRegistrationCountryOptionsUsPtrInput `pulumi:"us"`
+	Uy TaxRegistrationCountryOptionsUyPtrInput `pulumi:"uy"`
+	Uz TaxRegistrationCountryOptionsUzPtrInput `pulumi:"uz"`
+	Vn TaxRegistrationCountryOptionsVnPtrInput `pulumi:"vn"`
+	Za TaxRegistrationCountryOptionsZaPtrInput `pulumi:"za"`
+	Zm TaxRegistrationCountryOptionsZmPtrInput `pulumi:"zm"`
+	Zw TaxRegistrationCountryOptionsZwPtrInput `pulumi:"zw"`
+}
+
+func (TaxRegistrationCountryOptionsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptions)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsArgs) ToTaxRegistrationCountryOptionsOutput() TaxRegistrationCountryOptionsOutput {
+	return i.ToTaxRegistrationCountryOptionsOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsArgs) ToTaxRegistrationCountryOptionsOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsOutput)
+}
+
+func (i TaxRegistrationCountryOptionsArgs) ToTaxRegistrationCountryOptionsPtrOutput() TaxRegistrationCountryOptionsPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsArgs) ToTaxRegistrationCountryOptionsPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsOutput).ToTaxRegistrationCountryOptionsPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsPtrInput is an input type that accepts TaxRegistrationCountryOptionsArgs, TaxRegistrationCountryOptionsPtr and TaxRegistrationCountryOptionsPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsPtrOutput() TaxRegistrationCountryOptionsPtrOutput
+	ToTaxRegistrationCountryOptionsPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsPtrOutput
+}
+
+type taxRegistrationCountryOptionsPtrType TaxRegistrationCountryOptionsArgs
+
+func TaxRegistrationCountryOptionsPtr(v *TaxRegistrationCountryOptionsArgs) TaxRegistrationCountryOptionsPtrInput {
+	return (*taxRegistrationCountryOptionsPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptions)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsPtrType) ToTaxRegistrationCountryOptionsPtrOutput() TaxRegistrationCountryOptionsPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsPtrType) ToTaxRegistrationCountryOptionsPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptions)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsOutput) ToTaxRegistrationCountryOptionsOutput() TaxRegistrationCountryOptionsOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsOutput) ToTaxRegistrationCountryOptionsOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsOutput) ToTaxRegistrationCountryOptionsPtrOutput() TaxRegistrationCountryOptionsPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsOutput) ToTaxRegistrationCountryOptionsPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptions {
+		return &v
+	}).(TaxRegistrationCountryOptionsPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ae() TaxRegistrationCountryOptionsAePtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAe { return v.Ae }).(TaxRegistrationCountryOptionsAePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Al() TaxRegistrationCountryOptionsAlPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAl { return v.Al }).(TaxRegistrationCountryOptionsAlPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Am() TaxRegistrationCountryOptionsAmPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAm { return v.Am }).(TaxRegistrationCountryOptionsAmPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ao() TaxRegistrationCountryOptionsAoPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAo { return v.Ao }).(TaxRegistrationCountryOptionsAoPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) At() TaxRegistrationCountryOptionsAtPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAt { return v.At }).(TaxRegistrationCountryOptionsAtPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Au() TaxRegistrationCountryOptionsAuPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAu { return v.Au }).(TaxRegistrationCountryOptionsAuPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Aw() TaxRegistrationCountryOptionsAwPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAw { return v.Aw }).(TaxRegistrationCountryOptionsAwPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Az() TaxRegistrationCountryOptionsAzPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAz { return v.Az }).(TaxRegistrationCountryOptionsAzPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ba() TaxRegistrationCountryOptionsBaPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBa { return v.Ba }).(TaxRegistrationCountryOptionsBaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Bb() TaxRegistrationCountryOptionsBbPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBb { return v.Bb }).(TaxRegistrationCountryOptionsBbPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Bd() TaxRegistrationCountryOptionsBdPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBd { return v.Bd }).(TaxRegistrationCountryOptionsBdPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Be() TaxRegistrationCountryOptionsBePtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBe { return v.Be }).(TaxRegistrationCountryOptionsBePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Bf() TaxRegistrationCountryOptionsBfPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBf { return v.Bf }).(TaxRegistrationCountryOptionsBfPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Bg() TaxRegistrationCountryOptionsBgPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBg { return v.Bg }).(TaxRegistrationCountryOptionsBgPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Bh() TaxRegistrationCountryOptionsBhPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBh { return v.Bh }).(TaxRegistrationCountryOptionsBhPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Bj() TaxRegistrationCountryOptionsBjPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBj { return v.Bj }).(TaxRegistrationCountryOptionsBjPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Bs() TaxRegistrationCountryOptionsBsPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBs { return v.Bs }).(TaxRegistrationCountryOptionsBsPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Bw() TaxRegistrationCountryOptionsBwPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBw { return v.Bw }).(TaxRegistrationCountryOptionsBwPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) By() TaxRegistrationCountryOptionsByPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBy { return v.By }).(TaxRegistrationCountryOptionsByPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ca() TaxRegistrationCountryOptionsCaPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCa { return v.Ca }).(TaxRegistrationCountryOptionsCaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Cd() TaxRegistrationCountryOptionsCdPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCd { return v.Cd }).(TaxRegistrationCountryOptionsCdPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ch() TaxRegistrationCountryOptionsChPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCh { return v.Ch }).(TaxRegistrationCountryOptionsChPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ci() TaxRegistrationCountryOptionsCiPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCi { return v.Ci }).(TaxRegistrationCountryOptionsCiPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Cl() TaxRegistrationCountryOptionsClPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCl { return v.Cl }).(TaxRegistrationCountryOptionsClPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Cm() TaxRegistrationCountryOptionsCmPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCm { return v.Cm }).(TaxRegistrationCountryOptionsCmPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Co() TaxRegistrationCountryOptionsCoPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCo { return v.Co }).(TaxRegistrationCountryOptionsCoPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Cr() TaxRegistrationCountryOptionsCrPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCr { return v.Cr }).(TaxRegistrationCountryOptionsCrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Cv() TaxRegistrationCountryOptionsCvPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCv { return v.Cv }).(TaxRegistrationCountryOptionsCvPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Cy() TaxRegistrationCountryOptionsCyPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCy { return v.Cy }).(TaxRegistrationCountryOptionsCyPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Cz() TaxRegistrationCountryOptionsCzPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCz { return v.Cz }).(TaxRegistrationCountryOptionsCzPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) De() TaxRegistrationCountryOptionsDePtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsDe { return v.De }).(TaxRegistrationCountryOptionsDePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Dk() TaxRegistrationCountryOptionsDkPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsDk { return v.Dk }).(TaxRegistrationCountryOptionsDkPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ec() TaxRegistrationCountryOptionsEcPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsEc { return v.Ec }).(TaxRegistrationCountryOptionsEcPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ee() TaxRegistrationCountryOptionsEePtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsEe { return v.Ee }).(TaxRegistrationCountryOptionsEePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Eg() TaxRegistrationCountryOptionsEgPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsEg { return v.Eg }).(TaxRegistrationCountryOptionsEgPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Es() TaxRegistrationCountryOptionsEsPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsEs { return v.Es }).(TaxRegistrationCountryOptionsEsPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Et() TaxRegistrationCountryOptionsEtPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsEt { return v.Et }).(TaxRegistrationCountryOptionsEtPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Fi() TaxRegistrationCountryOptionsFiPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsFi { return v.Fi }).(TaxRegistrationCountryOptionsFiPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Fr() TaxRegistrationCountryOptionsFrPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsFr { return v.Fr }).(TaxRegistrationCountryOptionsFrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Gb() TaxRegistrationCountryOptionsGbPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsGb { return v.Gb }).(TaxRegistrationCountryOptionsGbPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ge() TaxRegistrationCountryOptionsGePtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsGe { return v.Ge }).(TaxRegistrationCountryOptionsGePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Gh() TaxRegistrationCountryOptionsGhPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsGh { return v.Gh }).(TaxRegistrationCountryOptionsGhPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Gn() TaxRegistrationCountryOptionsGnPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsGn { return v.Gn }).(TaxRegistrationCountryOptionsGnPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Gr() TaxRegistrationCountryOptionsGrPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsGr { return v.Gr }).(TaxRegistrationCountryOptionsGrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Hr() TaxRegistrationCountryOptionsHrPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsHr { return v.Hr }).(TaxRegistrationCountryOptionsHrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Hu() TaxRegistrationCountryOptionsHuPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsHu { return v.Hu }).(TaxRegistrationCountryOptionsHuPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Id() TaxRegistrationCountryOptionsIdPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsId { return v.Id }).(TaxRegistrationCountryOptionsIdPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ie() TaxRegistrationCountryOptionsIePtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsIe { return v.Ie }).(TaxRegistrationCountryOptionsIePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) In() TaxRegistrationCountryOptionsInPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsIn { return v.In }).(TaxRegistrationCountryOptionsInPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Is() TaxRegistrationCountryOptionsIsPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsIs { return v.Is }).(TaxRegistrationCountryOptionsIsPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) It() TaxRegistrationCountryOptionsItPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsIt { return v.It }).(TaxRegistrationCountryOptionsItPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Jp() TaxRegistrationCountryOptionsJpPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsJp { return v.Jp }).(TaxRegistrationCountryOptionsJpPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ke() TaxRegistrationCountryOptionsKePtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsKe { return v.Ke }).(TaxRegistrationCountryOptionsKePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Kg() TaxRegistrationCountryOptionsKgPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsKg { return v.Kg }).(TaxRegistrationCountryOptionsKgPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Kh() TaxRegistrationCountryOptionsKhPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsKh { return v.Kh }).(TaxRegistrationCountryOptionsKhPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Kr() TaxRegistrationCountryOptionsKrPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsKr { return v.Kr }).(TaxRegistrationCountryOptionsKrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Kz() TaxRegistrationCountryOptionsKzPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsKz { return v.Kz }).(TaxRegistrationCountryOptionsKzPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) La() TaxRegistrationCountryOptionsLaPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsLa { return v.La }).(TaxRegistrationCountryOptionsLaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Lk() TaxRegistrationCountryOptionsLkPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsLk { return v.Lk }).(TaxRegistrationCountryOptionsLkPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Lt() TaxRegistrationCountryOptionsLtPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsLt { return v.Lt }).(TaxRegistrationCountryOptionsLtPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Lu() TaxRegistrationCountryOptionsLuPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsLu { return v.Lu }).(TaxRegistrationCountryOptionsLuPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Lv() TaxRegistrationCountryOptionsLvPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsLv { return v.Lv }).(TaxRegistrationCountryOptionsLvPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ma() TaxRegistrationCountryOptionsMaPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMa { return v.Ma }).(TaxRegistrationCountryOptionsMaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Md() TaxRegistrationCountryOptionsMdPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMd { return v.Md }).(TaxRegistrationCountryOptionsMdPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Me() TaxRegistrationCountryOptionsMePtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMe { return v.Me }).(TaxRegistrationCountryOptionsMePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Mk() TaxRegistrationCountryOptionsMkPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMk { return v.Mk }).(TaxRegistrationCountryOptionsMkPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Mr() TaxRegistrationCountryOptionsMrPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMr { return v.Mr }).(TaxRegistrationCountryOptionsMrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Mt() TaxRegistrationCountryOptionsMtPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMt { return v.Mt }).(TaxRegistrationCountryOptionsMtPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Mu() TaxRegistrationCountryOptionsMuPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMu { return v.Mu }).(TaxRegistrationCountryOptionsMuPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Mx() TaxRegistrationCountryOptionsMxPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMx { return v.Mx }).(TaxRegistrationCountryOptionsMxPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) My() TaxRegistrationCountryOptionsMyPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMy { return v.My }).(TaxRegistrationCountryOptionsMyPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ng() TaxRegistrationCountryOptionsNgPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsNg { return v.Ng }).(TaxRegistrationCountryOptionsNgPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Nl() TaxRegistrationCountryOptionsNlPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsNl { return v.Nl }).(TaxRegistrationCountryOptionsNlPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) No() TaxRegistrationCountryOptionsNoPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsNo { return v.No }).(TaxRegistrationCountryOptionsNoPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Np() TaxRegistrationCountryOptionsNpPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsNp { return v.Np }).(TaxRegistrationCountryOptionsNpPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Nz() TaxRegistrationCountryOptionsNzPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsNz { return v.Nz }).(TaxRegistrationCountryOptionsNzPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Om() TaxRegistrationCountryOptionsOmPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsOm { return v.Om }).(TaxRegistrationCountryOptionsOmPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Pe() TaxRegistrationCountryOptionsPePtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsPe { return v.Pe }).(TaxRegistrationCountryOptionsPePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ph() TaxRegistrationCountryOptionsPhPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsPh { return v.Ph }).(TaxRegistrationCountryOptionsPhPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Pl() TaxRegistrationCountryOptionsPlPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsPl { return v.Pl }).(TaxRegistrationCountryOptionsPlPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Pt() TaxRegistrationCountryOptionsPtPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsPt { return v.Pt }).(TaxRegistrationCountryOptionsPtPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ro() TaxRegistrationCountryOptionsRoPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsRo { return v.Ro }).(TaxRegistrationCountryOptionsRoPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Rs() TaxRegistrationCountryOptionsRsPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsRs { return v.Rs }).(TaxRegistrationCountryOptionsRsPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ru() TaxRegistrationCountryOptionsRuPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsRu { return v.Ru }).(TaxRegistrationCountryOptionsRuPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Sa() TaxRegistrationCountryOptionsSaPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsSa { return v.Sa }).(TaxRegistrationCountryOptionsSaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Se() TaxRegistrationCountryOptionsSePtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsSe { return v.Se }).(TaxRegistrationCountryOptionsSePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Sg() TaxRegistrationCountryOptionsSgPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsSg { return v.Sg }).(TaxRegistrationCountryOptionsSgPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Si() TaxRegistrationCountryOptionsSiPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsSi { return v.Si }).(TaxRegistrationCountryOptionsSiPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Sk() TaxRegistrationCountryOptionsSkPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsSk { return v.Sk }).(TaxRegistrationCountryOptionsSkPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Sn() TaxRegistrationCountryOptionsSnPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsSn { return v.Sn }).(TaxRegistrationCountryOptionsSnPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Sr() TaxRegistrationCountryOptionsSrPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsSr { return v.Sr }).(TaxRegistrationCountryOptionsSrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Th() TaxRegistrationCountryOptionsThPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsTh { return v.Th }).(TaxRegistrationCountryOptionsThPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Tj() TaxRegistrationCountryOptionsTjPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsTj { return v.Tj }).(TaxRegistrationCountryOptionsTjPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Tr() TaxRegistrationCountryOptionsTrPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsTr { return v.Tr }).(TaxRegistrationCountryOptionsTrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Tw() TaxRegistrationCountryOptionsTwPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsTw { return v.Tw }).(TaxRegistrationCountryOptionsTwPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Tz() TaxRegistrationCountryOptionsTzPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsTz { return v.Tz }).(TaxRegistrationCountryOptionsTzPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ua() TaxRegistrationCountryOptionsUaPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsUa { return v.Ua }).(TaxRegistrationCountryOptionsUaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Ug() TaxRegistrationCountryOptionsUgPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsUg { return v.Ug }).(TaxRegistrationCountryOptionsUgPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Us() TaxRegistrationCountryOptionsUsPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsUs { return v.Us }).(TaxRegistrationCountryOptionsUsPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Uy() TaxRegistrationCountryOptionsUyPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsUy { return v.Uy }).(TaxRegistrationCountryOptionsUyPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Uz() TaxRegistrationCountryOptionsUzPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsUz { return v.Uz }).(TaxRegistrationCountryOptionsUzPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Vn() TaxRegistrationCountryOptionsVnPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsVn { return v.Vn }).(TaxRegistrationCountryOptionsVnPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Za() TaxRegistrationCountryOptionsZaPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsZa { return v.Za }).(TaxRegistrationCountryOptionsZaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Zm() TaxRegistrationCountryOptionsZmPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsZm { return v.Zm }).(TaxRegistrationCountryOptionsZmPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsOutput) Zw() TaxRegistrationCountryOptionsZwPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsZw { return v.Zw }).(TaxRegistrationCountryOptionsZwPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptions)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) ToTaxRegistrationCountryOptionsPtrOutput() TaxRegistrationCountryOptionsPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) ToTaxRegistrationCountryOptionsPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Elem() TaxRegistrationCountryOptionsOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) TaxRegistrationCountryOptions {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptions
+		return ret
+	}).(TaxRegistrationCountryOptionsOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ae() TaxRegistrationCountryOptionsAePtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAe {
+		if v == nil {
+			return nil
+		}
+		return v.Ae
+	}).(TaxRegistrationCountryOptionsAePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Al() TaxRegistrationCountryOptionsAlPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAl {
+		if v == nil {
+			return nil
+		}
+		return v.Al
+	}).(TaxRegistrationCountryOptionsAlPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Am() TaxRegistrationCountryOptionsAmPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAm {
+		if v == nil {
+			return nil
+		}
+		return v.Am
+	}).(TaxRegistrationCountryOptionsAmPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ao() TaxRegistrationCountryOptionsAoPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAo {
+		if v == nil {
+			return nil
+		}
+		return v.Ao
+	}).(TaxRegistrationCountryOptionsAoPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) At() TaxRegistrationCountryOptionsAtPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAt {
+		if v == nil {
+			return nil
+		}
+		return v.At
+	}).(TaxRegistrationCountryOptionsAtPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Au() TaxRegistrationCountryOptionsAuPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAu {
+		if v == nil {
+			return nil
+		}
+		return v.Au
+	}).(TaxRegistrationCountryOptionsAuPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Aw() TaxRegistrationCountryOptionsAwPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAw {
+		if v == nil {
+			return nil
+		}
+		return v.Aw
+	}).(TaxRegistrationCountryOptionsAwPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Az() TaxRegistrationCountryOptionsAzPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsAz {
+		if v == nil {
+			return nil
+		}
+		return v.Az
+	}).(TaxRegistrationCountryOptionsAzPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ba() TaxRegistrationCountryOptionsBaPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBa {
+		if v == nil {
+			return nil
+		}
+		return v.Ba
+	}).(TaxRegistrationCountryOptionsBaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Bb() TaxRegistrationCountryOptionsBbPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBb {
+		if v == nil {
+			return nil
+		}
+		return v.Bb
+	}).(TaxRegistrationCountryOptionsBbPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Bd() TaxRegistrationCountryOptionsBdPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBd {
+		if v == nil {
+			return nil
+		}
+		return v.Bd
+	}).(TaxRegistrationCountryOptionsBdPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Be() TaxRegistrationCountryOptionsBePtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBe {
+		if v == nil {
+			return nil
+		}
+		return v.Be
+	}).(TaxRegistrationCountryOptionsBePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Bf() TaxRegistrationCountryOptionsBfPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBf {
+		if v == nil {
+			return nil
+		}
+		return v.Bf
+	}).(TaxRegistrationCountryOptionsBfPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Bg() TaxRegistrationCountryOptionsBgPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBg {
+		if v == nil {
+			return nil
+		}
+		return v.Bg
+	}).(TaxRegistrationCountryOptionsBgPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Bh() TaxRegistrationCountryOptionsBhPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBh {
+		if v == nil {
+			return nil
+		}
+		return v.Bh
+	}).(TaxRegistrationCountryOptionsBhPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Bj() TaxRegistrationCountryOptionsBjPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBj {
+		if v == nil {
+			return nil
+		}
+		return v.Bj
+	}).(TaxRegistrationCountryOptionsBjPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Bs() TaxRegistrationCountryOptionsBsPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBs {
+		if v == nil {
+			return nil
+		}
+		return v.Bs
+	}).(TaxRegistrationCountryOptionsBsPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Bw() TaxRegistrationCountryOptionsBwPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBw {
+		if v == nil {
+			return nil
+		}
+		return v.Bw
+	}).(TaxRegistrationCountryOptionsBwPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) By() TaxRegistrationCountryOptionsByPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsBy {
+		if v == nil {
+			return nil
+		}
+		return v.By
+	}).(TaxRegistrationCountryOptionsByPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ca() TaxRegistrationCountryOptionsCaPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCa {
+		if v == nil {
+			return nil
+		}
+		return v.Ca
+	}).(TaxRegistrationCountryOptionsCaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Cd() TaxRegistrationCountryOptionsCdPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCd {
+		if v == nil {
+			return nil
+		}
+		return v.Cd
+	}).(TaxRegistrationCountryOptionsCdPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ch() TaxRegistrationCountryOptionsChPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCh {
+		if v == nil {
+			return nil
+		}
+		return v.Ch
+	}).(TaxRegistrationCountryOptionsChPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ci() TaxRegistrationCountryOptionsCiPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCi {
+		if v == nil {
+			return nil
+		}
+		return v.Ci
+	}).(TaxRegistrationCountryOptionsCiPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Cl() TaxRegistrationCountryOptionsClPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCl {
+		if v == nil {
+			return nil
+		}
+		return v.Cl
+	}).(TaxRegistrationCountryOptionsClPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Cm() TaxRegistrationCountryOptionsCmPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCm {
+		if v == nil {
+			return nil
+		}
+		return v.Cm
+	}).(TaxRegistrationCountryOptionsCmPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Co() TaxRegistrationCountryOptionsCoPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCo {
+		if v == nil {
+			return nil
+		}
+		return v.Co
+	}).(TaxRegistrationCountryOptionsCoPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Cr() TaxRegistrationCountryOptionsCrPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCr {
+		if v == nil {
+			return nil
+		}
+		return v.Cr
+	}).(TaxRegistrationCountryOptionsCrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Cv() TaxRegistrationCountryOptionsCvPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCv {
+		if v == nil {
+			return nil
+		}
+		return v.Cv
+	}).(TaxRegistrationCountryOptionsCvPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Cy() TaxRegistrationCountryOptionsCyPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCy {
+		if v == nil {
+			return nil
+		}
+		return v.Cy
+	}).(TaxRegistrationCountryOptionsCyPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Cz() TaxRegistrationCountryOptionsCzPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsCz {
+		if v == nil {
+			return nil
+		}
+		return v.Cz
+	}).(TaxRegistrationCountryOptionsCzPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) De() TaxRegistrationCountryOptionsDePtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsDe {
+		if v == nil {
+			return nil
+		}
+		return v.De
+	}).(TaxRegistrationCountryOptionsDePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Dk() TaxRegistrationCountryOptionsDkPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsDk {
+		if v == nil {
+			return nil
+		}
+		return v.Dk
+	}).(TaxRegistrationCountryOptionsDkPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ec() TaxRegistrationCountryOptionsEcPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsEc {
+		if v == nil {
+			return nil
+		}
+		return v.Ec
+	}).(TaxRegistrationCountryOptionsEcPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ee() TaxRegistrationCountryOptionsEePtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsEe {
+		if v == nil {
+			return nil
+		}
+		return v.Ee
+	}).(TaxRegistrationCountryOptionsEePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Eg() TaxRegistrationCountryOptionsEgPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsEg {
+		if v == nil {
+			return nil
+		}
+		return v.Eg
+	}).(TaxRegistrationCountryOptionsEgPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Es() TaxRegistrationCountryOptionsEsPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsEs {
+		if v == nil {
+			return nil
+		}
+		return v.Es
+	}).(TaxRegistrationCountryOptionsEsPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Et() TaxRegistrationCountryOptionsEtPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsEt {
+		if v == nil {
+			return nil
+		}
+		return v.Et
+	}).(TaxRegistrationCountryOptionsEtPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Fi() TaxRegistrationCountryOptionsFiPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsFi {
+		if v == nil {
+			return nil
+		}
+		return v.Fi
+	}).(TaxRegistrationCountryOptionsFiPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Fr() TaxRegistrationCountryOptionsFrPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsFr {
+		if v == nil {
+			return nil
+		}
+		return v.Fr
+	}).(TaxRegistrationCountryOptionsFrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Gb() TaxRegistrationCountryOptionsGbPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsGb {
+		if v == nil {
+			return nil
+		}
+		return v.Gb
+	}).(TaxRegistrationCountryOptionsGbPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ge() TaxRegistrationCountryOptionsGePtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsGe {
+		if v == nil {
+			return nil
+		}
+		return v.Ge
+	}).(TaxRegistrationCountryOptionsGePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Gh() TaxRegistrationCountryOptionsGhPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsGh {
+		if v == nil {
+			return nil
+		}
+		return v.Gh
+	}).(TaxRegistrationCountryOptionsGhPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Gn() TaxRegistrationCountryOptionsGnPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsGn {
+		if v == nil {
+			return nil
+		}
+		return v.Gn
+	}).(TaxRegistrationCountryOptionsGnPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Gr() TaxRegistrationCountryOptionsGrPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsGr {
+		if v == nil {
+			return nil
+		}
+		return v.Gr
+	}).(TaxRegistrationCountryOptionsGrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Hr() TaxRegistrationCountryOptionsHrPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsHr {
+		if v == nil {
+			return nil
+		}
+		return v.Hr
+	}).(TaxRegistrationCountryOptionsHrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Hu() TaxRegistrationCountryOptionsHuPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsHu {
+		if v == nil {
+			return nil
+		}
+		return v.Hu
+	}).(TaxRegistrationCountryOptionsHuPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Id() TaxRegistrationCountryOptionsIdPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsId {
+		if v == nil {
+			return nil
+		}
+		return v.Id
+	}).(TaxRegistrationCountryOptionsIdPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ie() TaxRegistrationCountryOptionsIePtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsIe {
+		if v == nil {
+			return nil
+		}
+		return v.Ie
+	}).(TaxRegistrationCountryOptionsIePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) In() TaxRegistrationCountryOptionsInPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsIn {
+		if v == nil {
+			return nil
+		}
+		return v.In
+	}).(TaxRegistrationCountryOptionsInPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Is() TaxRegistrationCountryOptionsIsPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsIs {
+		if v == nil {
+			return nil
+		}
+		return v.Is
+	}).(TaxRegistrationCountryOptionsIsPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) It() TaxRegistrationCountryOptionsItPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsIt {
+		if v == nil {
+			return nil
+		}
+		return v.It
+	}).(TaxRegistrationCountryOptionsItPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Jp() TaxRegistrationCountryOptionsJpPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsJp {
+		if v == nil {
+			return nil
+		}
+		return v.Jp
+	}).(TaxRegistrationCountryOptionsJpPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ke() TaxRegistrationCountryOptionsKePtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsKe {
+		if v == nil {
+			return nil
+		}
+		return v.Ke
+	}).(TaxRegistrationCountryOptionsKePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Kg() TaxRegistrationCountryOptionsKgPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsKg {
+		if v == nil {
+			return nil
+		}
+		return v.Kg
+	}).(TaxRegistrationCountryOptionsKgPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Kh() TaxRegistrationCountryOptionsKhPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsKh {
+		if v == nil {
+			return nil
+		}
+		return v.Kh
+	}).(TaxRegistrationCountryOptionsKhPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Kr() TaxRegistrationCountryOptionsKrPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsKr {
+		if v == nil {
+			return nil
+		}
+		return v.Kr
+	}).(TaxRegistrationCountryOptionsKrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Kz() TaxRegistrationCountryOptionsKzPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsKz {
+		if v == nil {
+			return nil
+		}
+		return v.Kz
+	}).(TaxRegistrationCountryOptionsKzPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) La() TaxRegistrationCountryOptionsLaPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsLa {
+		if v == nil {
+			return nil
+		}
+		return v.La
+	}).(TaxRegistrationCountryOptionsLaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Lk() TaxRegistrationCountryOptionsLkPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsLk {
+		if v == nil {
+			return nil
+		}
+		return v.Lk
+	}).(TaxRegistrationCountryOptionsLkPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Lt() TaxRegistrationCountryOptionsLtPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsLt {
+		if v == nil {
+			return nil
+		}
+		return v.Lt
+	}).(TaxRegistrationCountryOptionsLtPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Lu() TaxRegistrationCountryOptionsLuPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsLu {
+		if v == nil {
+			return nil
+		}
+		return v.Lu
+	}).(TaxRegistrationCountryOptionsLuPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Lv() TaxRegistrationCountryOptionsLvPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsLv {
+		if v == nil {
+			return nil
+		}
+		return v.Lv
+	}).(TaxRegistrationCountryOptionsLvPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ma() TaxRegistrationCountryOptionsMaPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMa {
+		if v == nil {
+			return nil
+		}
+		return v.Ma
+	}).(TaxRegistrationCountryOptionsMaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Md() TaxRegistrationCountryOptionsMdPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMd {
+		if v == nil {
+			return nil
+		}
+		return v.Md
+	}).(TaxRegistrationCountryOptionsMdPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Me() TaxRegistrationCountryOptionsMePtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMe {
+		if v == nil {
+			return nil
+		}
+		return v.Me
+	}).(TaxRegistrationCountryOptionsMePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Mk() TaxRegistrationCountryOptionsMkPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMk {
+		if v == nil {
+			return nil
+		}
+		return v.Mk
+	}).(TaxRegistrationCountryOptionsMkPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Mr() TaxRegistrationCountryOptionsMrPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMr {
+		if v == nil {
+			return nil
+		}
+		return v.Mr
+	}).(TaxRegistrationCountryOptionsMrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Mt() TaxRegistrationCountryOptionsMtPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMt {
+		if v == nil {
+			return nil
+		}
+		return v.Mt
+	}).(TaxRegistrationCountryOptionsMtPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Mu() TaxRegistrationCountryOptionsMuPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMu {
+		if v == nil {
+			return nil
+		}
+		return v.Mu
+	}).(TaxRegistrationCountryOptionsMuPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Mx() TaxRegistrationCountryOptionsMxPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMx {
+		if v == nil {
+			return nil
+		}
+		return v.Mx
+	}).(TaxRegistrationCountryOptionsMxPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) My() TaxRegistrationCountryOptionsMyPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsMy {
+		if v == nil {
+			return nil
+		}
+		return v.My
+	}).(TaxRegistrationCountryOptionsMyPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ng() TaxRegistrationCountryOptionsNgPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsNg {
+		if v == nil {
+			return nil
+		}
+		return v.Ng
+	}).(TaxRegistrationCountryOptionsNgPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Nl() TaxRegistrationCountryOptionsNlPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsNl {
+		if v == nil {
+			return nil
+		}
+		return v.Nl
+	}).(TaxRegistrationCountryOptionsNlPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) No() TaxRegistrationCountryOptionsNoPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsNo {
+		if v == nil {
+			return nil
+		}
+		return v.No
+	}).(TaxRegistrationCountryOptionsNoPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Np() TaxRegistrationCountryOptionsNpPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsNp {
+		if v == nil {
+			return nil
+		}
+		return v.Np
+	}).(TaxRegistrationCountryOptionsNpPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Nz() TaxRegistrationCountryOptionsNzPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsNz {
+		if v == nil {
+			return nil
+		}
+		return v.Nz
+	}).(TaxRegistrationCountryOptionsNzPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Om() TaxRegistrationCountryOptionsOmPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsOm {
+		if v == nil {
+			return nil
+		}
+		return v.Om
+	}).(TaxRegistrationCountryOptionsOmPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Pe() TaxRegistrationCountryOptionsPePtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsPe {
+		if v == nil {
+			return nil
+		}
+		return v.Pe
+	}).(TaxRegistrationCountryOptionsPePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ph() TaxRegistrationCountryOptionsPhPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsPh {
+		if v == nil {
+			return nil
+		}
+		return v.Ph
+	}).(TaxRegistrationCountryOptionsPhPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Pl() TaxRegistrationCountryOptionsPlPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsPl {
+		if v == nil {
+			return nil
+		}
+		return v.Pl
+	}).(TaxRegistrationCountryOptionsPlPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Pt() TaxRegistrationCountryOptionsPtPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsPt {
+		if v == nil {
+			return nil
+		}
+		return v.Pt
+	}).(TaxRegistrationCountryOptionsPtPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ro() TaxRegistrationCountryOptionsRoPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsRo {
+		if v == nil {
+			return nil
+		}
+		return v.Ro
+	}).(TaxRegistrationCountryOptionsRoPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Rs() TaxRegistrationCountryOptionsRsPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsRs {
+		if v == nil {
+			return nil
+		}
+		return v.Rs
+	}).(TaxRegistrationCountryOptionsRsPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ru() TaxRegistrationCountryOptionsRuPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsRu {
+		if v == nil {
+			return nil
+		}
+		return v.Ru
+	}).(TaxRegistrationCountryOptionsRuPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Sa() TaxRegistrationCountryOptionsSaPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsSa {
+		if v == nil {
+			return nil
+		}
+		return v.Sa
+	}).(TaxRegistrationCountryOptionsSaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Se() TaxRegistrationCountryOptionsSePtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsSe {
+		if v == nil {
+			return nil
+		}
+		return v.Se
+	}).(TaxRegistrationCountryOptionsSePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Sg() TaxRegistrationCountryOptionsSgPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsSg {
+		if v == nil {
+			return nil
+		}
+		return v.Sg
+	}).(TaxRegistrationCountryOptionsSgPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Si() TaxRegistrationCountryOptionsSiPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsSi {
+		if v == nil {
+			return nil
+		}
+		return v.Si
+	}).(TaxRegistrationCountryOptionsSiPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Sk() TaxRegistrationCountryOptionsSkPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsSk {
+		if v == nil {
+			return nil
+		}
+		return v.Sk
+	}).(TaxRegistrationCountryOptionsSkPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Sn() TaxRegistrationCountryOptionsSnPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsSn {
+		if v == nil {
+			return nil
+		}
+		return v.Sn
+	}).(TaxRegistrationCountryOptionsSnPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Sr() TaxRegistrationCountryOptionsSrPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsSr {
+		if v == nil {
+			return nil
+		}
+		return v.Sr
+	}).(TaxRegistrationCountryOptionsSrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Th() TaxRegistrationCountryOptionsThPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsTh {
+		if v == nil {
+			return nil
+		}
+		return v.Th
+	}).(TaxRegistrationCountryOptionsThPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Tj() TaxRegistrationCountryOptionsTjPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsTj {
+		if v == nil {
+			return nil
+		}
+		return v.Tj
+	}).(TaxRegistrationCountryOptionsTjPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Tr() TaxRegistrationCountryOptionsTrPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsTr {
+		if v == nil {
+			return nil
+		}
+		return v.Tr
+	}).(TaxRegistrationCountryOptionsTrPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Tw() TaxRegistrationCountryOptionsTwPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsTw {
+		if v == nil {
+			return nil
+		}
+		return v.Tw
+	}).(TaxRegistrationCountryOptionsTwPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Tz() TaxRegistrationCountryOptionsTzPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsTz {
+		if v == nil {
+			return nil
+		}
+		return v.Tz
+	}).(TaxRegistrationCountryOptionsTzPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ua() TaxRegistrationCountryOptionsUaPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsUa {
+		if v == nil {
+			return nil
+		}
+		return v.Ua
+	}).(TaxRegistrationCountryOptionsUaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Ug() TaxRegistrationCountryOptionsUgPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsUg {
+		if v == nil {
+			return nil
+		}
+		return v.Ug
+	}).(TaxRegistrationCountryOptionsUgPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Us() TaxRegistrationCountryOptionsUsPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsUs {
+		if v == nil {
+			return nil
+		}
+		return v.Us
+	}).(TaxRegistrationCountryOptionsUsPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Uy() TaxRegistrationCountryOptionsUyPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsUy {
+		if v == nil {
+			return nil
+		}
+		return v.Uy
+	}).(TaxRegistrationCountryOptionsUyPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Uz() TaxRegistrationCountryOptionsUzPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsUz {
+		if v == nil {
+			return nil
+		}
+		return v.Uz
+	}).(TaxRegistrationCountryOptionsUzPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Vn() TaxRegistrationCountryOptionsVnPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsVn {
+		if v == nil {
+			return nil
+		}
+		return v.Vn
+	}).(TaxRegistrationCountryOptionsVnPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Za() TaxRegistrationCountryOptionsZaPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsZa {
+		if v == nil {
+			return nil
+		}
+		return v.Za
+	}).(TaxRegistrationCountryOptionsZaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Zm() TaxRegistrationCountryOptionsZmPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsZm {
+		if v == nil {
+			return nil
+		}
+		return v.Zm
+	}).(TaxRegistrationCountryOptionsZmPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsPtrOutput) Zw() TaxRegistrationCountryOptionsZwPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptions) *TaxRegistrationCountryOptionsZw {
+		if v == nil {
+			return nil
+		}
+		return v.Zw
+	}).(TaxRegistrationCountryOptionsZwPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAe struct {
+	Standard *TaxRegistrationCountryOptionsAeStandard `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsAeInput is an input type that accepts TaxRegistrationCountryOptionsAeArgs and TaxRegistrationCountryOptionsAeOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAeInput` via:
+//
+//	TaxRegistrationCountryOptionsAeArgs{...}
+type TaxRegistrationCountryOptionsAeInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAeOutput() TaxRegistrationCountryOptionsAeOutput
+	ToTaxRegistrationCountryOptionsAeOutputWithContext(context.Context) TaxRegistrationCountryOptionsAeOutput
+}
+
+type TaxRegistrationCountryOptionsAeArgs struct {
+	Standard TaxRegistrationCountryOptionsAeStandardPtrInput `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsAeArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAe)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsAeArgs) ToTaxRegistrationCountryOptionsAeOutput() TaxRegistrationCountryOptionsAeOutput {
+	return i.ToTaxRegistrationCountryOptionsAeOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAeArgs) ToTaxRegistrationCountryOptionsAeOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAeOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAeOutput)
+}
+
+func (i TaxRegistrationCountryOptionsAeArgs) ToTaxRegistrationCountryOptionsAePtrOutput() TaxRegistrationCountryOptionsAePtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAePtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAeArgs) ToTaxRegistrationCountryOptionsAePtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAePtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAeOutput).ToTaxRegistrationCountryOptionsAePtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsAePtrInput is an input type that accepts TaxRegistrationCountryOptionsAeArgs, TaxRegistrationCountryOptionsAePtr and TaxRegistrationCountryOptionsAePtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAePtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsAeArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsAePtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAePtrOutput() TaxRegistrationCountryOptionsAePtrOutput
+	ToTaxRegistrationCountryOptionsAePtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsAePtrOutput
+}
+
+type taxRegistrationCountryOptionsAePtrType TaxRegistrationCountryOptionsAeArgs
+
+func TaxRegistrationCountryOptionsAePtr(v *TaxRegistrationCountryOptionsAeArgs) TaxRegistrationCountryOptionsAePtrInput {
+	return (*taxRegistrationCountryOptionsAePtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsAePtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAe)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsAePtrType) ToTaxRegistrationCountryOptionsAePtrOutput() TaxRegistrationCountryOptionsAePtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAePtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsAePtrType) ToTaxRegistrationCountryOptionsAePtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAePtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAePtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAeOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAeOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAe)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAeOutput) ToTaxRegistrationCountryOptionsAeOutput() TaxRegistrationCountryOptionsAeOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAeOutput) ToTaxRegistrationCountryOptionsAeOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAeOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAeOutput) ToTaxRegistrationCountryOptionsAePtrOutput() TaxRegistrationCountryOptionsAePtrOutput {
+	return o.ToTaxRegistrationCountryOptionsAePtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsAeOutput) ToTaxRegistrationCountryOptionsAePtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAePtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsAe) *TaxRegistrationCountryOptionsAe {
+		return &v
+	}).(TaxRegistrationCountryOptionsAePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsAeOutput) Standard() TaxRegistrationCountryOptionsAeStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAe) *TaxRegistrationCountryOptionsAeStandard { return v.Standard }).(TaxRegistrationCountryOptionsAeStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsAeOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAe) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsAePtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAePtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAe)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAePtrOutput) ToTaxRegistrationCountryOptionsAePtrOutput() TaxRegistrationCountryOptionsAePtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAePtrOutput) ToTaxRegistrationCountryOptionsAePtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAePtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAePtrOutput) Elem() TaxRegistrationCountryOptionsAeOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAe) TaxRegistrationCountryOptionsAe {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsAe
+		return ret
+	}).(TaxRegistrationCountryOptionsAeOutput)
+}
+
+func (o TaxRegistrationCountryOptionsAePtrOutput) Standard() TaxRegistrationCountryOptionsAeStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAe) *TaxRegistrationCountryOptionsAeStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsAeStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsAePtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAe) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAeStandard struct {
+	// Place of supply scheme used in an Default standard registration.
+	PlaceOfSupplyScheme *string `pulumi:"placeOfSupplyScheme"`
+}
+
+// TaxRegistrationCountryOptionsAeStandardInput is an input type that accepts TaxRegistrationCountryOptionsAeStandardArgs and TaxRegistrationCountryOptionsAeStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAeStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsAeStandardArgs{...}
+type TaxRegistrationCountryOptionsAeStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAeStandardOutput() TaxRegistrationCountryOptionsAeStandardOutput
+	ToTaxRegistrationCountryOptionsAeStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsAeStandardOutput
+}
+
+type TaxRegistrationCountryOptionsAeStandardArgs struct {
+	// Place of supply scheme used in an Default standard registration.
+	PlaceOfSupplyScheme pulumi.StringPtrInput `pulumi:"placeOfSupplyScheme"`
+}
+
+func (TaxRegistrationCountryOptionsAeStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAeStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsAeStandardArgs) ToTaxRegistrationCountryOptionsAeStandardOutput() TaxRegistrationCountryOptionsAeStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsAeStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAeStandardArgs) ToTaxRegistrationCountryOptionsAeStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAeStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAeStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsAeStandardArgs) ToTaxRegistrationCountryOptionsAeStandardPtrOutput() TaxRegistrationCountryOptionsAeStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAeStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAeStandardArgs) ToTaxRegistrationCountryOptionsAeStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAeStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAeStandardOutput).ToTaxRegistrationCountryOptionsAeStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsAeStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsAeStandardArgs, TaxRegistrationCountryOptionsAeStandardPtr and TaxRegistrationCountryOptionsAeStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAeStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsAeStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsAeStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAeStandardPtrOutput() TaxRegistrationCountryOptionsAeStandardPtrOutput
+	ToTaxRegistrationCountryOptionsAeStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsAeStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsAeStandardPtrType TaxRegistrationCountryOptionsAeStandardArgs
+
+func TaxRegistrationCountryOptionsAeStandardPtr(v *TaxRegistrationCountryOptionsAeStandardArgs) TaxRegistrationCountryOptionsAeStandardPtrInput {
+	return (*taxRegistrationCountryOptionsAeStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsAeStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAeStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsAeStandardPtrType) ToTaxRegistrationCountryOptionsAeStandardPtrOutput() TaxRegistrationCountryOptionsAeStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAeStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsAeStandardPtrType) ToTaxRegistrationCountryOptionsAeStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAeStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAeStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAeStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAeStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAeStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAeStandardOutput) ToTaxRegistrationCountryOptionsAeStandardOutput() TaxRegistrationCountryOptionsAeStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAeStandardOutput) ToTaxRegistrationCountryOptionsAeStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAeStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAeStandardOutput) ToTaxRegistrationCountryOptionsAeStandardPtrOutput() TaxRegistrationCountryOptionsAeStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsAeStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsAeStandardOutput) ToTaxRegistrationCountryOptionsAeStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAeStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsAeStandard) *TaxRegistrationCountryOptionsAeStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsAeStandardPtrOutput)
+}
+
+// Place of supply scheme used in an Default standard registration.
+func (o TaxRegistrationCountryOptionsAeStandardOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAeStandard) *string { return v.PlaceOfSupplyScheme }).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAeStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAeStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAeStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAeStandardPtrOutput) ToTaxRegistrationCountryOptionsAeStandardPtrOutput() TaxRegistrationCountryOptionsAeStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAeStandardPtrOutput) ToTaxRegistrationCountryOptionsAeStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAeStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAeStandardPtrOutput) Elem() TaxRegistrationCountryOptionsAeStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAeStandard) TaxRegistrationCountryOptionsAeStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsAeStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsAeStandardOutput)
+}
+
+// Place of supply scheme used in an Default standard registration.
+func (o TaxRegistrationCountryOptionsAeStandardPtrOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAeStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PlaceOfSupplyScheme
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAl struct {
+	// Options for the standard registration.
+	Standard *TaxRegistrationCountryOptionsAlStandard `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsAlInput is an input type that accepts TaxRegistrationCountryOptionsAlArgs and TaxRegistrationCountryOptionsAlOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAlInput` via:
+//
+//	TaxRegistrationCountryOptionsAlArgs{...}
+type TaxRegistrationCountryOptionsAlInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAlOutput() TaxRegistrationCountryOptionsAlOutput
+	ToTaxRegistrationCountryOptionsAlOutputWithContext(context.Context) TaxRegistrationCountryOptionsAlOutput
+}
+
+type TaxRegistrationCountryOptionsAlArgs struct {
+	// Options for the standard registration.
+	Standard TaxRegistrationCountryOptionsAlStandardPtrInput `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsAlArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAl)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsAlArgs) ToTaxRegistrationCountryOptionsAlOutput() TaxRegistrationCountryOptionsAlOutput {
+	return i.ToTaxRegistrationCountryOptionsAlOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAlArgs) ToTaxRegistrationCountryOptionsAlOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAlOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAlOutput)
+}
+
+func (i TaxRegistrationCountryOptionsAlArgs) ToTaxRegistrationCountryOptionsAlPtrOutput() TaxRegistrationCountryOptionsAlPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAlPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAlArgs) ToTaxRegistrationCountryOptionsAlPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAlPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAlOutput).ToTaxRegistrationCountryOptionsAlPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsAlPtrInput is an input type that accepts TaxRegistrationCountryOptionsAlArgs, TaxRegistrationCountryOptionsAlPtr and TaxRegistrationCountryOptionsAlPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAlPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsAlArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsAlPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAlPtrOutput() TaxRegistrationCountryOptionsAlPtrOutput
+	ToTaxRegistrationCountryOptionsAlPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsAlPtrOutput
+}
+
+type taxRegistrationCountryOptionsAlPtrType TaxRegistrationCountryOptionsAlArgs
+
+func TaxRegistrationCountryOptionsAlPtr(v *TaxRegistrationCountryOptionsAlArgs) TaxRegistrationCountryOptionsAlPtrInput {
+	return (*taxRegistrationCountryOptionsAlPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsAlPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAl)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsAlPtrType) ToTaxRegistrationCountryOptionsAlPtrOutput() TaxRegistrationCountryOptionsAlPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAlPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsAlPtrType) ToTaxRegistrationCountryOptionsAlPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAlPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAlPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAlOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAlOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAl)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAlOutput) ToTaxRegistrationCountryOptionsAlOutput() TaxRegistrationCountryOptionsAlOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAlOutput) ToTaxRegistrationCountryOptionsAlOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAlOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAlOutput) ToTaxRegistrationCountryOptionsAlPtrOutput() TaxRegistrationCountryOptionsAlPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsAlPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsAlOutput) ToTaxRegistrationCountryOptionsAlPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAlPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsAl) *TaxRegistrationCountryOptionsAl {
+		return &v
+	}).(TaxRegistrationCountryOptionsAlPtrOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsAlOutput) Standard() TaxRegistrationCountryOptionsAlStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAl) *TaxRegistrationCountryOptionsAlStandard { return v.Standard }).(TaxRegistrationCountryOptionsAlStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsAlOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAl) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsAlPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAlPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAl)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAlPtrOutput) ToTaxRegistrationCountryOptionsAlPtrOutput() TaxRegistrationCountryOptionsAlPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAlPtrOutput) ToTaxRegistrationCountryOptionsAlPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAlPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAlPtrOutput) Elem() TaxRegistrationCountryOptionsAlOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAl) TaxRegistrationCountryOptionsAl {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsAl
+		return ret
+	}).(TaxRegistrationCountryOptionsAlOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsAlPtrOutput) Standard() TaxRegistrationCountryOptionsAlStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAl) *TaxRegistrationCountryOptionsAlStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsAlStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsAlPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAl) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAlStandard struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme *string `pulumi:"placeOfSupplyScheme"`
+}
+
+// TaxRegistrationCountryOptionsAlStandardInput is an input type that accepts TaxRegistrationCountryOptionsAlStandardArgs and TaxRegistrationCountryOptionsAlStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAlStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsAlStandardArgs{...}
+type TaxRegistrationCountryOptionsAlStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAlStandardOutput() TaxRegistrationCountryOptionsAlStandardOutput
+	ToTaxRegistrationCountryOptionsAlStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsAlStandardOutput
+}
+
+type TaxRegistrationCountryOptionsAlStandardArgs struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme pulumi.StringPtrInput `pulumi:"placeOfSupplyScheme"`
+}
+
+func (TaxRegistrationCountryOptionsAlStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAlStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsAlStandardArgs) ToTaxRegistrationCountryOptionsAlStandardOutput() TaxRegistrationCountryOptionsAlStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsAlStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAlStandardArgs) ToTaxRegistrationCountryOptionsAlStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAlStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAlStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsAlStandardArgs) ToTaxRegistrationCountryOptionsAlStandardPtrOutput() TaxRegistrationCountryOptionsAlStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAlStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAlStandardArgs) ToTaxRegistrationCountryOptionsAlStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAlStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAlStandardOutput).ToTaxRegistrationCountryOptionsAlStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsAlStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsAlStandardArgs, TaxRegistrationCountryOptionsAlStandardPtr and TaxRegistrationCountryOptionsAlStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAlStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsAlStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsAlStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAlStandardPtrOutput() TaxRegistrationCountryOptionsAlStandardPtrOutput
+	ToTaxRegistrationCountryOptionsAlStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsAlStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsAlStandardPtrType TaxRegistrationCountryOptionsAlStandardArgs
+
+func TaxRegistrationCountryOptionsAlStandardPtr(v *TaxRegistrationCountryOptionsAlStandardArgs) TaxRegistrationCountryOptionsAlStandardPtrInput {
+	return (*taxRegistrationCountryOptionsAlStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsAlStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAlStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsAlStandardPtrType) ToTaxRegistrationCountryOptionsAlStandardPtrOutput() TaxRegistrationCountryOptionsAlStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAlStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsAlStandardPtrType) ToTaxRegistrationCountryOptionsAlStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAlStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAlStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAlStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAlStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAlStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAlStandardOutput) ToTaxRegistrationCountryOptionsAlStandardOutput() TaxRegistrationCountryOptionsAlStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAlStandardOutput) ToTaxRegistrationCountryOptionsAlStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAlStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAlStandardOutput) ToTaxRegistrationCountryOptionsAlStandardPtrOutput() TaxRegistrationCountryOptionsAlStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsAlStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsAlStandardOutput) ToTaxRegistrationCountryOptionsAlStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAlStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsAlStandard) *TaxRegistrationCountryOptionsAlStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsAlStandardPtrOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsAlStandardOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAlStandard) *string { return v.PlaceOfSupplyScheme }).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAlStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAlStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAlStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAlStandardPtrOutput) ToTaxRegistrationCountryOptionsAlStandardPtrOutput() TaxRegistrationCountryOptionsAlStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAlStandardPtrOutput) ToTaxRegistrationCountryOptionsAlStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAlStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAlStandardPtrOutput) Elem() TaxRegistrationCountryOptionsAlStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAlStandard) TaxRegistrationCountryOptionsAlStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsAlStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsAlStandardOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsAlStandardPtrOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAlStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PlaceOfSupplyScheme
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAm struct {
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsAmInput is an input type that accepts TaxRegistrationCountryOptionsAmArgs and TaxRegistrationCountryOptionsAmOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAmInput` via:
+//
+//	TaxRegistrationCountryOptionsAmArgs{...}
+type TaxRegistrationCountryOptionsAmInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAmOutput() TaxRegistrationCountryOptionsAmOutput
+	ToTaxRegistrationCountryOptionsAmOutputWithContext(context.Context) TaxRegistrationCountryOptionsAmOutput
+}
+
+type TaxRegistrationCountryOptionsAmArgs struct {
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsAmArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAm)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsAmArgs) ToTaxRegistrationCountryOptionsAmOutput() TaxRegistrationCountryOptionsAmOutput {
+	return i.ToTaxRegistrationCountryOptionsAmOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAmArgs) ToTaxRegistrationCountryOptionsAmOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAmOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAmOutput)
+}
+
+func (i TaxRegistrationCountryOptionsAmArgs) ToTaxRegistrationCountryOptionsAmPtrOutput() TaxRegistrationCountryOptionsAmPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAmPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAmArgs) ToTaxRegistrationCountryOptionsAmPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAmPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAmOutput).ToTaxRegistrationCountryOptionsAmPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsAmPtrInput is an input type that accepts TaxRegistrationCountryOptionsAmArgs, TaxRegistrationCountryOptionsAmPtr and TaxRegistrationCountryOptionsAmPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAmPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsAmArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsAmPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAmPtrOutput() TaxRegistrationCountryOptionsAmPtrOutput
+	ToTaxRegistrationCountryOptionsAmPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsAmPtrOutput
+}
+
+type taxRegistrationCountryOptionsAmPtrType TaxRegistrationCountryOptionsAmArgs
+
+func TaxRegistrationCountryOptionsAmPtr(v *TaxRegistrationCountryOptionsAmArgs) TaxRegistrationCountryOptionsAmPtrInput {
+	return (*taxRegistrationCountryOptionsAmPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsAmPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAm)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsAmPtrType) ToTaxRegistrationCountryOptionsAmPtrOutput() TaxRegistrationCountryOptionsAmPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAmPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsAmPtrType) ToTaxRegistrationCountryOptionsAmPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAmPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAmPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAmOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAmOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAm)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAmOutput) ToTaxRegistrationCountryOptionsAmOutput() TaxRegistrationCountryOptionsAmOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAmOutput) ToTaxRegistrationCountryOptionsAmOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAmOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAmOutput) ToTaxRegistrationCountryOptionsAmPtrOutput() TaxRegistrationCountryOptionsAmPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsAmPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsAmOutput) ToTaxRegistrationCountryOptionsAmPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAmPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsAm) *TaxRegistrationCountryOptionsAm {
+		return &v
+	}).(TaxRegistrationCountryOptionsAmPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsAmOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAm) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsAmPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAmPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAm)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAmPtrOutput) ToTaxRegistrationCountryOptionsAmPtrOutput() TaxRegistrationCountryOptionsAmPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAmPtrOutput) ToTaxRegistrationCountryOptionsAmPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAmPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAmPtrOutput) Elem() TaxRegistrationCountryOptionsAmOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAm) TaxRegistrationCountryOptionsAm {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsAm
+		return ret
+	}).(TaxRegistrationCountryOptionsAmOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsAmPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAm) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAo struct {
+	// Options for the standard registration.
+	Standard *TaxRegistrationCountryOptionsAoStandard `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsAoInput is an input type that accepts TaxRegistrationCountryOptionsAoArgs and TaxRegistrationCountryOptionsAoOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAoInput` via:
+//
+//	TaxRegistrationCountryOptionsAoArgs{...}
+type TaxRegistrationCountryOptionsAoInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAoOutput() TaxRegistrationCountryOptionsAoOutput
+	ToTaxRegistrationCountryOptionsAoOutputWithContext(context.Context) TaxRegistrationCountryOptionsAoOutput
+}
+
+type TaxRegistrationCountryOptionsAoArgs struct {
+	// Options for the standard registration.
+	Standard TaxRegistrationCountryOptionsAoStandardPtrInput `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsAoArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAo)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsAoArgs) ToTaxRegistrationCountryOptionsAoOutput() TaxRegistrationCountryOptionsAoOutput {
+	return i.ToTaxRegistrationCountryOptionsAoOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAoArgs) ToTaxRegistrationCountryOptionsAoOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAoOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAoOutput)
+}
+
+func (i TaxRegistrationCountryOptionsAoArgs) ToTaxRegistrationCountryOptionsAoPtrOutput() TaxRegistrationCountryOptionsAoPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAoPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAoArgs) ToTaxRegistrationCountryOptionsAoPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAoPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAoOutput).ToTaxRegistrationCountryOptionsAoPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsAoPtrInput is an input type that accepts TaxRegistrationCountryOptionsAoArgs, TaxRegistrationCountryOptionsAoPtr and TaxRegistrationCountryOptionsAoPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAoPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsAoArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsAoPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAoPtrOutput() TaxRegistrationCountryOptionsAoPtrOutput
+	ToTaxRegistrationCountryOptionsAoPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsAoPtrOutput
+}
+
+type taxRegistrationCountryOptionsAoPtrType TaxRegistrationCountryOptionsAoArgs
+
+func TaxRegistrationCountryOptionsAoPtr(v *TaxRegistrationCountryOptionsAoArgs) TaxRegistrationCountryOptionsAoPtrInput {
+	return (*taxRegistrationCountryOptionsAoPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsAoPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAo)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsAoPtrType) ToTaxRegistrationCountryOptionsAoPtrOutput() TaxRegistrationCountryOptionsAoPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAoPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsAoPtrType) ToTaxRegistrationCountryOptionsAoPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAoPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAoPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAoOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAoOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAo)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAoOutput) ToTaxRegistrationCountryOptionsAoOutput() TaxRegistrationCountryOptionsAoOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAoOutput) ToTaxRegistrationCountryOptionsAoOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAoOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAoOutput) ToTaxRegistrationCountryOptionsAoPtrOutput() TaxRegistrationCountryOptionsAoPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsAoPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsAoOutput) ToTaxRegistrationCountryOptionsAoPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAoPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsAo) *TaxRegistrationCountryOptionsAo {
+		return &v
+	}).(TaxRegistrationCountryOptionsAoPtrOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsAoOutput) Standard() TaxRegistrationCountryOptionsAoStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAo) *TaxRegistrationCountryOptionsAoStandard { return v.Standard }).(TaxRegistrationCountryOptionsAoStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsAoOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAo) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsAoPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAoPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAo)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAoPtrOutput) ToTaxRegistrationCountryOptionsAoPtrOutput() TaxRegistrationCountryOptionsAoPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAoPtrOutput) ToTaxRegistrationCountryOptionsAoPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAoPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAoPtrOutput) Elem() TaxRegistrationCountryOptionsAoOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAo) TaxRegistrationCountryOptionsAo {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsAo
+		return ret
+	}).(TaxRegistrationCountryOptionsAoOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsAoPtrOutput) Standard() TaxRegistrationCountryOptionsAoStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAo) *TaxRegistrationCountryOptionsAoStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsAoStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsAoPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAo) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAoStandard struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme *string `pulumi:"placeOfSupplyScheme"`
+}
+
+// TaxRegistrationCountryOptionsAoStandardInput is an input type that accepts TaxRegistrationCountryOptionsAoStandardArgs and TaxRegistrationCountryOptionsAoStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAoStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsAoStandardArgs{...}
+type TaxRegistrationCountryOptionsAoStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAoStandardOutput() TaxRegistrationCountryOptionsAoStandardOutput
+	ToTaxRegistrationCountryOptionsAoStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsAoStandardOutput
+}
+
+type TaxRegistrationCountryOptionsAoStandardArgs struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme pulumi.StringPtrInput `pulumi:"placeOfSupplyScheme"`
+}
+
+func (TaxRegistrationCountryOptionsAoStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAoStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsAoStandardArgs) ToTaxRegistrationCountryOptionsAoStandardOutput() TaxRegistrationCountryOptionsAoStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsAoStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAoStandardArgs) ToTaxRegistrationCountryOptionsAoStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAoStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAoStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsAoStandardArgs) ToTaxRegistrationCountryOptionsAoStandardPtrOutput() TaxRegistrationCountryOptionsAoStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAoStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAoStandardArgs) ToTaxRegistrationCountryOptionsAoStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAoStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAoStandardOutput).ToTaxRegistrationCountryOptionsAoStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsAoStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsAoStandardArgs, TaxRegistrationCountryOptionsAoStandardPtr and TaxRegistrationCountryOptionsAoStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAoStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsAoStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsAoStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAoStandardPtrOutput() TaxRegistrationCountryOptionsAoStandardPtrOutput
+	ToTaxRegistrationCountryOptionsAoStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsAoStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsAoStandardPtrType TaxRegistrationCountryOptionsAoStandardArgs
+
+func TaxRegistrationCountryOptionsAoStandardPtr(v *TaxRegistrationCountryOptionsAoStandardArgs) TaxRegistrationCountryOptionsAoStandardPtrInput {
+	return (*taxRegistrationCountryOptionsAoStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsAoStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAoStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsAoStandardPtrType) ToTaxRegistrationCountryOptionsAoStandardPtrOutput() TaxRegistrationCountryOptionsAoStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAoStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsAoStandardPtrType) ToTaxRegistrationCountryOptionsAoStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAoStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAoStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAoStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAoStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAoStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAoStandardOutput) ToTaxRegistrationCountryOptionsAoStandardOutput() TaxRegistrationCountryOptionsAoStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAoStandardOutput) ToTaxRegistrationCountryOptionsAoStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAoStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAoStandardOutput) ToTaxRegistrationCountryOptionsAoStandardPtrOutput() TaxRegistrationCountryOptionsAoStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsAoStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsAoStandardOutput) ToTaxRegistrationCountryOptionsAoStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAoStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsAoStandard) *TaxRegistrationCountryOptionsAoStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsAoStandardPtrOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsAoStandardOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAoStandard) *string { return v.PlaceOfSupplyScheme }).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAoStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAoStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAoStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAoStandardPtrOutput) ToTaxRegistrationCountryOptionsAoStandardPtrOutput() TaxRegistrationCountryOptionsAoStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAoStandardPtrOutput) ToTaxRegistrationCountryOptionsAoStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAoStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAoStandardPtrOutput) Elem() TaxRegistrationCountryOptionsAoStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAoStandard) TaxRegistrationCountryOptionsAoStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsAoStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsAoStandardOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsAoStandardPtrOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAoStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PlaceOfSupplyScheme
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAt struct {
+	Standard *TaxRegistrationCountryOptionsAtStandard `pulumi:"standard"`
+	// Type of registration in an EU country.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsAtInput is an input type that accepts TaxRegistrationCountryOptionsAtArgs and TaxRegistrationCountryOptionsAtOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAtInput` via:
+//
+//	TaxRegistrationCountryOptionsAtArgs{...}
+type TaxRegistrationCountryOptionsAtInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAtOutput() TaxRegistrationCountryOptionsAtOutput
+	ToTaxRegistrationCountryOptionsAtOutputWithContext(context.Context) TaxRegistrationCountryOptionsAtOutput
+}
+
+type TaxRegistrationCountryOptionsAtArgs struct {
+	Standard TaxRegistrationCountryOptionsAtStandardPtrInput `pulumi:"standard"`
+	// Type of registration in an EU country.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsAtArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAt)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsAtArgs) ToTaxRegistrationCountryOptionsAtOutput() TaxRegistrationCountryOptionsAtOutput {
+	return i.ToTaxRegistrationCountryOptionsAtOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAtArgs) ToTaxRegistrationCountryOptionsAtOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAtOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAtOutput)
+}
+
+func (i TaxRegistrationCountryOptionsAtArgs) ToTaxRegistrationCountryOptionsAtPtrOutput() TaxRegistrationCountryOptionsAtPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAtPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAtArgs) ToTaxRegistrationCountryOptionsAtPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAtPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAtOutput).ToTaxRegistrationCountryOptionsAtPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsAtPtrInput is an input type that accepts TaxRegistrationCountryOptionsAtArgs, TaxRegistrationCountryOptionsAtPtr and TaxRegistrationCountryOptionsAtPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAtPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsAtArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsAtPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAtPtrOutput() TaxRegistrationCountryOptionsAtPtrOutput
+	ToTaxRegistrationCountryOptionsAtPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsAtPtrOutput
+}
+
+type taxRegistrationCountryOptionsAtPtrType TaxRegistrationCountryOptionsAtArgs
+
+func TaxRegistrationCountryOptionsAtPtr(v *TaxRegistrationCountryOptionsAtArgs) TaxRegistrationCountryOptionsAtPtrInput {
+	return (*taxRegistrationCountryOptionsAtPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsAtPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAt)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsAtPtrType) ToTaxRegistrationCountryOptionsAtPtrOutput() TaxRegistrationCountryOptionsAtPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAtPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsAtPtrType) ToTaxRegistrationCountryOptionsAtPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAtPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAtPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAtOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAtOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAt)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAtOutput) ToTaxRegistrationCountryOptionsAtOutput() TaxRegistrationCountryOptionsAtOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAtOutput) ToTaxRegistrationCountryOptionsAtOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAtOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAtOutput) ToTaxRegistrationCountryOptionsAtPtrOutput() TaxRegistrationCountryOptionsAtPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsAtPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsAtOutput) ToTaxRegistrationCountryOptionsAtPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAtPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsAt) *TaxRegistrationCountryOptionsAt {
+		return &v
+	}).(TaxRegistrationCountryOptionsAtPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsAtOutput) Standard() TaxRegistrationCountryOptionsAtStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAt) *TaxRegistrationCountryOptionsAtStandard { return v.Standard }).(TaxRegistrationCountryOptionsAtStandardPtrOutput)
+}
+
+// Type of registration in an EU country.
+func (o TaxRegistrationCountryOptionsAtOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAt) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsAtPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAtPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAt)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAtPtrOutput) ToTaxRegistrationCountryOptionsAtPtrOutput() TaxRegistrationCountryOptionsAtPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAtPtrOutput) ToTaxRegistrationCountryOptionsAtPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAtPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAtPtrOutput) Elem() TaxRegistrationCountryOptionsAtOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAt) TaxRegistrationCountryOptionsAt {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsAt
+		return ret
+	}).(TaxRegistrationCountryOptionsAtOutput)
+}
+
+func (o TaxRegistrationCountryOptionsAtPtrOutput) Standard() TaxRegistrationCountryOptionsAtStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAt) *TaxRegistrationCountryOptionsAtStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsAtStandardPtrOutput)
+}
+
+// Type of registration in an EU country.
+func (o TaxRegistrationCountryOptionsAtPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAt) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAtStandard struct {
+	// Place of supply scheme used in an EU standard registration.
+	PlaceOfSupplyScheme string `pulumi:"placeOfSupplyScheme"`
+}
+
+// TaxRegistrationCountryOptionsAtStandardInput is an input type that accepts TaxRegistrationCountryOptionsAtStandardArgs and TaxRegistrationCountryOptionsAtStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAtStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsAtStandardArgs{...}
+type TaxRegistrationCountryOptionsAtStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAtStandardOutput() TaxRegistrationCountryOptionsAtStandardOutput
+	ToTaxRegistrationCountryOptionsAtStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsAtStandardOutput
+}
+
+type TaxRegistrationCountryOptionsAtStandardArgs struct {
+	// Place of supply scheme used in an EU standard registration.
+	PlaceOfSupplyScheme pulumi.StringInput `pulumi:"placeOfSupplyScheme"`
+}
+
+func (TaxRegistrationCountryOptionsAtStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAtStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsAtStandardArgs) ToTaxRegistrationCountryOptionsAtStandardOutput() TaxRegistrationCountryOptionsAtStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsAtStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAtStandardArgs) ToTaxRegistrationCountryOptionsAtStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAtStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAtStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsAtStandardArgs) ToTaxRegistrationCountryOptionsAtStandardPtrOutput() TaxRegistrationCountryOptionsAtStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAtStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAtStandardArgs) ToTaxRegistrationCountryOptionsAtStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAtStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAtStandardOutput).ToTaxRegistrationCountryOptionsAtStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsAtStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsAtStandardArgs, TaxRegistrationCountryOptionsAtStandardPtr and TaxRegistrationCountryOptionsAtStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAtStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsAtStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsAtStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAtStandardPtrOutput() TaxRegistrationCountryOptionsAtStandardPtrOutput
+	ToTaxRegistrationCountryOptionsAtStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsAtStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsAtStandardPtrType TaxRegistrationCountryOptionsAtStandardArgs
+
+func TaxRegistrationCountryOptionsAtStandardPtr(v *TaxRegistrationCountryOptionsAtStandardArgs) TaxRegistrationCountryOptionsAtStandardPtrInput {
+	return (*taxRegistrationCountryOptionsAtStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsAtStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAtStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsAtStandardPtrType) ToTaxRegistrationCountryOptionsAtStandardPtrOutput() TaxRegistrationCountryOptionsAtStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAtStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsAtStandardPtrType) ToTaxRegistrationCountryOptionsAtStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAtStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAtStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAtStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAtStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAtStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAtStandardOutput) ToTaxRegistrationCountryOptionsAtStandardOutput() TaxRegistrationCountryOptionsAtStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAtStandardOutput) ToTaxRegistrationCountryOptionsAtStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAtStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAtStandardOutput) ToTaxRegistrationCountryOptionsAtStandardPtrOutput() TaxRegistrationCountryOptionsAtStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsAtStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsAtStandardOutput) ToTaxRegistrationCountryOptionsAtStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAtStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsAtStandard) *TaxRegistrationCountryOptionsAtStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsAtStandardPtrOutput)
+}
+
+// Place of supply scheme used in an EU standard registration.
+func (o TaxRegistrationCountryOptionsAtStandardOutput) PlaceOfSupplyScheme() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAtStandard) string { return v.PlaceOfSupplyScheme }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsAtStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAtStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAtStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAtStandardPtrOutput) ToTaxRegistrationCountryOptionsAtStandardPtrOutput() TaxRegistrationCountryOptionsAtStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAtStandardPtrOutput) ToTaxRegistrationCountryOptionsAtStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAtStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAtStandardPtrOutput) Elem() TaxRegistrationCountryOptionsAtStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAtStandard) TaxRegistrationCountryOptionsAtStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsAtStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsAtStandardOutput)
+}
+
+// Place of supply scheme used in an EU standard registration.
+func (o TaxRegistrationCountryOptionsAtStandardPtrOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAtStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.PlaceOfSupplyScheme
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAu struct {
+	Standard *TaxRegistrationCountryOptionsAuStandard `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsAuInput is an input type that accepts TaxRegistrationCountryOptionsAuArgs and TaxRegistrationCountryOptionsAuOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAuInput` via:
+//
+//	TaxRegistrationCountryOptionsAuArgs{...}
+type TaxRegistrationCountryOptionsAuInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAuOutput() TaxRegistrationCountryOptionsAuOutput
+	ToTaxRegistrationCountryOptionsAuOutputWithContext(context.Context) TaxRegistrationCountryOptionsAuOutput
+}
+
+type TaxRegistrationCountryOptionsAuArgs struct {
+	Standard TaxRegistrationCountryOptionsAuStandardPtrInput `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsAuArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAu)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsAuArgs) ToTaxRegistrationCountryOptionsAuOutput() TaxRegistrationCountryOptionsAuOutput {
+	return i.ToTaxRegistrationCountryOptionsAuOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAuArgs) ToTaxRegistrationCountryOptionsAuOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAuOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAuOutput)
+}
+
+func (i TaxRegistrationCountryOptionsAuArgs) ToTaxRegistrationCountryOptionsAuPtrOutput() TaxRegistrationCountryOptionsAuPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAuPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAuArgs) ToTaxRegistrationCountryOptionsAuPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAuPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAuOutput).ToTaxRegistrationCountryOptionsAuPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsAuPtrInput is an input type that accepts TaxRegistrationCountryOptionsAuArgs, TaxRegistrationCountryOptionsAuPtr and TaxRegistrationCountryOptionsAuPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAuPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsAuArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsAuPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAuPtrOutput() TaxRegistrationCountryOptionsAuPtrOutput
+	ToTaxRegistrationCountryOptionsAuPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsAuPtrOutput
+}
+
+type taxRegistrationCountryOptionsAuPtrType TaxRegistrationCountryOptionsAuArgs
+
+func TaxRegistrationCountryOptionsAuPtr(v *TaxRegistrationCountryOptionsAuArgs) TaxRegistrationCountryOptionsAuPtrInput {
+	return (*taxRegistrationCountryOptionsAuPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsAuPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAu)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsAuPtrType) ToTaxRegistrationCountryOptionsAuPtrOutput() TaxRegistrationCountryOptionsAuPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAuPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsAuPtrType) ToTaxRegistrationCountryOptionsAuPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAuPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAuPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAuOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAuOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAu)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAuOutput) ToTaxRegistrationCountryOptionsAuOutput() TaxRegistrationCountryOptionsAuOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAuOutput) ToTaxRegistrationCountryOptionsAuOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAuOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAuOutput) ToTaxRegistrationCountryOptionsAuPtrOutput() TaxRegistrationCountryOptionsAuPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsAuPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsAuOutput) ToTaxRegistrationCountryOptionsAuPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAuPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsAu) *TaxRegistrationCountryOptionsAu {
+		return &v
+	}).(TaxRegistrationCountryOptionsAuPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsAuOutput) Standard() TaxRegistrationCountryOptionsAuStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAu) *TaxRegistrationCountryOptionsAuStandard { return v.Standard }).(TaxRegistrationCountryOptionsAuStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsAuOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAu) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsAuPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAuPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAu)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAuPtrOutput) ToTaxRegistrationCountryOptionsAuPtrOutput() TaxRegistrationCountryOptionsAuPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAuPtrOutput) ToTaxRegistrationCountryOptionsAuPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAuPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAuPtrOutput) Elem() TaxRegistrationCountryOptionsAuOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAu) TaxRegistrationCountryOptionsAu {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsAu
+		return ret
+	}).(TaxRegistrationCountryOptionsAuOutput)
+}
+
+func (o TaxRegistrationCountryOptionsAuPtrOutput) Standard() TaxRegistrationCountryOptionsAuStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAu) *TaxRegistrationCountryOptionsAuStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsAuStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsAuPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAu) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAuStandard struct {
+	// Place of supply scheme used in an Default standard registration.
+	PlaceOfSupplyScheme *string `pulumi:"placeOfSupplyScheme"`
+}
+
+// TaxRegistrationCountryOptionsAuStandardInput is an input type that accepts TaxRegistrationCountryOptionsAuStandardArgs and TaxRegistrationCountryOptionsAuStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAuStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsAuStandardArgs{...}
+type TaxRegistrationCountryOptionsAuStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAuStandardOutput() TaxRegistrationCountryOptionsAuStandardOutput
+	ToTaxRegistrationCountryOptionsAuStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsAuStandardOutput
+}
+
+type TaxRegistrationCountryOptionsAuStandardArgs struct {
+	// Place of supply scheme used in an Default standard registration.
+	PlaceOfSupplyScheme pulumi.StringPtrInput `pulumi:"placeOfSupplyScheme"`
+}
+
+func (TaxRegistrationCountryOptionsAuStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAuStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsAuStandardArgs) ToTaxRegistrationCountryOptionsAuStandardOutput() TaxRegistrationCountryOptionsAuStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsAuStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAuStandardArgs) ToTaxRegistrationCountryOptionsAuStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAuStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAuStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsAuStandardArgs) ToTaxRegistrationCountryOptionsAuStandardPtrOutput() TaxRegistrationCountryOptionsAuStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAuStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAuStandardArgs) ToTaxRegistrationCountryOptionsAuStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAuStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAuStandardOutput).ToTaxRegistrationCountryOptionsAuStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsAuStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsAuStandardArgs, TaxRegistrationCountryOptionsAuStandardPtr and TaxRegistrationCountryOptionsAuStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAuStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsAuStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsAuStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAuStandardPtrOutput() TaxRegistrationCountryOptionsAuStandardPtrOutput
+	ToTaxRegistrationCountryOptionsAuStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsAuStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsAuStandardPtrType TaxRegistrationCountryOptionsAuStandardArgs
+
+func TaxRegistrationCountryOptionsAuStandardPtr(v *TaxRegistrationCountryOptionsAuStandardArgs) TaxRegistrationCountryOptionsAuStandardPtrInput {
+	return (*taxRegistrationCountryOptionsAuStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsAuStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAuStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsAuStandardPtrType) ToTaxRegistrationCountryOptionsAuStandardPtrOutput() TaxRegistrationCountryOptionsAuStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAuStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsAuStandardPtrType) ToTaxRegistrationCountryOptionsAuStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAuStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAuStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAuStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAuStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAuStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAuStandardOutput) ToTaxRegistrationCountryOptionsAuStandardOutput() TaxRegistrationCountryOptionsAuStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAuStandardOutput) ToTaxRegistrationCountryOptionsAuStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAuStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAuStandardOutput) ToTaxRegistrationCountryOptionsAuStandardPtrOutput() TaxRegistrationCountryOptionsAuStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsAuStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsAuStandardOutput) ToTaxRegistrationCountryOptionsAuStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAuStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsAuStandard) *TaxRegistrationCountryOptionsAuStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsAuStandardPtrOutput)
+}
+
+// Place of supply scheme used in an Default standard registration.
+func (o TaxRegistrationCountryOptionsAuStandardOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAuStandard) *string { return v.PlaceOfSupplyScheme }).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAuStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAuStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAuStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAuStandardPtrOutput) ToTaxRegistrationCountryOptionsAuStandardPtrOutput() TaxRegistrationCountryOptionsAuStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAuStandardPtrOutput) ToTaxRegistrationCountryOptionsAuStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAuStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAuStandardPtrOutput) Elem() TaxRegistrationCountryOptionsAuStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAuStandard) TaxRegistrationCountryOptionsAuStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsAuStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsAuStandardOutput)
+}
+
+// Place of supply scheme used in an Default standard registration.
+func (o TaxRegistrationCountryOptionsAuStandardPtrOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAuStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PlaceOfSupplyScheme
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAw struct {
+	// Options for the standard registration.
+	Standard *TaxRegistrationCountryOptionsAwStandard `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsAwInput is an input type that accepts TaxRegistrationCountryOptionsAwArgs and TaxRegistrationCountryOptionsAwOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAwInput` via:
+//
+//	TaxRegistrationCountryOptionsAwArgs{...}
+type TaxRegistrationCountryOptionsAwInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAwOutput() TaxRegistrationCountryOptionsAwOutput
+	ToTaxRegistrationCountryOptionsAwOutputWithContext(context.Context) TaxRegistrationCountryOptionsAwOutput
+}
+
+type TaxRegistrationCountryOptionsAwArgs struct {
+	// Options for the standard registration.
+	Standard TaxRegistrationCountryOptionsAwStandardPtrInput `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsAwArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAw)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsAwArgs) ToTaxRegistrationCountryOptionsAwOutput() TaxRegistrationCountryOptionsAwOutput {
+	return i.ToTaxRegistrationCountryOptionsAwOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAwArgs) ToTaxRegistrationCountryOptionsAwOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAwOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAwOutput)
+}
+
+func (i TaxRegistrationCountryOptionsAwArgs) ToTaxRegistrationCountryOptionsAwPtrOutput() TaxRegistrationCountryOptionsAwPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAwPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAwArgs) ToTaxRegistrationCountryOptionsAwPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAwPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAwOutput).ToTaxRegistrationCountryOptionsAwPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsAwPtrInput is an input type that accepts TaxRegistrationCountryOptionsAwArgs, TaxRegistrationCountryOptionsAwPtr and TaxRegistrationCountryOptionsAwPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAwPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsAwArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsAwPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAwPtrOutput() TaxRegistrationCountryOptionsAwPtrOutput
+	ToTaxRegistrationCountryOptionsAwPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsAwPtrOutput
+}
+
+type taxRegistrationCountryOptionsAwPtrType TaxRegistrationCountryOptionsAwArgs
+
+func TaxRegistrationCountryOptionsAwPtr(v *TaxRegistrationCountryOptionsAwArgs) TaxRegistrationCountryOptionsAwPtrInput {
+	return (*taxRegistrationCountryOptionsAwPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsAwPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAw)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsAwPtrType) ToTaxRegistrationCountryOptionsAwPtrOutput() TaxRegistrationCountryOptionsAwPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAwPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsAwPtrType) ToTaxRegistrationCountryOptionsAwPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAwPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAwPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAwOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAwOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAw)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAwOutput) ToTaxRegistrationCountryOptionsAwOutput() TaxRegistrationCountryOptionsAwOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAwOutput) ToTaxRegistrationCountryOptionsAwOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAwOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAwOutput) ToTaxRegistrationCountryOptionsAwPtrOutput() TaxRegistrationCountryOptionsAwPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsAwPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsAwOutput) ToTaxRegistrationCountryOptionsAwPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAwPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsAw) *TaxRegistrationCountryOptionsAw {
+		return &v
+	}).(TaxRegistrationCountryOptionsAwPtrOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsAwOutput) Standard() TaxRegistrationCountryOptionsAwStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAw) *TaxRegistrationCountryOptionsAwStandard { return v.Standard }).(TaxRegistrationCountryOptionsAwStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsAwOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAw) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsAwPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAwPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAw)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAwPtrOutput) ToTaxRegistrationCountryOptionsAwPtrOutput() TaxRegistrationCountryOptionsAwPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAwPtrOutput) ToTaxRegistrationCountryOptionsAwPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAwPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAwPtrOutput) Elem() TaxRegistrationCountryOptionsAwOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAw) TaxRegistrationCountryOptionsAw {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsAw
+		return ret
+	}).(TaxRegistrationCountryOptionsAwOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsAwPtrOutput) Standard() TaxRegistrationCountryOptionsAwStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAw) *TaxRegistrationCountryOptionsAwStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsAwStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsAwPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAw) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAwStandard struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme *string `pulumi:"placeOfSupplyScheme"`
+}
+
+// TaxRegistrationCountryOptionsAwStandardInput is an input type that accepts TaxRegistrationCountryOptionsAwStandardArgs and TaxRegistrationCountryOptionsAwStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAwStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsAwStandardArgs{...}
+type TaxRegistrationCountryOptionsAwStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAwStandardOutput() TaxRegistrationCountryOptionsAwStandardOutput
+	ToTaxRegistrationCountryOptionsAwStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsAwStandardOutput
+}
+
+type TaxRegistrationCountryOptionsAwStandardArgs struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme pulumi.StringPtrInput `pulumi:"placeOfSupplyScheme"`
+}
+
+func (TaxRegistrationCountryOptionsAwStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAwStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsAwStandardArgs) ToTaxRegistrationCountryOptionsAwStandardOutput() TaxRegistrationCountryOptionsAwStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsAwStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAwStandardArgs) ToTaxRegistrationCountryOptionsAwStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAwStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAwStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsAwStandardArgs) ToTaxRegistrationCountryOptionsAwStandardPtrOutput() TaxRegistrationCountryOptionsAwStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAwStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAwStandardArgs) ToTaxRegistrationCountryOptionsAwStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAwStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAwStandardOutput).ToTaxRegistrationCountryOptionsAwStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsAwStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsAwStandardArgs, TaxRegistrationCountryOptionsAwStandardPtr and TaxRegistrationCountryOptionsAwStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAwStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsAwStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsAwStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAwStandardPtrOutput() TaxRegistrationCountryOptionsAwStandardPtrOutput
+	ToTaxRegistrationCountryOptionsAwStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsAwStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsAwStandardPtrType TaxRegistrationCountryOptionsAwStandardArgs
+
+func TaxRegistrationCountryOptionsAwStandardPtr(v *TaxRegistrationCountryOptionsAwStandardArgs) TaxRegistrationCountryOptionsAwStandardPtrInput {
+	return (*taxRegistrationCountryOptionsAwStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsAwStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAwStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsAwStandardPtrType) ToTaxRegistrationCountryOptionsAwStandardPtrOutput() TaxRegistrationCountryOptionsAwStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAwStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsAwStandardPtrType) ToTaxRegistrationCountryOptionsAwStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAwStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAwStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAwStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAwStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAwStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAwStandardOutput) ToTaxRegistrationCountryOptionsAwStandardOutput() TaxRegistrationCountryOptionsAwStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAwStandardOutput) ToTaxRegistrationCountryOptionsAwStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAwStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAwStandardOutput) ToTaxRegistrationCountryOptionsAwStandardPtrOutput() TaxRegistrationCountryOptionsAwStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsAwStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsAwStandardOutput) ToTaxRegistrationCountryOptionsAwStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAwStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsAwStandard) *TaxRegistrationCountryOptionsAwStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsAwStandardPtrOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsAwStandardOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAwStandard) *string { return v.PlaceOfSupplyScheme }).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAwStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAwStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAwStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAwStandardPtrOutput) ToTaxRegistrationCountryOptionsAwStandardPtrOutput() TaxRegistrationCountryOptionsAwStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAwStandardPtrOutput) ToTaxRegistrationCountryOptionsAwStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAwStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAwStandardPtrOutput) Elem() TaxRegistrationCountryOptionsAwStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAwStandard) TaxRegistrationCountryOptionsAwStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsAwStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsAwStandardOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsAwStandardPtrOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAwStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PlaceOfSupplyScheme
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAz struct {
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsAzInput is an input type that accepts TaxRegistrationCountryOptionsAzArgs and TaxRegistrationCountryOptionsAzOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAzInput` via:
+//
+//	TaxRegistrationCountryOptionsAzArgs{...}
+type TaxRegistrationCountryOptionsAzInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAzOutput() TaxRegistrationCountryOptionsAzOutput
+	ToTaxRegistrationCountryOptionsAzOutputWithContext(context.Context) TaxRegistrationCountryOptionsAzOutput
+}
+
+type TaxRegistrationCountryOptionsAzArgs struct {
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsAzArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAz)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsAzArgs) ToTaxRegistrationCountryOptionsAzOutput() TaxRegistrationCountryOptionsAzOutput {
+	return i.ToTaxRegistrationCountryOptionsAzOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAzArgs) ToTaxRegistrationCountryOptionsAzOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAzOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAzOutput)
+}
+
+func (i TaxRegistrationCountryOptionsAzArgs) ToTaxRegistrationCountryOptionsAzPtrOutput() TaxRegistrationCountryOptionsAzPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAzPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsAzArgs) ToTaxRegistrationCountryOptionsAzPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAzPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAzOutput).ToTaxRegistrationCountryOptionsAzPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsAzPtrInput is an input type that accepts TaxRegistrationCountryOptionsAzArgs, TaxRegistrationCountryOptionsAzPtr and TaxRegistrationCountryOptionsAzPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsAzPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsAzArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsAzPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsAzPtrOutput() TaxRegistrationCountryOptionsAzPtrOutput
+	ToTaxRegistrationCountryOptionsAzPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsAzPtrOutput
+}
+
+type taxRegistrationCountryOptionsAzPtrType TaxRegistrationCountryOptionsAzArgs
+
+func TaxRegistrationCountryOptionsAzPtr(v *TaxRegistrationCountryOptionsAzArgs) TaxRegistrationCountryOptionsAzPtrInput {
+	return (*taxRegistrationCountryOptionsAzPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsAzPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAz)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsAzPtrType) ToTaxRegistrationCountryOptionsAzPtrOutput() TaxRegistrationCountryOptionsAzPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsAzPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsAzPtrType) ToTaxRegistrationCountryOptionsAzPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAzPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsAzPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsAzOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAzOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsAz)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAzOutput) ToTaxRegistrationCountryOptionsAzOutput() TaxRegistrationCountryOptionsAzOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAzOutput) ToTaxRegistrationCountryOptionsAzOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAzOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAzOutput) ToTaxRegistrationCountryOptionsAzPtrOutput() TaxRegistrationCountryOptionsAzPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsAzPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsAzOutput) ToTaxRegistrationCountryOptionsAzPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAzPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsAz) *TaxRegistrationCountryOptionsAz {
+		return &v
+	}).(TaxRegistrationCountryOptionsAzPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsAzOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsAz) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsAzPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsAzPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsAz)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsAzPtrOutput) ToTaxRegistrationCountryOptionsAzPtrOutput() TaxRegistrationCountryOptionsAzPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAzPtrOutput) ToTaxRegistrationCountryOptionsAzPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsAzPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsAzPtrOutput) Elem() TaxRegistrationCountryOptionsAzOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAz) TaxRegistrationCountryOptionsAz {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsAz
+		return ret
+	}).(TaxRegistrationCountryOptionsAzOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsAzPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsAz) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBa struct {
+	// Options for the standard registration.
+	Standard *TaxRegistrationCountryOptionsBaStandard `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsBaInput is an input type that accepts TaxRegistrationCountryOptionsBaArgs and TaxRegistrationCountryOptionsBaOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBaInput` via:
+//
+//	TaxRegistrationCountryOptionsBaArgs{...}
+type TaxRegistrationCountryOptionsBaInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBaOutput() TaxRegistrationCountryOptionsBaOutput
+	ToTaxRegistrationCountryOptionsBaOutputWithContext(context.Context) TaxRegistrationCountryOptionsBaOutput
+}
+
+type TaxRegistrationCountryOptionsBaArgs struct {
+	// Options for the standard registration.
+	Standard TaxRegistrationCountryOptionsBaStandardPtrInput `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsBaArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBa)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBaArgs) ToTaxRegistrationCountryOptionsBaOutput() TaxRegistrationCountryOptionsBaOutput {
+	return i.ToTaxRegistrationCountryOptionsBaOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBaArgs) ToTaxRegistrationCountryOptionsBaOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBaOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBaOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBaArgs) ToTaxRegistrationCountryOptionsBaPtrOutput() TaxRegistrationCountryOptionsBaPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBaPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBaArgs) ToTaxRegistrationCountryOptionsBaPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBaPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBaOutput).ToTaxRegistrationCountryOptionsBaPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBaPtrInput is an input type that accepts TaxRegistrationCountryOptionsBaArgs, TaxRegistrationCountryOptionsBaPtr and TaxRegistrationCountryOptionsBaPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBaPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBaArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBaPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBaPtrOutput() TaxRegistrationCountryOptionsBaPtrOutput
+	ToTaxRegistrationCountryOptionsBaPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBaPtrOutput
+}
+
+type taxRegistrationCountryOptionsBaPtrType TaxRegistrationCountryOptionsBaArgs
+
+func TaxRegistrationCountryOptionsBaPtr(v *TaxRegistrationCountryOptionsBaArgs) TaxRegistrationCountryOptionsBaPtrInput {
+	return (*taxRegistrationCountryOptionsBaPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBaPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBa)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBaPtrType) ToTaxRegistrationCountryOptionsBaPtrOutput() TaxRegistrationCountryOptionsBaPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBaPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBaPtrType) ToTaxRegistrationCountryOptionsBaPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBaPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBaPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBaOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBaOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBa)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBaOutput) ToTaxRegistrationCountryOptionsBaOutput() TaxRegistrationCountryOptionsBaOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBaOutput) ToTaxRegistrationCountryOptionsBaOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBaOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBaOutput) ToTaxRegistrationCountryOptionsBaPtrOutput() TaxRegistrationCountryOptionsBaPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBaPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBaOutput) ToTaxRegistrationCountryOptionsBaPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBaPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBa) *TaxRegistrationCountryOptionsBa {
+		return &v
+	}).(TaxRegistrationCountryOptionsBaPtrOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsBaOutput) Standard() TaxRegistrationCountryOptionsBaStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBa) *TaxRegistrationCountryOptionsBaStandard { return v.Standard }).(TaxRegistrationCountryOptionsBaStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBaOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBa) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsBaPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBaPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBa)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBaPtrOutput) ToTaxRegistrationCountryOptionsBaPtrOutput() TaxRegistrationCountryOptionsBaPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBaPtrOutput) ToTaxRegistrationCountryOptionsBaPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBaPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBaPtrOutput) Elem() TaxRegistrationCountryOptionsBaOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBa) TaxRegistrationCountryOptionsBa {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBa
+		return ret
+	}).(TaxRegistrationCountryOptionsBaOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsBaPtrOutput) Standard() TaxRegistrationCountryOptionsBaStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBa) *TaxRegistrationCountryOptionsBaStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsBaStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBaPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBa) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBaStandard struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme *string `pulumi:"placeOfSupplyScheme"`
+}
+
+// TaxRegistrationCountryOptionsBaStandardInput is an input type that accepts TaxRegistrationCountryOptionsBaStandardArgs and TaxRegistrationCountryOptionsBaStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBaStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsBaStandardArgs{...}
+type TaxRegistrationCountryOptionsBaStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBaStandardOutput() TaxRegistrationCountryOptionsBaStandardOutput
+	ToTaxRegistrationCountryOptionsBaStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsBaStandardOutput
+}
+
+type TaxRegistrationCountryOptionsBaStandardArgs struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme pulumi.StringPtrInput `pulumi:"placeOfSupplyScheme"`
+}
+
+func (TaxRegistrationCountryOptionsBaStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBaStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBaStandardArgs) ToTaxRegistrationCountryOptionsBaStandardOutput() TaxRegistrationCountryOptionsBaStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsBaStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBaStandardArgs) ToTaxRegistrationCountryOptionsBaStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBaStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBaStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBaStandardArgs) ToTaxRegistrationCountryOptionsBaStandardPtrOutput() TaxRegistrationCountryOptionsBaStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBaStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBaStandardArgs) ToTaxRegistrationCountryOptionsBaStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBaStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBaStandardOutput).ToTaxRegistrationCountryOptionsBaStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBaStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsBaStandardArgs, TaxRegistrationCountryOptionsBaStandardPtr and TaxRegistrationCountryOptionsBaStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBaStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBaStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBaStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBaStandardPtrOutput() TaxRegistrationCountryOptionsBaStandardPtrOutput
+	ToTaxRegistrationCountryOptionsBaStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBaStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsBaStandardPtrType TaxRegistrationCountryOptionsBaStandardArgs
+
+func TaxRegistrationCountryOptionsBaStandardPtr(v *TaxRegistrationCountryOptionsBaStandardArgs) TaxRegistrationCountryOptionsBaStandardPtrInput {
+	return (*taxRegistrationCountryOptionsBaStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBaStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBaStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBaStandardPtrType) ToTaxRegistrationCountryOptionsBaStandardPtrOutput() TaxRegistrationCountryOptionsBaStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBaStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBaStandardPtrType) ToTaxRegistrationCountryOptionsBaStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBaStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBaStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBaStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBaStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBaStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBaStandardOutput) ToTaxRegistrationCountryOptionsBaStandardOutput() TaxRegistrationCountryOptionsBaStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBaStandardOutput) ToTaxRegistrationCountryOptionsBaStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBaStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBaStandardOutput) ToTaxRegistrationCountryOptionsBaStandardPtrOutput() TaxRegistrationCountryOptionsBaStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBaStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBaStandardOutput) ToTaxRegistrationCountryOptionsBaStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBaStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBaStandard) *TaxRegistrationCountryOptionsBaStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsBaStandardPtrOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsBaStandardOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBaStandard) *string { return v.PlaceOfSupplyScheme }).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBaStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBaStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBaStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBaStandardPtrOutput) ToTaxRegistrationCountryOptionsBaStandardPtrOutput() TaxRegistrationCountryOptionsBaStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBaStandardPtrOutput) ToTaxRegistrationCountryOptionsBaStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBaStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBaStandardPtrOutput) Elem() TaxRegistrationCountryOptionsBaStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBaStandard) TaxRegistrationCountryOptionsBaStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBaStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsBaStandardOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsBaStandardPtrOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBaStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PlaceOfSupplyScheme
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBb struct {
+	// Options for the standard registration.
+	Standard *TaxRegistrationCountryOptionsBbStandard `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsBbInput is an input type that accepts TaxRegistrationCountryOptionsBbArgs and TaxRegistrationCountryOptionsBbOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBbInput` via:
+//
+//	TaxRegistrationCountryOptionsBbArgs{...}
+type TaxRegistrationCountryOptionsBbInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBbOutput() TaxRegistrationCountryOptionsBbOutput
+	ToTaxRegistrationCountryOptionsBbOutputWithContext(context.Context) TaxRegistrationCountryOptionsBbOutput
+}
+
+type TaxRegistrationCountryOptionsBbArgs struct {
+	// Options for the standard registration.
+	Standard TaxRegistrationCountryOptionsBbStandardPtrInput `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsBbArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBb)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBbArgs) ToTaxRegistrationCountryOptionsBbOutput() TaxRegistrationCountryOptionsBbOutput {
+	return i.ToTaxRegistrationCountryOptionsBbOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBbArgs) ToTaxRegistrationCountryOptionsBbOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBbOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBbOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBbArgs) ToTaxRegistrationCountryOptionsBbPtrOutput() TaxRegistrationCountryOptionsBbPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBbPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBbArgs) ToTaxRegistrationCountryOptionsBbPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBbPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBbOutput).ToTaxRegistrationCountryOptionsBbPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBbPtrInput is an input type that accepts TaxRegistrationCountryOptionsBbArgs, TaxRegistrationCountryOptionsBbPtr and TaxRegistrationCountryOptionsBbPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBbPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBbArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBbPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBbPtrOutput() TaxRegistrationCountryOptionsBbPtrOutput
+	ToTaxRegistrationCountryOptionsBbPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBbPtrOutput
+}
+
+type taxRegistrationCountryOptionsBbPtrType TaxRegistrationCountryOptionsBbArgs
+
+func TaxRegistrationCountryOptionsBbPtr(v *TaxRegistrationCountryOptionsBbArgs) TaxRegistrationCountryOptionsBbPtrInput {
+	return (*taxRegistrationCountryOptionsBbPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBbPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBb)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBbPtrType) ToTaxRegistrationCountryOptionsBbPtrOutput() TaxRegistrationCountryOptionsBbPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBbPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBbPtrType) ToTaxRegistrationCountryOptionsBbPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBbPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBbPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBbOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBbOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBb)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBbOutput) ToTaxRegistrationCountryOptionsBbOutput() TaxRegistrationCountryOptionsBbOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBbOutput) ToTaxRegistrationCountryOptionsBbOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBbOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBbOutput) ToTaxRegistrationCountryOptionsBbPtrOutput() TaxRegistrationCountryOptionsBbPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBbPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBbOutput) ToTaxRegistrationCountryOptionsBbPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBbPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBb) *TaxRegistrationCountryOptionsBb {
+		return &v
+	}).(TaxRegistrationCountryOptionsBbPtrOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsBbOutput) Standard() TaxRegistrationCountryOptionsBbStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBb) *TaxRegistrationCountryOptionsBbStandard { return v.Standard }).(TaxRegistrationCountryOptionsBbStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBbOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBb) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsBbPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBbPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBb)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBbPtrOutput) ToTaxRegistrationCountryOptionsBbPtrOutput() TaxRegistrationCountryOptionsBbPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBbPtrOutput) ToTaxRegistrationCountryOptionsBbPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBbPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBbPtrOutput) Elem() TaxRegistrationCountryOptionsBbOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBb) TaxRegistrationCountryOptionsBb {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBb
+		return ret
+	}).(TaxRegistrationCountryOptionsBbOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsBbPtrOutput) Standard() TaxRegistrationCountryOptionsBbStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBb) *TaxRegistrationCountryOptionsBbStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsBbStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBbPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBb) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBbStandard struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme *string `pulumi:"placeOfSupplyScheme"`
+}
+
+// TaxRegistrationCountryOptionsBbStandardInput is an input type that accepts TaxRegistrationCountryOptionsBbStandardArgs and TaxRegistrationCountryOptionsBbStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBbStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsBbStandardArgs{...}
+type TaxRegistrationCountryOptionsBbStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBbStandardOutput() TaxRegistrationCountryOptionsBbStandardOutput
+	ToTaxRegistrationCountryOptionsBbStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsBbStandardOutput
+}
+
+type TaxRegistrationCountryOptionsBbStandardArgs struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme pulumi.StringPtrInput `pulumi:"placeOfSupplyScheme"`
+}
+
+func (TaxRegistrationCountryOptionsBbStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBbStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBbStandardArgs) ToTaxRegistrationCountryOptionsBbStandardOutput() TaxRegistrationCountryOptionsBbStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsBbStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBbStandardArgs) ToTaxRegistrationCountryOptionsBbStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBbStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBbStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBbStandardArgs) ToTaxRegistrationCountryOptionsBbStandardPtrOutput() TaxRegistrationCountryOptionsBbStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBbStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBbStandardArgs) ToTaxRegistrationCountryOptionsBbStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBbStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBbStandardOutput).ToTaxRegistrationCountryOptionsBbStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBbStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsBbStandardArgs, TaxRegistrationCountryOptionsBbStandardPtr and TaxRegistrationCountryOptionsBbStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBbStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBbStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBbStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBbStandardPtrOutput() TaxRegistrationCountryOptionsBbStandardPtrOutput
+	ToTaxRegistrationCountryOptionsBbStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBbStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsBbStandardPtrType TaxRegistrationCountryOptionsBbStandardArgs
+
+func TaxRegistrationCountryOptionsBbStandardPtr(v *TaxRegistrationCountryOptionsBbStandardArgs) TaxRegistrationCountryOptionsBbStandardPtrInput {
+	return (*taxRegistrationCountryOptionsBbStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBbStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBbStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBbStandardPtrType) ToTaxRegistrationCountryOptionsBbStandardPtrOutput() TaxRegistrationCountryOptionsBbStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBbStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBbStandardPtrType) ToTaxRegistrationCountryOptionsBbStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBbStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBbStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBbStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBbStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBbStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBbStandardOutput) ToTaxRegistrationCountryOptionsBbStandardOutput() TaxRegistrationCountryOptionsBbStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBbStandardOutput) ToTaxRegistrationCountryOptionsBbStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBbStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBbStandardOutput) ToTaxRegistrationCountryOptionsBbStandardPtrOutput() TaxRegistrationCountryOptionsBbStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBbStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBbStandardOutput) ToTaxRegistrationCountryOptionsBbStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBbStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBbStandard) *TaxRegistrationCountryOptionsBbStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsBbStandardPtrOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsBbStandardOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBbStandard) *string { return v.PlaceOfSupplyScheme }).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBbStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBbStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBbStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBbStandardPtrOutput) ToTaxRegistrationCountryOptionsBbStandardPtrOutput() TaxRegistrationCountryOptionsBbStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBbStandardPtrOutput) ToTaxRegistrationCountryOptionsBbStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBbStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBbStandardPtrOutput) Elem() TaxRegistrationCountryOptionsBbStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBbStandard) TaxRegistrationCountryOptionsBbStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBbStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsBbStandardOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsBbStandardPtrOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBbStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PlaceOfSupplyScheme
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBd struct {
+	// Options for the standard registration.
+	Standard *TaxRegistrationCountryOptionsBdStandard `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsBdInput is an input type that accepts TaxRegistrationCountryOptionsBdArgs and TaxRegistrationCountryOptionsBdOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBdInput` via:
+//
+//	TaxRegistrationCountryOptionsBdArgs{...}
+type TaxRegistrationCountryOptionsBdInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBdOutput() TaxRegistrationCountryOptionsBdOutput
+	ToTaxRegistrationCountryOptionsBdOutputWithContext(context.Context) TaxRegistrationCountryOptionsBdOutput
+}
+
+type TaxRegistrationCountryOptionsBdArgs struct {
+	// Options for the standard registration.
+	Standard TaxRegistrationCountryOptionsBdStandardPtrInput `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsBdArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBd)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBdArgs) ToTaxRegistrationCountryOptionsBdOutput() TaxRegistrationCountryOptionsBdOutput {
+	return i.ToTaxRegistrationCountryOptionsBdOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBdArgs) ToTaxRegistrationCountryOptionsBdOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBdOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBdOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBdArgs) ToTaxRegistrationCountryOptionsBdPtrOutput() TaxRegistrationCountryOptionsBdPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBdPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBdArgs) ToTaxRegistrationCountryOptionsBdPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBdPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBdOutput).ToTaxRegistrationCountryOptionsBdPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBdPtrInput is an input type that accepts TaxRegistrationCountryOptionsBdArgs, TaxRegistrationCountryOptionsBdPtr and TaxRegistrationCountryOptionsBdPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBdPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBdArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBdPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBdPtrOutput() TaxRegistrationCountryOptionsBdPtrOutput
+	ToTaxRegistrationCountryOptionsBdPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBdPtrOutput
+}
+
+type taxRegistrationCountryOptionsBdPtrType TaxRegistrationCountryOptionsBdArgs
+
+func TaxRegistrationCountryOptionsBdPtr(v *TaxRegistrationCountryOptionsBdArgs) TaxRegistrationCountryOptionsBdPtrInput {
+	return (*taxRegistrationCountryOptionsBdPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBdPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBd)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBdPtrType) ToTaxRegistrationCountryOptionsBdPtrOutput() TaxRegistrationCountryOptionsBdPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBdPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBdPtrType) ToTaxRegistrationCountryOptionsBdPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBdPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBdPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBdOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBdOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBd)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBdOutput) ToTaxRegistrationCountryOptionsBdOutput() TaxRegistrationCountryOptionsBdOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBdOutput) ToTaxRegistrationCountryOptionsBdOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBdOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBdOutput) ToTaxRegistrationCountryOptionsBdPtrOutput() TaxRegistrationCountryOptionsBdPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBdPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBdOutput) ToTaxRegistrationCountryOptionsBdPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBdPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBd) *TaxRegistrationCountryOptionsBd {
+		return &v
+	}).(TaxRegistrationCountryOptionsBdPtrOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsBdOutput) Standard() TaxRegistrationCountryOptionsBdStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBd) *TaxRegistrationCountryOptionsBdStandard { return v.Standard }).(TaxRegistrationCountryOptionsBdStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBdOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBd) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsBdPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBdPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBd)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBdPtrOutput) ToTaxRegistrationCountryOptionsBdPtrOutput() TaxRegistrationCountryOptionsBdPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBdPtrOutput) ToTaxRegistrationCountryOptionsBdPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBdPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBdPtrOutput) Elem() TaxRegistrationCountryOptionsBdOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBd) TaxRegistrationCountryOptionsBd {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBd
+		return ret
+	}).(TaxRegistrationCountryOptionsBdOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsBdPtrOutput) Standard() TaxRegistrationCountryOptionsBdStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBd) *TaxRegistrationCountryOptionsBdStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsBdStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBdPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBd) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBdStandard struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme *string `pulumi:"placeOfSupplyScheme"`
+}
+
+// TaxRegistrationCountryOptionsBdStandardInput is an input type that accepts TaxRegistrationCountryOptionsBdStandardArgs and TaxRegistrationCountryOptionsBdStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBdStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsBdStandardArgs{...}
+type TaxRegistrationCountryOptionsBdStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBdStandardOutput() TaxRegistrationCountryOptionsBdStandardOutput
+	ToTaxRegistrationCountryOptionsBdStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsBdStandardOutput
+}
+
+type TaxRegistrationCountryOptionsBdStandardArgs struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme pulumi.StringPtrInput `pulumi:"placeOfSupplyScheme"`
+}
+
+func (TaxRegistrationCountryOptionsBdStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBdStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBdStandardArgs) ToTaxRegistrationCountryOptionsBdStandardOutput() TaxRegistrationCountryOptionsBdStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsBdStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBdStandardArgs) ToTaxRegistrationCountryOptionsBdStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBdStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBdStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBdStandardArgs) ToTaxRegistrationCountryOptionsBdStandardPtrOutput() TaxRegistrationCountryOptionsBdStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBdStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBdStandardArgs) ToTaxRegistrationCountryOptionsBdStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBdStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBdStandardOutput).ToTaxRegistrationCountryOptionsBdStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBdStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsBdStandardArgs, TaxRegistrationCountryOptionsBdStandardPtr and TaxRegistrationCountryOptionsBdStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBdStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBdStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBdStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBdStandardPtrOutput() TaxRegistrationCountryOptionsBdStandardPtrOutput
+	ToTaxRegistrationCountryOptionsBdStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBdStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsBdStandardPtrType TaxRegistrationCountryOptionsBdStandardArgs
+
+func TaxRegistrationCountryOptionsBdStandardPtr(v *TaxRegistrationCountryOptionsBdStandardArgs) TaxRegistrationCountryOptionsBdStandardPtrInput {
+	return (*taxRegistrationCountryOptionsBdStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBdStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBdStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBdStandardPtrType) ToTaxRegistrationCountryOptionsBdStandardPtrOutput() TaxRegistrationCountryOptionsBdStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBdStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBdStandardPtrType) ToTaxRegistrationCountryOptionsBdStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBdStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBdStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBdStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBdStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBdStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBdStandardOutput) ToTaxRegistrationCountryOptionsBdStandardOutput() TaxRegistrationCountryOptionsBdStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBdStandardOutput) ToTaxRegistrationCountryOptionsBdStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBdStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBdStandardOutput) ToTaxRegistrationCountryOptionsBdStandardPtrOutput() TaxRegistrationCountryOptionsBdStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBdStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBdStandardOutput) ToTaxRegistrationCountryOptionsBdStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBdStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBdStandard) *TaxRegistrationCountryOptionsBdStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsBdStandardPtrOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsBdStandardOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBdStandard) *string { return v.PlaceOfSupplyScheme }).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBdStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBdStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBdStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBdStandardPtrOutput) ToTaxRegistrationCountryOptionsBdStandardPtrOutput() TaxRegistrationCountryOptionsBdStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBdStandardPtrOutput) ToTaxRegistrationCountryOptionsBdStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBdStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBdStandardPtrOutput) Elem() TaxRegistrationCountryOptionsBdStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBdStandard) TaxRegistrationCountryOptionsBdStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBdStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsBdStandardOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsBdStandardPtrOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBdStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PlaceOfSupplyScheme
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBe struct {
+	Standard *TaxRegistrationCountryOptionsBeStandard `pulumi:"standard"`
+	// Type of registration in an EU country.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsBeInput is an input type that accepts TaxRegistrationCountryOptionsBeArgs and TaxRegistrationCountryOptionsBeOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBeInput` via:
+//
+//	TaxRegistrationCountryOptionsBeArgs{...}
+type TaxRegistrationCountryOptionsBeInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBeOutput() TaxRegistrationCountryOptionsBeOutput
+	ToTaxRegistrationCountryOptionsBeOutputWithContext(context.Context) TaxRegistrationCountryOptionsBeOutput
+}
+
+type TaxRegistrationCountryOptionsBeArgs struct {
+	Standard TaxRegistrationCountryOptionsBeStandardPtrInput `pulumi:"standard"`
+	// Type of registration in an EU country.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsBeArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBe)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBeArgs) ToTaxRegistrationCountryOptionsBeOutput() TaxRegistrationCountryOptionsBeOutput {
+	return i.ToTaxRegistrationCountryOptionsBeOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBeArgs) ToTaxRegistrationCountryOptionsBeOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBeOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBeOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBeArgs) ToTaxRegistrationCountryOptionsBePtrOutput() TaxRegistrationCountryOptionsBePtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBePtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBeArgs) ToTaxRegistrationCountryOptionsBePtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBePtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBeOutput).ToTaxRegistrationCountryOptionsBePtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBePtrInput is an input type that accepts TaxRegistrationCountryOptionsBeArgs, TaxRegistrationCountryOptionsBePtr and TaxRegistrationCountryOptionsBePtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBePtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBeArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBePtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBePtrOutput() TaxRegistrationCountryOptionsBePtrOutput
+	ToTaxRegistrationCountryOptionsBePtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBePtrOutput
+}
+
+type taxRegistrationCountryOptionsBePtrType TaxRegistrationCountryOptionsBeArgs
+
+func TaxRegistrationCountryOptionsBePtr(v *TaxRegistrationCountryOptionsBeArgs) TaxRegistrationCountryOptionsBePtrInput {
+	return (*taxRegistrationCountryOptionsBePtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBePtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBe)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBePtrType) ToTaxRegistrationCountryOptionsBePtrOutput() TaxRegistrationCountryOptionsBePtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBePtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBePtrType) ToTaxRegistrationCountryOptionsBePtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBePtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBePtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBeOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBeOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBe)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBeOutput) ToTaxRegistrationCountryOptionsBeOutput() TaxRegistrationCountryOptionsBeOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBeOutput) ToTaxRegistrationCountryOptionsBeOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBeOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBeOutput) ToTaxRegistrationCountryOptionsBePtrOutput() TaxRegistrationCountryOptionsBePtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBePtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBeOutput) ToTaxRegistrationCountryOptionsBePtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBePtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBe) *TaxRegistrationCountryOptionsBe {
+		return &v
+	}).(TaxRegistrationCountryOptionsBePtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsBeOutput) Standard() TaxRegistrationCountryOptionsBeStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBe) *TaxRegistrationCountryOptionsBeStandard { return v.Standard }).(TaxRegistrationCountryOptionsBeStandardPtrOutput)
+}
+
+// Type of registration in an EU country.
+func (o TaxRegistrationCountryOptionsBeOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBe) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsBePtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBePtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBe)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBePtrOutput) ToTaxRegistrationCountryOptionsBePtrOutput() TaxRegistrationCountryOptionsBePtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBePtrOutput) ToTaxRegistrationCountryOptionsBePtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBePtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBePtrOutput) Elem() TaxRegistrationCountryOptionsBeOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBe) TaxRegistrationCountryOptionsBe {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBe
+		return ret
+	}).(TaxRegistrationCountryOptionsBeOutput)
+}
+
+func (o TaxRegistrationCountryOptionsBePtrOutput) Standard() TaxRegistrationCountryOptionsBeStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBe) *TaxRegistrationCountryOptionsBeStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsBeStandardPtrOutput)
+}
+
+// Type of registration in an EU country.
+func (o TaxRegistrationCountryOptionsBePtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBe) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBeStandard struct {
+	// Place of supply scheme used in an EU standard registration.
+	PlaceOfSupplyScheme string `pulumi:"placeOfSupplyScheme"`
+}
+
+// TaxRegistrationCountryOptionsBeStandardInput is an input type that accepts TaxRegistrationCountryOptionsBeStandardArgs and TaxRegistrationCountryOptionsBeStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBeStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsBeStandardArgs{...}
+type TaxRegistrationCountryOptionsBeStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBeStandardOutput() TaxRegistrationCountryOptionsBeStandardOutput
+	ToTaxRegistrationCountryOptionsBeStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsBeStandardOutput
+}
+
+type TaxRegistrationCountryOptionsBeStandardArgs struct {
+	// Place of supply scheme used in an EU standard registration.
+	PlaceOfSupplyScheme pulumi.StringInput `pulumi:"placeOfSupplyScheme"`
+}
+
+func (TaxRegistrationCountryOptionsBeStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBeStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBeStandardArgs) ToTaxRegistrationCountryOptionsBeStandardOutput() TaxRegistrationCountryOptionsBeStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsBeStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBeStandardArgs) ToTaxRegistrationCountryOptionsBeStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBeStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBeStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBeStandardArgs) ToTaxRegistrationCountryOptionsBeStandardPtrOutput() TaxRegistrationCountryOptionsBeStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBeStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBeStandardArgs) ToTaxRegistrationCountryOptionsBeStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBeStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBeStandardOutput).ToTaxRegistrationCountryOptionsBeStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBeStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsBeStandardArgs, TaxRegistrationCountryOptionsBeStandardPtr and TaxRegistrationCountryOptionsBeStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBeStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBeStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBeStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBeStandardPtrOutput() TaxRegistrationCountryOptionsBeStandardPtrOutput
+	ToTaxRegistrationCountryOptionsBeStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBeStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsBeStandardPtrType TaxRegistrationCountryOptionsBeStandardArgs
+
+func TaxRegistrationCountryOptionsBeStandardPtr(v *TaxRegistrationCountryOptionsBeStandardArgs) TaxRegistrationCountryOptionsBeStandardPtrInput {
+	return (*taxRegistrationCountryOptionsBeStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBeStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBeStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBeStandardPtrType) ToTaxRegistrationCountryOptionsBeStandardPtrOutput() TaxRegistrationCountryOptionsBeStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBeStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBeStandardPtrType) ToTaxRegistrationCountryOptionsBeStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBeStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBeStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBeStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBeStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBeStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBeStandardOutput) ToTaxRegistrationCountryOptionsBeStandardOutput() TaxRegistrationCountryOptionsBeStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBeStandardOutput) ToTaxRegistrationCountryOptionsBeStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBeStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBeStandardOutput) ToTaxRegistrationCountryOptionsBeStandardPtrOutput() TaxRegistrationCountryOptionsBeStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBeStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBeStandardOutput) ToTaxRegistrationCountryOptionsBeStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBeStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBeStandard) *TaxRegistrationCountryOptionsBeStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsBeStandardPtrOutput)
+}
+
+// Place of supply scheme used in an EU standard registration.
+func (o TaxRegistrationCountryOptionsBeStandardOutput) PlaceOfSupplyScheme() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBeStandard) string { return v.PlaceOfSupplyScheme }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsBeStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBeStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBeStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBeStandardPtrOutput) ToTaxRegistrationCountryOptionsBeStandardPtrOutput() TaxRegistrationCountryOptionsBeStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBeStandardPtrOutput) ToTaxRegistrationCountryOptionsBeStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBeStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBeStandardPtrOutput) Elem() TaxRegistrationCountryOptionsBeStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBeStandard) TaxRegistrationCountryOptionsBeStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBeStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsBeStandardOutput)
+}
+
+// Place of supply scheme used in an EU standard registration.
+func (o TaxRegistrationCountryOptionsBeStandardPtrOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBeStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.PlaceOfSupplyScheme
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBf struct {
+	// Options for the standard registration.
+	Standard *TaxRegistrationCountryOptionsBfStandard `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsBfInput is an input type that accepts TaxRegistrationCountryOptionsBfArgs and TaxRegistrationCountryOptionsBfOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBfInput` via:
+//
+//	TaxRegistrationCountryOptionsBfArgs{...}
+type TaxRegistrationCountryOptionsBfInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBfOutput() TaxRegistrationCountryOptionsBfOutput
+	ToTaxRegistrationCountryOptionsBfOutputWithContext(context.Context) TaxRegistrationCountryOptionsBfOutput
+}
+
+type TaxRegistrationCountryOptionsBfArgs struct {
+	// Options for the standard registration.
+	Standard TaxRegistrationCountryOptionsBfStandardPtrInput `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsBfArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBf)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBfArgs) ToTaxRegistrationCountryOptionsBfOutput() TaxRegistrationCountryOptionsBfOutput {
+	return i.ToTaxRegistrationCountryOptionsBfOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBfArgs) ToTaxRegistrationCountryOptionsBfOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBfOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBfOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBfArgs) ToTaxRegistrationCountryOptionsBfPtrOutput() TaxRegistrationCountryOptionsBfPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBfPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBfArgs) ToTaxRegistrationCountryOptionsBfPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBfPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBfOutput).ToTaxRegistrationCountryOptionsBfPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBfPtrInput is an input type that accepts TaxRegistrationCountryOptionsBfArgs, TaxRegistrationCountryOptionsBfPtr and TaxRegistrationCountryOptionsBfPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBfPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBfArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBfPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBfPtrOutput() TaxRegistrationCountryOptionsBfPtrOutput
+	ToTaxRegistrationCountryOptionsBfPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBfPtrOutput
+}
+
+type taxRegistrationCountryOptionsBfPtrType TaxRegistrationCountryOptionsBfArgs
+
+func TaxRegistrationCountryOptionsBfPtr(v *TaxRegistrationCountryOptionsBfArgs) TaxRegistrationCountryOptionsBfPtrInput {
+	return (*taxRegistrationCountryOptionsBfPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBfPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBf)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBfPtrType) ToTaxRegistrationCountryOptionsBfPtrOutput() TaxRegistrationCountryOptionsBfPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBfPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBfPtrType) ToTaxRegistrationCountryOptionsBfPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBfPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBfPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBfOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBfOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBf)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBfOutput) ToTaxRegistrationCountryOptionsBfOutput() TaxRegistrationCountryOptionsBfOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBfOutput) ToTaxRegistrationCountryOptionsBfOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBfOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBfOutput) ToTaxRegistrationCountryOptionsBfPtrOutput() TaxRegistrationCountryOptionsBfPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBfPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBfOutput) ToTaxRegistrationCountryOptionsBfPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBfPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBf) *TaxRegistrationCountryOptionsBf {
+		return &v
+	}).(TaxRegistrationCountryOptionsBfPtrOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsBfOutput) Standard() TaxRegistrationCountryOptionsBfStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBf) *TaxRegistrationCountryOptionsBfStandard { return v.Standard }).(TaxRegistrationCountryOptionsBfStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBfOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBf) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsBfPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBfPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBf)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBfPtrOutput) ToTaxRegistrationCountryOptionsBfPtrOutput() TaxRegistrationCountryOptionsBfPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBfPtrOutput) ToTaxRegistrationCountryOptionsBfPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBfPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBfPtrOutput) Elem() TaxRegistrationCountryOptionsBfOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBf) TaxRegistrationCountryOptionsBf {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBf
+		return ret
+	}).(TaxRegistrationCountryOptionsBfOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsBfPtrOutput) Standard() TaxRegistrationCountryOptionsBfStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBf) *TaxRegistrationCountryOptionsBfStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsBfStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBfPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBf) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBfStandard struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme *string `pulumi:"placeOfSupplyScheme"`
+}
+
+// TaxRegistrationCountryOptionsBfStandardInput is an input type that accepts TaxRegistrationCountryOptionsBfStandardArgs and TaxRegistrationCountryOptionsBfStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBfStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsBfStandardArgs{...}
+type TaxRegistrationCountryOptionsBfStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBfStandardOutput() TaxRegistrationCountryOptionsBfStandardOutput
+	ToTaxRegistrationCountryOptionsBfStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsBfStandardOutput
+}
+
+type TaxRegistrationCountryOptionsBfStandardArgs struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme pulumi.StringPtrInput `pulumi:"placeOfSupplyScheme"`
+}
+
+func (TaxRegistrationCountryOptionsBfStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBfStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBfStandardArgs) ToTaxRegistrationCountryOptionsBfStandardOutput() TaxRegistrationCountryOptionsBfStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsBfStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBfStandardArgs) ToTaxRegistrationCountryOptionsBfStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBfStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBfStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBfStandardArgs) ToTaxRegistrationCountryOptionsBfStandardPtrOutput() TaxRegistrationCountryOptionsBfStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBfStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBfStandardArgs) ToTaxRegistrationCountryOptionsBfStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBfStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBfStandardOutput).ToTaxRegistrationCountryOptionsBfStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBfStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsBfStandardArgs, TaxRegistrationCountryOptionsBfStandardPtr and TaxRegistrationCountryOptionsBfStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBfStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBfStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBfStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBfStandardPtrOutput() TaxRegistrationCountryOptionsBfStandardPtrOutput
+	ToTaxRegistrationCountryOptionsBfStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBfStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsBfStandardPtrType TaxRegistrationCountryOptionsBfStandardArgs
+
+func TaxRegistrationCountryOptionsBfStandardPtr(v *TaxRegistrationCountryOptionsBfStandardArgs) TaxRegistrationCountryOptionsBfStandardPtrInput {
+	return (*taxRegistrationCountryOptionsBfStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBfStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBfStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBfStandardPtrType) ToTaxRegistrationCountryOptionsBfStandardPtrOutput() TaxRegistrationCountryOptionsBfStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBfStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBfStandardPtrType) ToTaxRegistrationCountryOptionsBfStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBfStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBfStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBfStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBfStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBfStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBfStandardOutput) ToTaxRegistrationCountryOptionsBfStandardOutput() TaxRegistrationCountryOptionsBfStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBfStandardOutput) ToTaxRegistrationCountryOptionsBfStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBfStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBfStandardOutput) ToTaxRegistrationCountryOptionsBfStandardPtrOutput() TaxRegistrationCountryOptionsBfStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBfStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBfStandardOutput) ToTaxRegistrationCountryOptionsBfStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBfStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBfStandard) *TaxRegistrationCountryOptionsBfStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsBfStandardPtrOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsBfStandardOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBfStandard) *string { return v.PlaceOfSupplyScheme }).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBfStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBfStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBfStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBfStandardPtrOutput) ToTaxRegistrationCountryOptionsBfStandardPtrOutput() TaxRegistrationCountryOptionsBfStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBfStandardPtrOutput) ToTaxRegistrationCountryOptionsBfStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBfStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBfStandardPtrOutput) Elem() TaxRegistrationCountryOptionsBfStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBfStandard) TaxRegistrationCountryOptionsBfStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBfStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsBfStandardOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsBfStandardPtrOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBfStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PlaceOfSupplyScheme
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBg struct {
+	Standard *TaxRegistrationCountryOptionsBgStandard `pulumi:"standard"`
+	// Type of registration in an EU country.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsBgInput is an input type that accepts TaxRegistrationCountryOptionsBgArgs and TaxRegistrationCountryOptionsBgOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBgInput` via:
+//
+//	TaxRegistrationCountryOptionsBgArgs{...}
+type TaxRegistrationCountryOptionsBgInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBgOutput() TaxRegistrationCountryOptionsBgOutput
+	ToTaxRegistrationCountryOptionsBgOutputWithContext(context.Context) TaxRegistrationCountryOptionsBgOutput
+}
+
+type TaxRegistrationCountryOptionsBgArgs struct {
+	Standard TaxRegistrationCountryOptionsBgStandardPtrInput `pulumi:"standard"`
+	// Type of registration in an EU country.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsBgArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBg)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBgArgs) ToTaxRegistrationCountryOptionsBgOutput() TaxRegistrationCountryOptionsBgOutput {
+	return i.ToTaxRegistrationCountryOptionsBgOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBgArgs) ToTaxRegistrationCountryOptionsBgOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBgOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBgOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBgArgs) ToTaxRegistrationCountryOptionsBgPtrOutput() TaxRegistrationCountryOptionsBgPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBgPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBgArgs) ToTaxRegistrationCountryOptionsBgPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBgPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBgOutput).ToTaxRegistrationCountryOptionsBgPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBgPtrInput is an input type that accepts TaxRegistrationCountryOptionsBgArgs, TaxRegistrationCountryOptionsBgPtr and TaxRegistrationCountryOptionsBgPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBgPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBgArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBgPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBgPtrOutput() TaxRegistrationCountryOptionsBgPtrOutput
+	ToTaxRegistrationCountryOptionsBgPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBgPtrOutput
+}
+
+type taxRegistrationCountryOptionsBgPtrType TaxRegistrationCountryOptionsBgArgs
+
+func TaxRegistrationCountryOptionsBgPtr(v *TaxRegistrationCountryOptionsBgArgs) TaxRegistrationCountryOptionsBgPtrInput {
+	return (*taxRegistrationCountryOptionsBgPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBgPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBg)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBgPtrType) ToTaxRegistrationCountryOptionsBgPtrOutput() TaxRegistrationCountryOptionsBgPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBgPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBgPtrType) ToTaxRegistrationCountryOptionsBgPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBgPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBgPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBgOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBgOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBg)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBgOutput) ToTaxRegistrationCountryOptionsBgOutput() TaxRegistrationCountryOptionsBgOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBgOutput) ToTaxRegistrationCountryOptionsBgOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBgOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBgOutput) ToTaxRegistrationCountryOptionsBgPtrOutput() TaxRegistrationCountryOptionsBgPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBgPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBgOutput) ToTaxRegistrationCountryOptionsBgPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBgPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBg) *TaxRegistrationCountryOptionsBg {
+		return &v
+	}).(TaxRegistrationCountryOptionsBgPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsBgOutput) Standard() TaxRegistrationCountryOptionsBgStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBg) *TaxRegistrationCountryOptionsBgStandard { return v.Standard }).(TaxRegistrationCountryOptionsBgStandardPtrOutput)
+}
+
+// Type of registration in an EU country.
+func (o TaxRegistrationCountryOptionsBgOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBg) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsBgPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBgPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBg)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBgPtrOutput) ToTaxRegistrationCountryOptionsBgPtrOutput() TaxRegistrationCountryOptionsBgPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBgPtrOutput) ToTaxRegistrationCountryOptionsBgPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBgPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBgPtrOutput) Elem() TaxRegistrationCountryOptionsBgOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBg) TaxRegistrationCountryOptionsBg {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBg
+		return ret
+	}).(TaxRegistrationCountryOptionsBgOutput)
+}
+
+func (o TaxRegistrationCountryOptionsBgPtrOutput) Standard() TaxRegistrationCountryOptionsBgStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBg) *TaxRegistrationCountryOptionsBgStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsBgStandardPtrOutput)
+}
+
+// Type of registration in an EU country.
+func (o TaxRegistrationCountryOptionsBgPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBg) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBgStandard struct {
+	// Place of supply scheme used in an EU standard registration.
+	PlaceOfSupplyScheme string `pulumi:"placeOfSupplyScheme"`
+}
+
+// TaxRegistrationCountryOptionsBgStandardInput is an input type that accepts TaxRegistrationCountryOptionsBgStandardArgs and TaxRegistrationCountryOptionsBgStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBgStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsBgStandardArgs{...}
+type TaxRegistrationCountryOptionsBgStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBgStandardOutput() TaxRegistrationCountryOptionsBgStandardOutput
+	ToTaxRegistrationCountryOptionsBgStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsBgStandardOutput
+}
+
+type TaxRegistrationCountryOptionsBgStandardArgs struct {
+	// Place of supply scheme used in an EU standard registration.
+	PlaceOfSupplyScheme pulumi.StringInput `pulumi:"placeOfSupplyScheme"`
+}
+
+func (TaxRegistrationCountryOptionsBgStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBgStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBgStandardArgs) ToTaxRegistrationCountryOptionsBgStandardOutput() TaxRegistrationCountryOptionsBgStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsBgStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBgStandardArgs) ToTaxRegistrationCountryOptionsBgStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBgStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBgStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBgStandardArgs) ToTaxRegistrationCountryOptionsBgStandardPtrOutput() TaxRegistrationCountryOptionsBgStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBgStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBgStandardArgs) ToTaxRegistrationCountryOptionsBgStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBgStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBgStandardOutput).ToTaxRegistrationCountryOptionsBgStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBgStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsBgStandardArgs, TaxRegistrationCountryOptionsBgStandardPtr and TaxRegistrationCountryOptionsBgStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBgStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBgStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBgStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBgStandardPtrOutput() TaxRegistrationCountryOptionsBgStandardPtrOutput
+	ToTaxRegistrationCountryOptionsBgStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBgStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsBgStandardPtrType TaxRegistrationCountryOptionsBgStandardArgs
+
+func TaxRegistrationCountryOptionsBgStandardPtr(v *TaxRegistrationCountryOptionsBgStandardArgs) TaxRegistrationCountryOptionsBgStandardPtrInput {
+	return (*taxRegistrationCountryOptionsBgStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBgStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBgStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBgStandardPtrType) ToTaxRegistrationCountryOptionsBgStandardPtrOutput() TaxRegistrationCountryOptionsBgStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBgStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBgStandardPtrType) ToTaxRegistrationCountryOptionsBgStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBgStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBgStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBgStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBgStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBgStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBgStandardOutput) ToTaxRegistrationCountryOptionsBgStandardOutput() TaxRegistrationCountryOptionsBgStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBgStandardOutput) ToTaxRegistrationCountryOptionsBgStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBgStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBgStandardOutput) ToTaxRegistrationCountryOptionsBgStandardPtrOutput() TaxRegistrationCountryOptionsBgStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBgStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBgStandardOutput) ToTaxRegistrationCountryOptionsBgStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBgStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBgStandard) *TaxRegistrationCountryOptionsBgStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsBgStandardPtrOutput)
+}
+
+// Place of supply scheme used in an EU standard registration.
+func (o TaxRegistrationCountryOptionsBgStandardOutput) PlaceOfSupplyScheme() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBgStandard) string { return v.PlaceOfSupplyScheme }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsBgStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBgStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBgStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBgStandardPtrOutput) ToTaxRegistrationCountryOptionsBgStandardPtrOutput() TaxRegistrationCountryOptionsBgStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBgStandardPtrOutput) ToTaxRegistrationCountryOptionsBgStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBgStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBgStandardPtrOutput) Elem() TaxRegistrationCountryOptionsBgStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBgStandard) TaxRegistrationCountryOptionsBgStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBgStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsBgStandardOutput)
+}
+
+// Place of supply scheme used in an EU standard registration.
+func (o TaxRegistrationCountryOptionsBgStandardPtrOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBgStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.PlaceOfSupplyScheme
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBh struct {
+	// Options for the standard registration.
+	Standard *TaxRegistrationCountryOptionsBhStandard `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsBhInput is an input type that accepts TaxRegistrationCountryOptionsBhArgs and TaxRegistrationCountryOptionsBhOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBhInput` via:
+//
+//	TaxRegistrationCountryOptionsBhArgs{...}
+type TaxRegistrationCountryOptionsBhInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBhOutput() TaxRegistrationCountryOptionsBhOutput
+	ToTaxRegistrationCountryOptionsBhOutputWithContext(context.Context) TaxRegistrationCountryOptionsBhOutput
+}
+
+type TaxRegistrationCountryOptionsBhArgs struct {
+	// Options for the standard registration.
+	Standard TaxRegistrationCountryOptionsBhStandardPtrInput `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsBhArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBh)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBhArgs) ToTaxRegistrationCountryOptionsBhOutput() TaxRegistrationCountryOptionsBhOutput {
+	return i.ToTaxRegistrationCountryOptionsBhOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBhArgs) ToTaxRegistrationCountryOptionsBhOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBhOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBhOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBhArgs) ToTaxRegistrationCountryOptionsBhPtrOutput() TaxRegistrationCountryOptionsBhPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBhPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBhArgs) ToTaxRegistrationCountryOptionsBhPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBhPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBhOutput).ToTaxRegistrationCountryOptionsBhPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBhPtrInput is an input type that accepts TaxRegistrationCountryOptionsBhArgs, TaxRegistrationCountryOptionsBhPtr and TaxRegistrationCountryOptionsBhPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBhPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBhArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBhPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBhPtrOutput() TaxRegistrationCountryOptionsBhPtrOutput
+	ToTaxRegistrationCountryOptionsBhPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBhPtrOutput
+}
+
+type taxRegistrationCountryOptionsBhPtrType TaxRegistrationCountryOptionsBhArgs
+
+func TaxRegistrationCountryOptionsBhPtr(v *TaxRegistrationCountryOptionsBhArgs) TaxRegistrationCountryOptionsBhPtrInput {
+	return (*taxRegistrationCountryOptionsBhPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBhPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBh)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBhPtrType) ToTaxRegistrationCountryOptionsBhPtrOutput() TaxRegistrationCountryOptionsBhPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBhPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBhPtrType) ToTaxRegistrationCountryOptionsBhPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBhPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBhPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBhOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBhOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBh)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBhOutput) ToTaxRegistrationCountryOptionsBhOutput() TaxRegistrationCountryOptionsBhOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBhOutput) ToTaxRegistrationCountryOptionsBhOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBhOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBhOutput) ToTaxRegistrationCountryOptionsBhPtrOutput() TaxRegistrationCountryOptionsBhPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBhPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBhOutput) ToTaxRegistrationCountryOptionsBhPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBhPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBh) *TaxRegistrationCountryOptionsBh {
+		return &v
+	}).(TaxRegistrationCountryOptionsBhPtrOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsBhOutput) Standard() TaxRegistrationCountryOptionsBhStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBh) *TaxRegistrationCountryOptionsBhStandard { return v.Standard }).(TaxRegistrationCountryOptionsBhStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBhOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBh) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsBhPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBhPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBh)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBhPtrOutput) ToTaxRegistrationCountryOptionsBhPtrOutput() TaxRegistrationCountryOptionsBhPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBhPtrOutput) ToTaxRegistrationCountryOptionsBhPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBhPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBhPtrOutput) Elem() TaxRegistrationCountryOptionsBhOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBh) TaxRegistrationCountryOptionsBh {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBh
+		return ret
+	}).(TaxRegistrationCountryOptionsBhOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsBhPtrOutput) Standard() TaxRegistrationCountryOptionsBhStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBh) *TaxRegistrationCountryOptionsBhStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsBhStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBhPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBh) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBhStandard struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme *string `pulumi:"placeOfSupplyScheme"`
+}
+
+// TaxRegistrationCountryOptionsBhStandardInput is an input type that accepts TaxRegistrationCountryOptionsBhStandardArgs and TaxRegistrationCountryOptionsBhStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBhStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsBhStandardArgs{...}
+type TaxRegistrationCountryOptionsBhStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBhStandardOutput() TaxRegistrationCountryOptionsBhStandardOutput
+	ToTaxRegistrationCountryOptionsBhStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsBhStandardOutput
+}
+
+type TaxRegistrationCountryOptionsBhStandardArgs struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme pulumi.StringPtrInput `pulumi:"placeOfSupplyScheme"`
+}
+
+func (TaxRegistrationCountryOptionsBhStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBhStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBhStandardArgs) ToTaxRegistrationCountryOptionsBhStandardOutput() TaxRegistrationCountryOptionsBhStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsBhStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBhStandardArgs) ToTaxRegistrationCountryOptionsBhStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBhStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBhStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBhStandardArgs) ToTaxRegistrationCountryOptionsBhStandardPtrOutput() TaxRegistrationCountryOptionsBhStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBhStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBhStandardArgs) ToTaxRegistrationCountryOptionsBhStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBhStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBhStandardOutput).ToTaxRegistrationCountryOptionsBhStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBhStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsBhStandardArgs, TaxRegistrationCountryOptionsBhStandardPtr and TaxRegistrationCountryOptionsBhStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBhStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBhStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBhStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBhStandardPtrOutput() TaxRegistrationCountryOptionsBhStandardPtrOutput
+	ToTaxRegistrationCountryOptionsBhStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBhStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsBhStandardPtrType TaxRegistrationCountryOptionsBhStandardArgs
+
+func TaxRegistrationCountryOptionsBhStandardPtr(v *TaxRegistrationCountryOptionsBhStandardArgs) TaxRegistrationCountryOptionsBhStandardPtrInput {
+	return (*taxRegistrationCountryOptionsBhStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBhStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBhStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBhStandardPtrType) ToTaxRegistrationCountryOptionsBhStandardPtrOutput() TaxRegistrationCountryOptionsBhStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBhStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBhStandardPtrType) ToTaxRegistrationCountryOptionsBhStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBhStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBhStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBhStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBhStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBhStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBhStandardOutput) ToTaxRegistrationCountryOptionsBhStandardOutput() TaxRegistrationCountryOptionsBhStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBhStandardOutput) ToTaxRegistrationCountryOptionsBhStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBhStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBhStandardOutput) ToTaxRegistrationCountryOptionsBhStandardPtrOutput() TaxRegistrationCountryOptionsBhStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBhStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBhStandardOutput) ToTaxRegistrationCountryOptionsBhStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBhStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBhStandard) *TaxRegistrationCountryOptionsBhStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsBhStandardPtrOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsBhStandardOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBhStandard) *string { return v.PlaceOfSupplyScheme }).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBhStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBhStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBhStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBhStandardPtrOutput) ToTaxRegistrationCountryOptionsBhStandardPtrOutput() TaxRegistrationCountryOptionsBhStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBhStandardPtrOutput) ToTaxRegistrationCountryOptionsBhStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBhStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBhStandardPtrOutput) Elem() TaxRegistrationCountryOptionsBhStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBhStandard) TaxRegistrationCountryOptionsBhStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBhStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsBhStandardOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsBhStandardPtrOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBhStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PlaceOfSupplyScheme
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBj struct {
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsBjInput is an input type that accepts TaxRegistrationCountryOptionsBjArgs and TaxRegistrationCountryOptionsBjOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBjInput` via:
+//
+//	TaxRegistrationCountryOptionsBjArgs{...}
+type TaxRegistrationCountryOptionsBjInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBjOutput() TaxRegistrationCountryOptionsBjOutput
+	ToTaxRegistrationCountryOptionsBjOutputWithContext(context.Context) TaxRegistrationCountryOptionsBjOutput
+}
+
+type TaxRegistrationCountryOptionsBjArgs struct {
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsBjArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBj)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBjArgs) ToTaxRegistrationCountryOptionsBjOutput() TaxRegistrationCountryOptionsBjOutput {
+	return i.ToTaxRegistrationCountryOptionsBjOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBjArgs) ToTaxRegistrationCountryOptionsBjOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBjOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBjOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBjArgs) ToTaxRegistrationCountryOptionsBjPtrOutput() TaxRegistrationCountryOptionsBjPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBjPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBjArgs) ToTaxRegistrationCountryOptionsBjPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBjPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBjOutput).ToTaxRegistrationCountryOptionsBjPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBjPtrInput is an input type that accepts TaxRegistrationCountryOptionsBjArgs, TaxRegistrationCountryOptionsBjPtr and TaxRegistrationCountryOptionsBjPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBjPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBjArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBjPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBjPtrOutput() TaxRegistrationCountryOptionsBjPtrOutput
+	ToTaxRegistrationCountryOptionsBjPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBjPtrOutput
+}
+
+type taxRegistrationCountryOptionsBjPtrType TaxRegistrationCountryOptionsBjArgs
+
+func TaxRegistrationCountryOptionsBjPtr(v *TaxRegistrationCountryOptionsBjArgs) TaxRegistrationCountryOptionsBjPtrInput {
+	return (*taxRegistrationCountryOptionsBjPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBjPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBj)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBjPtrType) ToTaxRegistrationCountryOptionsBjPtrOutput() TaxRegistrationCountryOptionsBjPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBjPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBjPtrType) ToTaxRegistrationCountryOptionsBjPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBjPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBjPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBjOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBjOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBj)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBjOutput) ToTaxRegistrationCountryOptionsBjOutput() TaxRegistrationCountryOptionsBjOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBjOutput) ToTaxRegistrationCountryOptionsBjOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBjOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBjOutput) ToTaxRegistrationCountryOptionsBjPtrOutput() TaxRegistrationCountryOptionsBjPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBjPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBjOutput) ToTaxRegistrationCountryOptionsBjPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBjPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBj) *TaxRegistrationCountryOptionsBj {
+		return &v
+	}).(TaxRegistrationCountryOptionsBjPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBjOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBj) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsBjPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBjPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBj)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBjPtrOutput) ToTaxRegistrationCountryOptionsBjPtrOutput() TaxRegistrationCountryOptionsBjPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBjPtrOutput) ToTaxRegistrationCountryOptionsBjPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBjPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBjPtrOutput) Elem() TaxRegistrationCountryOptionsBjOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBj) TaxRegistrationCountryOptionsBj {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBj
+		return ret
+	}).(TaxRegistrationCountryOptionsBjOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBjPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBj) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBs struct {
+	// Options for the standard registration.
+	Standard *TaxRegistrationCountryOptionsBsStandard `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsBsInput is an input type that accepts TaxRegistrationCountryOptionsBsArgs and TaxRegistrationCountryOptionsBsOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBsInput` via:
+//
+//	TaxRegistrationCountryOptionsBsArgs{...}
+type TaxRegistrationCountryOptionsBsInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBsOutput() TaxRegistrationCountryOptionsBsOutput
+	ToTaxRegistrationCountryOptionsBsOutputWithContext(context.Context) TaxRegistrationCountryOptionsBsOutput
+}
+
+type TaxRegistrationCountryOptionsBsArgs struct {
+	// Options for the standard registration.
+	Standard TaxRegistrationCountryOptionsBsStandardPtrInput `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsBsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBs)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBsArgs) ToTaxRegistrationCountryOptionsBsOutput() TaxRegistrationCountryOptionsBsOutput {
+	return i.ToTaxRegistrationCountryOptionsBsOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBsArgs) ToTaxRegistrationCountryOptionsBsOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBsOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBsArgs) ToTaxRegistrationCountryOptionsBsPtrOutput() TaxRegistrationCountryOptionsBsPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBsPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBsArgs) ToTaxRegistrationCountryOptionsBsPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBsOutput).ToTaxRegistrationCountryOptionsBsPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBsPtrInput is an input type that accepts TaxRegistrationCountryOptionsBsArgs, TaxRegistrationCountryOptionsBsPtr and TaxRegistrationCountryOptionsBsPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBsPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBsArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBsPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBsPtrOutput() TaxRegistrationCountryOptionsBsPtrOutput
+	ToTaxRegistrationCountryOptionsBsPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBsPtrOutput
+}
+
+type taxRegistrationCountryOptionsBsPtrType TaxRegistrationCountryOptionsBsArgs
+
+func TaxRegistrationCountryOptionsBsPtr(v *TaxRegistrationCountryOptionsBsArgs) TaxRegistrationCountryOptionsBsPtrInput {
+	return (*taxRegistrationCountryOptionsBsPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBs)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBsPtrType) ToTaxRegistrationCountryOptionsBsPtrOutput() TaxRegistrationCountryOptionsBsPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBsPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBsPtrType) ToTaxRegistrationCountryOptionsBsPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBsPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBsOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBs)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBsOutput) ToTaxRegistrationCountryOptionsBsOutput() TaxRegistrationCountryOptionsBsOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBsOutput) ToTaxRegistrationCountryOptionsBsOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBsOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBsOutput) ToTaxRegistrationCountryOptionsBsPtrOutput() TaxRegistrationCountryOptionsBsPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBsPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBsOutput) ToTaxRegistrationCountryOptionsBsPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBs) *TaxRegistrationCountryOptionsBs {
+		return &v
+	}).(TaxRegistrationCountryOptionsBsPtrOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsBsOutput) Standard() TaxRegistrationCountryOptionsBsStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBs) *TaxRegistrationCountryOptionsBsStandard { return v.Standard }).(TaxRegistrationCountryOptionsBsStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBsOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBs) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsBsPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBs)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBsPtrOutput) ToTaxRegistrationCountryOptionsBsPtrOutput() TaxRegistrationCountryOptionsBsPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBsPtrOutput) ToTaxRegistrationCountryOptionsBsPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBsPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBsPtrOutput) Elem() TaxRegistrationCountryOptionsBsOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBs) TaxRegistrationCountryOptionsBs {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBs
+		return ret
+	}).(TaxRegistrationCountryOptionsBsOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsBsPtrOutput) Standard() TaxRegistrationCountryOptionsBsStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBs) *TaxRegistrationCountryOptionsBsStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsBsStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBsPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBs) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBsStandard struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme *string `pulumi:"placeOfSupplyScheme"`
+}
+
+// TaxRegistrationCountryOptionsBsStandardInput is an input type that accepts TaxRegistrationCountryOptionsBsStandardArgs and TaxRegistrationCountryOptionsBsStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBsStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsBsStandardArgs{...}
+type TaxRegistrationCountryOptionsBsStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBsStandardOutput() TaxRegistrationCountryOptionsBsStandardOutput
+	ToTaxRegistrationCountryOptionsBsStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsBsStandardOutput
+}
+
+type TaxRegistrationCountryOptionsBsStandardArgs struct {
+	// Place of supply scheme used in an standard registration.
+	PlaceOfSupplyScheme pulumi.StringPtrInput `pulumi:"placeOfSupplyScheme"`
+}
+
+func (TaxRegistrationCountryOptionsBsStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBsStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBsStandardArgs) ToTaxRegistrationCountryOptionsBsStandardOutput() TaxRegistrationCountryOptionsBsStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsBsStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBsStandardArgs) ToTaxRegistrationCountryOptionsBsStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBsStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBsStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBsStandardArgs) ToTaxRegistrationCountryOptionsBsStandardPtrOutput() TaxRegistrationCountryOptionsBsStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBsStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBsStandardArgs) ToTaxRegistrationCountryOptionsBsStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBsStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBsStandardOutput).ToTaxRegistrationCountryOptionsBsStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBsStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsBsStandardArgs, TaxRegistrationCountryOptionsBsStandardPtr and TaxRegistrationCountryOptionsBsStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBsStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBsStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBsStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBsStandardPtrOutput() TaxRegistrationCountryOptionsBsStandardPtrOutput
+	ToTaxRegistrationCountryOptionsBsStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBsStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsBsStandardPtrType TaxRegistrationCountryOptionsBsStandardArgs
+
+func TaxRegistrationCountryOptionsBsStandardPtr(v *TaxRegistrationCountryOptionsBsStandardArgs) TaxRegistrationCountryOptionsBsStandardPtrInput {
+	return (*taxRegistrationCountryOptionsBsStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBsStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBsStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBsStandardPtrType) ToTaxRegistrationCountryOptionsBsStandardPtrOutput() TaxRegistrationCountryOptionsBsStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBsStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBsStandardPtrType) ToTaxRegistrationCountryOptionsBsStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBsStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBsStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBsStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBsStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBsStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBsStandardOutput) ToTaxRegistrationCountryOptionsBsStandardOutput() TaxRegistrationCountryOptionsBsStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBsStandardOutput) ToTaxRegistrationCountryOptionsBsStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBsStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBsStandardOutput) ToTaxRegistrationCountryOptionsBsStandardPtrOutput() TaxRegistrationCountryOptionsBsStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBsStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBsStandardOutput) ToTaxRegistrationCountryOptionsBsStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBsStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBsStandard) *TaxRegistrationCountryOptionsBsStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsBsStandardPtrOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsBsStandardOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBsStandard) *string { return v.PlaceOfSupplyScheme }).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBsStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBsStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBsStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBsStandardPtrOutput) ToTaxRegistrationCountryOptionsBsStandardPtrOutput() TaxRegistrationCountryOptionsBsStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBsStandardPtrOutput) ToTaxRegistrationCountryOptionsBsStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBsStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBsStandardPtrOutput) Elem() TaxRegistrationCountryOptionsBsStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBsStandard) TaxRegistrationCountryOptionsBsStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBsStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsBsStandardOutput)
+}
+
+// Place of supply scheme used in an standard registration.
+func (o TaxRegistrationCountryOptionsBsStandardPtrOutput) PlaceOfSupplyScheme() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBsStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PlaceOfSupplyScheme
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBw struct {
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsBwInput is an input type that accepts TaxRegistrationCountryOptionsBwArgs and TaxRegistrationCountryOptionsBwOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBwInput` via:
+//
+//	TaxRegistrationCountryOptionsBwArgs{...}
+type TaxRegistrationCountryOptionsBwInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBwOutput() TaxRegistrationCountryOptionsBwOutput
+	ToTaxRegistrationCountryOptionsBwOutputWithContext(context.Context) TaxRegistrationCountryOptionsBwOutput
+}
+
+type TaxRegistrationCountryOptionsBwArgs struct {
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsBwArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBw)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsBwArgs) ToTaxRegistrationCountryOptionsBwOutput() TaxRegistrationCountryOptionsBwOutput {
+	return i.ToTaxRegistrationCountryOptionsBwOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBwArgs) ToTaxRegistrationCountryOptionsBwOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBwOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBwOutput)
+}
+
+func (i TaxRegistrationCountryOptionsBwArgs) ToTaxRegistrationCountryOptionsBwPtrOutput() TaxRegistrationCountryOptionsBwPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBwPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsBwArgs) ToTaxRegistrationCountryOptionsBwPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBwPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBwOutput).ToTaxRegistrationCountryOptionsBwPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsBwPtrInput is an input type that accepts TaxRegistrationCountryOptionsBwArgs, TaxRegistrationCountryOptionsBwPtr and TaxRegistrationCountryOptionsBwPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsBwPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsBwArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsBwPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsBwPtrOutput() TaxRegistrationCountryOptionsBwPtrOutput
+	ToTaxRegistrationCountryOptionsBwPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsBwPtrOutput
+}
+
+type taxRegistrationCountryOptionsBwPtrType TaxRegistrationCountryOptionsBwArgs
+
+func TaxRegistrationCountryOptionsBwPtr(v *TaxRegistrationCountryOptionsBwArgs) TaxRegistrationCountryOptionsBwPtrInput {
+	return (*taxRegistrationCountryOptionsBwPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsBwPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBw)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsBwPtrType) ToTaxRegistrationCountryOptionsBwPtrOutput() TaxRegistrationCountryOptionsBwPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsBwPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsBwPtrType) ToTaxRegistrationCountryOptionsBwPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBwPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsBwPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBwOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBwOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBw)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBwOutput) ToTaxRegistrationCountryOptionsBwOutput() TaxRegistrationCountryOptionsBwOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBwOutput) ToTaxRegistrationCountryOptionsBwOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBwOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBwOutput) ToTaxRegistrationCountryOptionsBwPtrOutput() TaxRegistrationCountryOptionsBwPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsBwPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsBwOutput) ToTaxRegistrationCountryOptionsBwPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBwPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBw) *TaxRegistrationCountryOptionsBw {
+		return &v
+	}).(TaxRegistrationCountryOptionsBwPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBwOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBw) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsBwPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsBwPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBw)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsBwPtrOutput) ToTaxRegistrationCountryOptionsBwPtrOutput() TaxRegistrationCountryOptionsBwPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBwPtrOutput) ToTaxRegistrationCountryOptionsBwPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsBwPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsBwPtrOutput) Elem() TaxRegistrationCountryOptionsBwOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBw) TaxRegistrationCountryOptionsBw {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBw
+		return ret
+	}).(TaxRegistrationCountryOptionsBwOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsBwPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBw) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsBy struct {
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsByInput is an input type that accepts TaxRegistrationCountryOptionsByArgs and TaxRegistrationCountryOptionsByOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsByInput` via:
+//
+//	TaxRegistrationCountryOptionsByArgs{...}
+type TaxRegistrationCountryOptionsByInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsByOutput() TaxRegistrationCountryOptionsByOutput
+	ToTaxRegistrationCountryOptionsByOutputWithContext(context.Context) TaxRegistrationCountryOptionsByOutput
+}
+
+type TaxRegistrationCountryOptionsByArgs struct {
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsByArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBy)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsByArgs) ToTaxRegistrationCountryOptionsByOutput() TaxRegistrationCountryOptionsByOutput {
+	return i.ToTaxRegistrationCountryOptionsByOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsByArgs) ToTaxRegistrationCountryOptionsByOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsByOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsByOutput)
+}
+
+func (i TaxRegistrationCountryOptionsByArgs) ToTaxRegistrationCountryOptionsByPtrOutput() TaxRegistrationCountryOptionsByPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsByPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsByArgs) ToTaxRegistrationCountryOptionsByPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsByPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsByOutput).ToTaxRegistrationCountryOptionsByPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsByPtrInput is an input type that accepts TaxRegistrationCountryOptionsByArgs, TaxRegistrationCountryOptionsByPtr and TaxRegistrationCountryOptionsByPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsByPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsByArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsByPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsByPtrOutput() TaxRegistrationCountryOptionsByPtrOutput
+	ToTaxRegistrationCountryOptionsByPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsByPtrOutput
+}
+
+type taxRegistrationCountryOptionsByPtrType TaxRegistrationCountryOptionsByArgs
+
+func TaxRegistrationCountryOptionsByPtr(v *TaxRegistrationCountryOptionsByArgs) TaxRegistrationCountryOptionsByPtrInput {
+	return (*taxRegistrationCountryOptionsByPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsByPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBy)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsByPtrType) ToTaxRegistrationCountryOptionsByPtrOutput() TaxRegistrationCountryOptionsByPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsByPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsByPtrType) ToTaxRegistrationCountryOptionsByPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsByPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsByPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsByOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsByOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsBy)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsByOutput) ToTaxRegistrationCountryOptionsByOutput() TaxRegistrationCountryOptionsByOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsByOutput) ToTaxRegistrationCountryOptionsByOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsByOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsByOutput) ToTaxRegistrationCountryOptionsByPtrOutput() TaxRegistrationCountryOptionsByPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsByPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsByOutput) ToTaxRegistrationCountryOptionsByPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsByPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsBy) *TaxRegistrationCountryOptionsBy {
+		return &v
+	}).(TaxRegistrationCountryOptionsByPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsByOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsBy) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsByPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsByPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsBy)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsByPtrOutput) ToTaxRegistrationCountryOptionsByPtrOutput() TaxRegistrationCountryOptionsByPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsByPtrOutput) ToTaxRegistrationCountryOptionsByPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsByPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsByPtrOutput) Elem() TaxRegistrationCountryOptionsByOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBy) TaxRegistrationCountryOptionsBy {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsBy
+		return ret
+	}).(TaxRegistrationCountryOptionsByOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsByPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsBy) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsCa struct {
+	ProvinceStandard *TaxRegistrationCountryOptionsCaProvinceStandard `pulumi:"provinceStandard"`
+	// Type of registration in Canada.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsCaInput is an input type that accepts TaxRegistrationCountryOptionsCaArgs and TaxRegistrationCountryOptionsCaOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsCaInput` via:
+//
+//	TaxRegistrationCountryOptionsCaArgs{...}
+type TaxRegistrationCountryOptionsCaInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsCaOutput() TaxRegistrationCountryOptionsCaOutput
+	ToTaxRegistrationCountryOptionsCaOutputWithContext(context.Context) TaxRegistrationCountryOptionsCaOutput
+}
+
+type TaxRegistrationCountryOptionsCaArgs struct {
+	ProvinceStandard TaxRegistrationCountryOptionsCaProvinceStandardPtrInput `pulumi:"provinceStandard"`
+	// Type of registration in Canada.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsCaArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsCa)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsCaArgs) ToTaxRegistrationCountryOptionsCaOutput() TaxRegistrationCountryOptionsCaOutput {
+	return i.ToTaxRegistrationCountryOptionsCaOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsCaArgs) ToTaxRegistrationCountryOptionsCaOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCaOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsCaOutput)
+}
+
+func (i TaxRegistrationCountryOptionsCaArgs) ToTaxRegistrationCountryOptionsCaPtrOutput() TaxRegistrationCountryOptionsCaPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsCaPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsCaArgs) ToTaxRegistrationCountryOptionsCaPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCaPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsCaOutput).ToTaxRegistrationCountryOptionsCaPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsCaPtrInput is an input type that accepts TaxRegistrationCountryOptionsCaArgs, TaxRegistrationCountryOptionsCaPtr and TaxRegistrationCountryOptionsCaPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsCaPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsCaArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsCaPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsCaPtrOutput() TaxRegistrationCountryOptionsCaPtrOutput
+	ToTaxRegistrationCountryOptionsCaPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsCaPtrOutput
+}
+
+type taxRegistrationCountryOptionsCaPtrType TaxRegistrationCountryOptionsCaArgs
+
+func TaxRegistrationCountryOptionsCaPtr(v *TaxRegistrationCountryOptionsCaArgs) TaxRegistrationCountryOptionsCaPtrInput {
+	return (*taxRegistrationCountryOptionsCaPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsCaPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsCa)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsCaPtrType) ToTaxRegistrationCountryOptionsCaPtrOutput() TaxRegistrationCountryOptionsCaPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsCaPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsCaPtrType) ToTaxRegistrationCountryOptionsCaPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCaPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsCaPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsCaOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsCaOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsCa)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsCaOutput) ToTaxRegistrationCountryOptionsCaOutput() TaxRegistrationCountryOptionsCaOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsCaOutput) ToTaxRegistrationCountryOptionsCaOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCaOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsCaOutput) ToTaxRegistrationCountryOptionsCaPtrOutput() TaxRegistrationCountryOptionsCaPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsCaPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsCaOutput) ToTaxRegistrationCountryOptionsCaPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCaPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsCa) *TaxRegistrationCountryOptionsCa {
+		return &v
+	}).(TaxRegistrationCountryOptionsCaPtrOutput)
+}
+
+func (o TaxRegistrationCountryOptionsCaOutput) ProvinceStandard() TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsCa) *TaxRegistrationCountryOptionsCaProvinceStandard {
+		return v.ProvinceStandard
+	}).(TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput)
+}
+
+// Type of registration in Canada.
+func (o TaxRegistrationCountryOptionsCaOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsCa) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsCaPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsCaPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsCa)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsCaPtrOutput) ToTaxRegistrationCountryOptionsCaPtrOutput() TaxRegistrationCountryOptionsCaPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsCaPtrOutput) ToTaxRegistrationCountryOptionsCaPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCaPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsCaPtrOutput) Elem() TaxRegistrationCountryOptionsCaOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsCa) TaxRegistrationCountryOptionsCa {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsCa
+		return ret
+	}).(TaxRegistrationCountryOptionsCaOutput)
+}
+
+func (o TaxRegistrationCountryOptionsCaPtrOutput) ProvinceStandard() TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsCa) *TaxRegistrationCountryOptionsCaProvinceStandard {
+		if v == nil {
+			return nil
+		}
+		return v.ProvinceStandard
+	}).(TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput)
+}
+
+// Type of registration in Canada.
+func (o TaxRegistrationCountryOptionsCaPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsCa) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsCaProvinceStandard struct {
+	// Two-letter CA province code ([ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2)).
+	Province string `pulumi:"province"`
+}
+
+// TaxRegistrationCountryOptionsCaProvinceStandardInput is an input type that accepts TaxRegistrationCountryOptionsCaProvinceStandardArgs and TaxRegistrationCountryOptionsCaProvinceStandardOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsCaProvinceStandardInput` via:
+//
+//	TaxRegistrationCountryOptionsCaProvinceStandardArgs{...}
+type TaxRegistrationCountryOptionsCaProvinceStandardInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsCaProvinceStandardOutput() TaxRegistrationCountryOptionsCaProvinceStandardOutput
+	ToTaxRegistrationCountryOptionsCaProvinceStandardOutputWithContext(context.Context) TaxRegistrationCountryOptionsCaProvinceStandardOutput
+}
+
+type TaxRegistrationCountryOptionsCaProvinceStandardArgs struct {
+	// Two-letter CA province code ([ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2)).
+	Province pulumi.StringInput `pulumi:"province"`
+}
+
+func (TaxRegistrationCountryOptionsCaProvinceStandardArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsCaProvinceStandard)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsCaProvinceStandardArgs) ToTaxRegistrationCountryOptionsCaProvinceStandardOutput() TaxRegistrationCountryOptionsCaProvinceStandardOutput {
+	return i.ToTaxRegistrationCountryOptionsCaProvinceStandardOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsCaProvinceStandardArgs) ToTaxRegistrationCountryOptionsCaProvinceStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCaProvinceStandardOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsCaProvinceStandardOutput)
+}
+
+func (i TaxRegistrationCountryOptionsCaProvinceStandardArgs) ToTaxRegistrationCountryOptionsCaProvinceStandardPtrOutput() TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsCaProvinceStandardPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsCaProvinceStandardArgs) ToTaxRegistrationCountryOptionsCaProvinceStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsCaProvinceStandardOutput).ToTaxRegistrationCountryOptionsCaProvinceStandardPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsCaProvinceStandardPtrInput is an input type that accepts TaxRegistrationCountryOptionsCaProvinceStandardArgs, TaxRegistrationCountryOptionsCaProvinceStandardPtr and TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsCaProvinceStandardPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsCaProvinceStandardArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsCaProvinceStandardPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsCaProvinceStandardPtrOutput() TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput
+	ToTaxRegistrationCountryOptionsCaProvinceStandardPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput
+}
+
+type taxRegistrationCountryOptionsCaProvinceStandardPtrType TaxRegistrationCountryOptionsCaProvinceStandardArgs
+
+func TaxRegistrationCountryOptionsCaProvinceStandardPtr(v *TaxRegistrationCountryOptionsCaProvinceStandardArgs) TaxRegistrationCountryOptionsCaProvinceStandardPtrInput {
+	return (*taxRegistrationCountryOptionsCaProvinceStandardPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsCaProvinceStandardPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsCaProvinceStandard)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsCaProvinceStandardPtrType) ToTaxRegistrationCountryOptionsCaProvinceStandardPtrOutput() TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsCaProvinceStandardPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsCaProvinceStandardPtrType) ToTaxRegistrationCountryOptionsCaProvinceStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsCaProvinceStandardOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsCaProvinceStandardOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsCaProvinceStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsCaProvinceStandardOutput) ToTaxRegistrationCountryOptionsCaProvinceStandardOutput() TaxRegistrationCountryOptionsCaProvinceStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsCaProvinceStandardOutput) ToTaxRegistrationCountryOptionsCaProvinceStandardOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCaProvinceStandardOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsCaProvinceStandardOutput) ToTaxRegistrationCountryOptionsCaProvinceStandardPtrOutput() TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsCaProvinceStandardPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsCaProvinceStandardOutput) ToTaxRegistrationCountryOptionsCaProvinceStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsCaProvinceStandard) *TaxRegistrationCountryOptionsCaProvinceStandard {
+		return &v
+	}).(TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput)
+}
+
+// Two-letter CA province code ([ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2)).
+func (o TaxRegistrationCountryOptionsCaProvinceStandardOutput) Province() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsCaProvinceStandard) string { return v.Province }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsCaProvinceStandard)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput) ToTaxRegistrationCountryOptionsCaProvinceStandardPtrOutput() TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput) ToTaxRegistrationCountryOptionsCaProvinceStandardPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput) Elem() TaxRegistrationCountryOptionsCaProvinceStandardOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsCaProvinceStandard) TaxRegistrationCountryOptionsCaProvinceStandard {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsCaProvinceStandard
+		return ret
+	}).(TaxRegistrationCountryOptionsCaProvinceStandardOutput)
+}
+
+// Two-letter CA province code ([ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2)).
+func (o TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput) Province() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsCaProvinceStandard) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Province
+	}).(pulumi.StringPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsCd struct {
+	// Options for the standard registration.
+	Standard *TaxRegistrationCountryOptionsCdStandard `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type string `pulumi:"type"`
+}
+
+// TaxRegistrationCountryOptionsCdInput is an input type that accepts TaxRegistrationCountryOptionsCdArgs and TaxRegistrationCountryOptionsCdOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsCdInput` via:
+//
+//	TaxRegistrationCountryOptionsCdArgs{...}
+type TaxRegistrationCountryOptionsCdInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsCdOutput() TaxRegistrationCountryOptionsCdOutput
+	ToTaxRegistrationCountryOptionsCdOutputWithContext(context.Context) TaxRegistrationCountryOptionsCdOutput
+}
+
+type TaxRegistrationCountryOptionsCdArgs struct {
+	// Options for the standard registration.
+	Standard TaxRegistrationCountryOptionsCdStandardPtrInput `pulumi:"standard"`
+	// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+	Type pulumi.StringInput `pulumi:"type"`
+}
+
+func (TaxRegistrationCountryOptionsCdArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsCd)(nil)).Elem()
+}
+
+func (i TaxRegistrationCountryOptionsCdArgs) ToTaxRegistrationCountryOptionsCdOutput() TaxRegistrationCountryOptionsCdOutput {
+	return i.ToTaxRegistrationCountryOptionsCdOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsCdArgs) ToTaxRegistrationCountryOptionsCdOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCdOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsCdOutput)
+}
+
+func (i TaxRegistrationCountryOptionsCdArgs) ToTaxRegistrationCountryOptionsCdPtrOutput() TaxRegistrationCountryOptionsCdPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsCdPtrOutputWithContext(context.Background())
+}
+
+func (i TaxRegistrationCountryOptionsCdArgs) ToTaxRegistrationCountryOptionsCdPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCdPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsCdOutput).ToTaxRegistrationCountryOptionsCdPtrOutputWithContext(ctx)
+}
+
+// TaxRegistrationCountryOptionsCdPtrInput is an input type that accepts TaxRegistrationCountryOptionsCdArgs, TaxRegistrationCountryOptionsCdPtr and TaxRegistrationCountryOptionsCdPtrOutput values.
+// You can construct a concrete instance of `TaxRegistrationCountryOptionsCdPtrInput` via:
+//
+//	        TaxRegistrationCountryOptionsCdArgs{...}
+//
+//	or:
+//
+//	        nil
+type TaxRegistrationCountryOptionsCdPtrInput interface {
+	pulumi.Input
+
+	ToTaxRegistrationCountryOptionsCdPtrOutput() TaxRegistrationCountryOptionsCdPtrOutput
+	ToTaxRegistrationCountryOptionsCdPtrOutputWithContext(context.Context) TaxRegistrationCountryOptionsCdPtrOutput
+}
+
+type taxRegistrationCountryOptionsCdPtrType TaxRegistrationCountryOptionsCdArgs
+
+func TaxRegistrationCountryOptionsCdPtr(v *TaxRegistrationCountryOptionsCdArgs) TaxRegistrationCountryOptionsCdPtrInput {
+	return (*taxRegistrationCountryOptionsCdPtrType)(v)
+}
+
+func (*taxRegistrationCountryOptionsCdPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsCd)(nil)).Elem()
+}
+
+func (i *taxRegistrationCountryOptionsCdPtrType) ToTaxRegistrationCountryOptionsCdPtrOutput() TaxRegistrationCountryOptionsCdPtrOutput {
+	return i.ToTaxRegistrationCountryOptionsCdPtrOutputWithContext(context.Background())
+}
+
+func (i *taxRegistrationCountryOptionsCdPtrType) ToTaxRegistrationCountryOptionsCdPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCdPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(TaxRegistrationCountryOptionsCdPtrOutput)
+}
+
+type TaxRegistrationCountryOptionsCdOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsCdOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*TaxRegistrationCountryOptionsCd)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsCdOutput) ToTaxRegistrationCountryOptionsCdOutput() TaxRegistrationCountryOptionsCdOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsCdOutput) ToTaxRegistrationCountryOptionsCdOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCdOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsCdOutput) ToTaxRegistrationCountryOptionsCdPtrOutput() TaxRegistrationCountryOptionsCdPtrOutput {
+	return o.ToTaxRegistrationCountryOptionsCdPtrOutputWithContext(context.Background())
+}
+
+func (o TaxRegistrationCountryOptionsCdOutput) ToTaxRegistrationCountryOptionsCdPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCdPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v TaxRegistrationCountryOptionsCd) *TaxRegistrationCountryOptionsCd {
+		return &v
+	}).(TaxRegistrationCountryOptionsCdPtrOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsCdOutput) Standard() TaxRegistrationCountryOptionsCdStandardPtrOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsCd) *TaxRegistrationCountryOptionsCdStandard { return v.Standard }).(TaxRegistrationCountryOptionsCdStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsCdOutput) Type() pulumi.StringOutput {
+	return o.ApplyT(func(v TaxRegistrationCountryOptionsCd) string { return v.Type }).(pulumi.StringOutput)
+}
+
+type TaxRegistrationCountryOptionsCdPtrOutput struct{ *pulumi.OutputState }
+
+func (TaxRegistrationCountryOptionsCdPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**TaxRegistrationCountryOptionsCd)(nil)).Elem()
+}
+
+func (o TaxRegistrationCountryOptionsCdPtrOutput) ToTaxRegistrationCountryOptionsCdPtrOutput() TaxRegistrationCountryOptionsCdPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsCdPtrOutput) ToTaxRegistrationCountryOptionsCdPtrOutputWithContext(ctx context.Context) TaxRegistrationCountryOptionsCdPtrOutput {
+	return o
+}
+
+func (o TaxRegistrationCountryOptionsCdPtrOutput) Elem() TaxRegistrationCountryOptionsCdOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsCd) TaxRegistrationCountryOptionsCd {
+		if v != nil {
+			return *v
+		}
+		var ret TaxRegistrationCountryOptionsCd
+		return ret
+	}).(TaxRegistrationCountryOptionsCdOutput)
+}
+
+// Options for the standard registration.
+func (o TaxRegistrationCountryOptionsCdPtrOutput) Standard() TaxRegistrationCountryOptionsCdStandardPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsCd) *TaxRegistrationCountryOptionsCdStandard {
+		if v == nil {
+			return nil
+		}
+		return v.Standard
+	}).(TaxRegistrationCountryOptionsCdStandardPtrOutput)
+}
+
+// Type of registration in <span pulumi-lang-nodejs="`country`" pulumi-lang-dotnet="`Country`" pulumi-lang-go="`country`" pulumi-lang-python="`country`" pulumi-lang-yaml="`country`" pulumi-lang-java="`country`" pulumi-lang-hcl="`country`">`country`</span>.
+func (o TaxRegistrationCountryOptionsCdPtrOutput) Type() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *TaxRegistrationCountryOptionsCd) *string {
+		if v == nil {
+			return nil
+		}
+		return &v.Type
+	}).(pulumi.StringPtrOutput)
+}
+
 type TaxRegistrationCountryOptionsCdStandard struct {
 	// Place of supply scheme used in an standard registration.
 	PlaceOfSupplyScheme *string `pulumi:"placeOfSupplyScheme"`
@@ -53506,7 +69141,299 @@ func (o V2MoneyManagementRecipientVerificationStatusTransitionsPtrOutput) Consum
 	}).(pulumi.StringPtrOutput)
 }
 
+type GetMetronomeBillableMetricsMetric struct {
+	AggregationType string `pulumi:"aggregationType"`
+	ArchivedAt      string `pulumi:"archivedAt"`
+	Id              string `pulumi:"id"`
+	Name            string `pulumi:"name"`
+}
+
+// GetMetronomeBillableMetricsMetricInput is an input type that accepts GetMetronomeBillableMetricsMetricArgs and GetMetronomeBillableMetricsMetricOutput values.
+// You can construct a concrete instance of `GetMetronomeBillableMetricsMetricInput` via:
+//
+//	GetMetronomeBillableMetricsMetricArgs{...}
+type GetMetronomeBillableMetricsMetricInput interface {
+	pulumi.Input
+
+	ToGetMetronomeBillableMetricsMetricOutput() GetMetronomeBillableMetricsMetricOutput
+	ToGetMetronomeBillableMetricsMetricOutputWithContext(context.Context) GetMetronomeBillableMetricsMetricOutput
+}
+
+type GetMetronomeBillableMetricsMetricArgs struct {
+	AggregationType pulumi.StringInput `pulumi:"aggregationType"`
+	ArchivedAt      pulumi.StringInput `pulumi:"archivedAt"`
+	Id              pulumi.StringInput `pulumi:"id"`
+	Name            pulumi.StringInput `pulumi:"name"`
+}
+
+func (GetMetronomeBillableMetricsMetricArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetMetronomeBillableMetricsMetric)(nil)).Elem()
+}
+
+func (i GetMetronomeBillableMetricsMetricArgs) ToGetMetronomeBillableMetricsMetricOutput() GetMetronomeBillableMetricsMetricOutput {
+	return i.ToGetMetronomeBillableMetricsMetricOutputWithContext(context.Background())
+}
+
+func (i GetMetronomeBillableMetricsMetricArgs) ToGetMetronomeBillableMetricsMetricOutputWithContext(ctx context.Context) GetMetronomeBillableMetricsMetricOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetMetronomeBillableMetricsMetricOutput)
+}
+
+// GetMetronomeBillableMetricsMetricArrayInput is an input type that accepts GetMetronomeBillableMetricsMetricArray and GetMetronomeBillableMetricsMetricArrayOutput values.
+// You can construct a concrete instance of `GetMetronomeBillableMetricsMetricArrayInput` via:
+//
+//	GetMetronomeBillableMetricsMetricArray{ GetMetronomeBillableMetricsMetricArgs{...} }
+type GetMetronomeBillableMetricsMetricArrayInput interface {
+	pulumi.Input
+
+	ToGetMetronomeBillableMetricsMetricArrayOutput() GetMetronomeBillableMetricsMetricArrayOutput
+	ToGetMetronomeBillableMetricsMetricArrayOutputWithContext(context.Context) GetMetronomeBillableMetricsMetricArrayOutput
+}
+
+type GetMetronomeBillableMetricsMetricArray []GetMetronomeBillableMetricsMetricInput
+
+func (GetMetronomeBillableMetricsMetricArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetMetronomeBillableMetricsMetric)(nil)).Elem()
+}
+
+func (i GetMetronomeBillableMetricsMetricArray) ToGetMetronomeBillableMetricsMetricArrayOutput() GetMetronomeBillableMetricsMetricArrayOutput {
+	return i.ToGetMetronomeBillableMetricsMetricArrayOutputWithContext(context.Background())
+}
+
+func (i GetMetronomeBillableMetricsMetricArray) ToGetMetronomeBillableMetricsMetricArrayOutputWithContext(ctx context.Context) GetMetronomeBillableMetricsMetricArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetMetronomeBillableMetricsMetricArrayOutput)
+}
+
+type GetMetronomeBillableMetricsMetricOutput struct{ *pulumi.OutputState }
+
+func (GetMetronomeBillableMetricsMetricOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetMetronomeBillableMetricsMetric)(nil)).Elem()
+}
+
+func (o GetMetronomeBillableMetricsMetricOutput) ToGetMetronomeBillableMetricsMetricOutput() GetMetronomeBillableMetricsMetricOutput {
+	return o
+}
+
+func (o GetMetronomeBillableMetricsMetricOutput) ToGetMetronomeBillableMetricsMetricOutputWithContext(ctx context.Context) GetMetronomeBillableMetricsMetricOutput {
+	return o
+}
+
+func (o GetMetronomeBillableMetricsMetricOutput) AggregationType() pulumi.StringOutput {
+	return o.ApplyT(func(v GetMetronomeBillableMetricsMetric) string { return v.AggregationType }).(pulumi.StringOutput)
+}
+
+func (o GetMetronomeBillableMetricsMetricOutput) ArchivedAt() pulumi.StringOutput {
+	return o.ApplyT(func(v GetMetronomeBillableMetricsMetric) string { return v.ArchivedAt }).(pulumi.StringOutput)
+}
+
+func (o GetMetronomeBillableMetricsMetricOutput) Id() pulumi.StringOutput {
+	return o.ApplyT(func(v GetMetronomeBillableMetricsMetric) string { return v.Id }).(pulumi.StringOutput)
+}
+
+func (o GetMetronomeBillableMetricsMetricOutput) Name() pulumi.StringOutput {
+	return o.ApplyT(func(v GetMetronomeBillableMetricsMetric) string { return v.Name }).(pulumi.StringOutput)
+}
+
+type GetMetronomeBillableMetricsMetricArrayOutput struct{ *pulumi.OutputState }
+
+func (GetMetronomeBillableMetricsMetricArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetMetronomeBillableMetricsMetric)(nil)).Elem()
+}
+
+func (o GetMetronomeBillableMetricsMetricArrayOutput) ToGetMetronomeBillableMetricsMetricArrayOutput() GetMetronomeBillableMetricsMetricArrayOutput {
+	return o
+}
+
+func (o GetMetronomeBillableMetricsMetricArrayOutput) ToGetMetronomeBillableMetricsMetricArrayOutputWithContext(ctx context.Context) GetMetronomeBillableMetricsMetricArrayOutput {
+	return o
+}
+
+func (o GetMetronomeBillableMetricsMetricArrayOutput) Index(i pulumi.IntInput) GetMetronomeBillableMetricsMetricOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetMetronomeBillableMetricsMetric {
+		return vs[0].([]GetMetronomeBillableMetricsMetric)[vs[1].(int)]
+	}).(GetMetronomeBillableMetricsMetricOutput)
+}
+
 func init() {
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleBillingModeFlexibleInput)(nil)).Elem(), SubscriptionScheduleBillingModeFlexibleArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleBillingModeFlexiblePtrInput)(nil)).Elem(), SubscriptionScheduleBillingModeFlexibleArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleCurrentPhaseInput)(nil)).Elem(), SubscriptionScheduleCurrentPhaseArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleCurrentPhasePtrInput)(nil)).Elem(), SubscriptionScheduleCurrentPhaseArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsPtrInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsAutomaticTaxInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsAutomaticTaxArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsAutomaticTaxPtrInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsAutomaticTaxArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsBillingThresholdsInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsBillingThresholdsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsBillingThresholdsPtrInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsBillingThresholdsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsInvoiceSettingsInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsInvoiceSettingsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsInvoiceSettingsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsTransferDataInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsTransferDataArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionScheduleDefaultSettingsTransferDataPtrInput)(nil)).Elem(), SubscriptionScheduleDefaultSettingsTransferDataArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseScheduleInput)(nil)).Elem(), SubscriptionSchedulePauseScheduleArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseScheduleArrayInput)(nil)).Elem(), SubscriptionSchedulePauseScheduleArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseInput)(nil)).Elem(), SubscriptionSchedulePauseSchedulePauseArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseSchedulePausePtrInput)(nil)).Elem(), SubscriptionSchedulePauseSchedulePauseArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettingsInput)(nil)).Elem(), SubscriptionSchedulePauseSchedulePauseSettingsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettingsPtrInput)(nil)).Elem(), SubscriptionSchedulePauseSchedulePauseSettingsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettingsBillForInput)(nil)).Elem(), SubscriptionSchedulePauseSchedulePauseSettingsBillForArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrInput)(nil)).Elem(), SubscriptionSchedulePauseSchedulePauseSettingsBillForArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughInput)(nil)).Elem(), SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrInput)(nil)).Elem(), SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromInput)(nil)).Elem(), SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrInput)(nil)).Elem(), SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseStatusInput)(nil)).Elem(), SubscriptionSchedulePauseSchedulePauseStatusArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseStatusPtrInput)(nil)).Elem(), SubscriptionSchedulePauseSchedulePauseStatusArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseStatusErrorInput)(nil)).Elem(), SubscriptionSchedulePauseSchedulePauseStatusErrorArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseSchedulePauseStatusErrorPtrInput)(nil)).Elem(), SubscriptionSchedulePauseSchedulePauseStatusErrorArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseScheduleResumeInput)(nil)).Elem(), SubscriptionSchedulePauseScheduleResumeArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseScheduleResumePtrInput)(nil)).Elem(), SubscriptionSchedulePauseScheduleResumeArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseScheduleResumeSettingsInput)(nil)).Elem(), SubscriptionSchedulePauseScheduleResumeSettingsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseScheduleResumeSettingsPtrInput)(nil)).Elem(), SubscriptionSchedulePauseScheduleResumeSettingsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseScheduleResumeStatusInput)(nil)).Elem(), SubscriptionSchedulePauseScheduleResumeStatusArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseScheduleResumeStatusPtrInput)(nil)).Elem(), SubscriptionSchedulePauseScheduleResumeStatusArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseScheduleResumeStatusErrorInput)(nil)).Elem(), SubscriptionSchedulePauseScheduleResumeStatusErrorArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePauseScheduleResumeStatusErrorPtrInput)(nil)).Elem(), SubscriptionSchedulePauseScheduleResumeStatusErrorArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseInput)(nil)).Elem(), SubscriptionSchedulePhaseArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseArrayInput)(nil)).Elem(), SubscriptionSchedulePhaseArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemInput)(nil)).Elem(), SubscriptionSchedulePhaseAddInvoiceItemArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemArrayInput)(nil)).Elem(), SubscriptionSchedulePhaseAddInvoiceItemArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemDiscountInput)(nil)).Elem(), SubscriptionSchedulePhaseAddInvoiceItemDiscountArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayInput)(nil)).Elem(), SubscriptionSchedulePhaseAddInvoiceItemDiscountArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPeriodInput)(nil)).Elem(), SubscriptionSchedulePhaseAddInvoiceItemPeriodArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrInput)(nil)).Elem(), SubscriptionSchedulePhaseAddInvoiceItemPeriodArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPeriodEndInput)(nil)).Elem(), SubscriptionSchedulePhaseAddInvoiceItemPeriodEndArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrInput)(nil)).Elem(), SubscriptionSchedulePhaseAddInvoiceItemPeriodEndArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPeriodStartInput)(nil)).Elem(), SubscriptionSchedulePhaseAddInvoiceItemPeriodStartArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrInput)(nil)).Elem(), SubscriptionSchedulePhaseAddInvoiceItemPeriodStartArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPriceDataInput)(nil)).Elem(), SubscriptionSchedulePhaseAddInvoiceItemPriceDataArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrInput)(nil)).Elem(), SubscriptionSchedulePhaseAddInvoiceItemPriceDataArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAutomaticTaxInput)(nil)).Elem(), SubscriptionSchedulePhaseAutomaticTaxArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAutomaticTaxPtrInput)(nil)).Elem(), SubscriptionSchedulePhaseAutomaticTaxArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAutomaticTaxLiabilityInput)(nil)).Elem(), SubscriptionSchedulePhaseAutomaticTaxLiabilityArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrInput)(nil)).Elem(), SubscriptionSchedulePhaseAutomaticTaxLiabilityArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseBillingThresholdsInput)(nil)).Elem(), SubscriptionSchedulePhaseBillingThresholdsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseBillingThresholdsPtrInput)(nil)).Elem(), SubscriptionSchedulePhaseBillingThresholdsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseDiscountInput)(nil)).Elem(), SubscriptionSchedulePhaseDiscountArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseDiscountArrayInput)(nil)).Elem(), SubscriptionSchedulePhaseDiscountArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseDurationInput)(nil)).Elem(), SubscriptionSchedulePhaseDurationArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseDurationPtrInput)(nil)).Elem(), SubscriptionSchedulePhaseDurationArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseInvoiceSettingsInput)(nil)).Elem(), SubscriptionSchedulePhaseInvoiceSettingsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseInvoiceSettingsPtrInput)(nil)).Elem(), SubscriptionSchedulePhaseInvoiceSettingsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseInvoiceSettingsCustomFieldInput)(nil)).Elem(), SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayInput)(nil)).Elem(), SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseInvoiceSettingsIssuerInput)(nil)).Elem(), SubscriptionSchedulePhaseInvoiceSettingsIssuerArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrInput)(nil)).Elem(), SubscriptionSchedulePhaseInvoiceSettingsIssuerArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseItemInput)(nil)).Elem(), SubscriptionSchedulePhaseItemArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseItemArrayInput)(nil)).Elem(), SubscriptionSchedulePhaseItemArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseItemBillingThresholdsInput)(nil)).Elem(), SubscriptionSchedulePhaseItemBillingThresholdsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseItemBillingThresholdsPtrInput)(nil)).Elem(), SubscriptionSchedulePhaseItemBillingThresholdsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseItemDiscountInput)(nil)).Elem(), SubscriptionSchedulePhaseItemDiscountArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseItemDiscountArrayInput)(nil)).Elem(), SubscriptionSchedulePhaseItemDiscountArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseItemPriceDataInput)(nil)).Elem(), SubscriptionSchedulePhaseItemPriceDataArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseItemPriceDataPtrInput)(nil)).Elem(), SubscriptionSchedulePhaseItemPriceDataArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseItemPriceDataRecurringInput)(nil)).Elem(), SubscriptionSchedulePhaseItemPriceDataRecurringArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseItemPriceDataRecurringPtrInput)(nil)).Elem(), SubscriptionSchedulePhaseItemPriceDataRecurringArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseTransferDataInput)(nil)).Elem(), SubscriptionSchedulePhaseTransferDataArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionSchedulePhaseTransferDataPtrInput)(nil)).Elem(), SubscriptionSchedulePhaseTransferDataArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionStatusDetailsInput)(nil)).Elem(), SubscriptionStatusDetailsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionStatusDetailsPtrInput)(nil)).Elem(), SubscriptionStatusDetailsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionStatusDetailsPausedInput)(nil)).Elem(), SubscriptionStatusDetailsPausedArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionStatusDetailsPausedPtrInput)(nil)).Elem(), SubscriptionStatusDetailsPausedArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionStatusDetailsPausedSubscriptionInput)(nil)).Elem(), SubscriptionStatusDetailsPausedSubscriptionArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionStatusDetailsPausedSubscriptionPtrInput)(nil)).Elem(), SubscriptionStatusDetailsPausedSubscriptionArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionTransferDataInput)(nil)).Elem(), SubscriptionTransferDataArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionTransferDataPtrInput)(nil)).Elem(), SubscriptionTransferDataArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionTrialSettingsInput)(nil)).Elem(), SubscriptionTrialSettingsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionTrialSettingsPtrInput)(nil)).Elem(), SubscriptionTrialSettingsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionTrialSettingsEndBehaviorInput)(nil)).Elem(), SubscriptionTrialSettingsEndBehaviorArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*SubscriptionTrialSettingsEndBehaviorPtrInput)(nil)).Elem(), SubscriptionTrialSettingsEndBehaviorArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxIdOwnerInput)(nil)).Elem(), TaxIdOwnerArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxIdOwnerPtrInput)(nil)).Elem(), TaxIdOwnerArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxIdVerificationInput)(nil)).Elem(), TaxIdVerificationArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxIdVerificationPtrInput)(nil)).Elem(), TaxIdVerificationArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxLocationAddressInput)(nil)).Elem(), TaxLocationAddressArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxLocationAddressPtrInput)(nil)).Elem(), TaxLocationAddressArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRateFlatAmountInput)(nil)).Elem(), TaxRateFlatAmountArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRateFlatAmountPtrInput)(nil)).Elem(), TaxRateFlatAmountArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsInput)(nil)).Elem(), TaxRegistrationCountryOptionsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAeInput)(nil)).Elem(), TaxRegistrationCountryOptionsAeArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAePtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsAeArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAeStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsAeStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAeStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsAeStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAlInput)(nil)).Elem(), TaxRegistrationCountryOptionsAlArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAlPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsAlArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAlStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsAlStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAlStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsAlStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAmInput)(nil)).Elem(), TaxRegistrationCountryOptionsAmArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAmPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsAmArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAoInput)(nil)).Elem(), TaxRegistrationCountryOptionsAoArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAoPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsAoArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAoStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsAoStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAoStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsAoStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAtInput)(nil)).Elem(), TaxRegistrationCountryOptionsAtArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAtPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsAtArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAtStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsAtStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAtStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsAtStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAuInput)(nil)).Elem(), TaxRegistrationCountryOptionsAuArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAuPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsAuArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAuStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsAuStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAuStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsAuStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAwInput)(nil)).Elem(), TaxRegistrationCountryOptionsAwArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAwPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsAwArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAwStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsAwStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAwStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsAwStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAzInput)(nil)).Elem(), TaxRegistrationCountryOptionsAzArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsAzPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsAzArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBaInput)(nil)).Elem(), TaxRegistrationCountryOptionsBaArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBaPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBaArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBaStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsBaStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBaStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBaStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBbInput)(nil)).Elem(), TaxRegistrationCountryOptionsBbArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBbPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBbArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBbStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsBbStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBbStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBbStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBdInput)(nil)).Elem(), TaxRegistrationCountryOptionsBdArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBdPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBdArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBdStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsBdStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBdStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBdStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBeInput)(nil)).Elem(), TaxRegistrationCountryOptionsBeArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBePtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBeArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBeStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsBeStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBeStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBeStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBfInput)(nil)).Elem(), TaxRegistrationCountryOptionsBfArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBfPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBfArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBfStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsBfStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBfStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBfStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBgInput)(nil)).Elem(), TaxRegistrationCountryOptionsBgArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBgPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBgArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBgStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsBgStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBgStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBgStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBhInput)(nil)).Elem(), TaxRegistrationCountryOptionsBhArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBhPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBhArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBhStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsBhStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBhStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBhStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBjInput)(nil)).Elem(), TaxRegistrationCountryOptionsBjArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBjPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBjArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBsInput)(nil)).Elem(), TaxRegistrationCountryOptionsBsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBsPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBsStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsBsStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBsStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBsStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBwInput)(nil)).Elem(), TaxRegistrationCountryOptionsBwArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsBwPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsBwArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsByInput)(nil)).Elem(), TaxRegistrationCountryOptionsByArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsByPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsByArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsCaInput)(nil)).Elem(), TaxRegistrationCountryOptionsCaArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsCaPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsCaArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsCaProvinceStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsCaProvinceStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsCaProvinceStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsCaProvinceStandardArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsCdInput)(nil)).Elem(), TaxRegistrationCountryOptionsCdArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsCdPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsCdArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsCdStandardInput)(nil)).Elem(), TaxRegistrationCountryOptionsCdStandardArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsCdStandardPtrInput)(nil)).Elem(), TaxRegistrationCountryOptionsCdStandardArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*TaxRegistrationCountryOptionsChInput)(nil)).Elem(), TaxRegistrationCountryOptionsChArgs{})
@@ -54175,6 +70102,188 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*V2MoneyManagementRecipientVerificationMatchResultDetailsPtrInput)(nil)).Elem(), V2MoneyManagementRecipientVerificationMatchResultDetailsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*V2MoneyManagementRecipientVerificationStatusTransitionsInput)(nil)).Elem(), V2MoneyManagementRecipientVerificationStatusTransitionsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*V2MoneyManagementRecipientVerificationStatusTransitionsPtrInput)(nil)).Elem(), V2MoneyManagementRecipientVerificationStatusTransitionsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetMetronomeBillableMetricsMetricInput)(nil)).Elem(), GetMetronomeBillableMetricsMetricArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetMetronomeBillableMetricsMetricArrayInput)(nil)).Elem(), GetMetronomeBillableMetricsMetricArray{})
+	pulumi.RegisterOutputType(SubscriptionScheduleBillingModeFlexibleOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleBillingModeFlexiblePtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleCurrentPhaseOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleCurrentPhasePtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsAutomaticTaxOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsAutomaticTaxPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsAutomaticTaxLiabilityPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsBillingThresholdsOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsBillingThresholdsPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsInvoiceSettingsOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsInvoiceSettingsPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsInvoiceSettingsCustomFieldArrayOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsInvoiceSettingsIssuerPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsTransferDataOutput{})
+	pulumi.RegisterOutputType(SubscriptionScheduleDefaultSettingsTransferDataPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseScheduleOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseScheduleArrayOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseSchedulePauseOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseSchedulePausePtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseSchedulePauseSettingsOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseSchedulePauseSettingsPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseSchedulePauseSettingsBillForOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseSchedulePauseSettingsBillForPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseSchedulePauseSettingsBillForOutstandingUsageThroughPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseSchedulePauseSettingsBillForUnusedTimeFromPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseSchedulePauseStatusOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseSchedulePauseStatusPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseSchedulePauseStatusErrorOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseSchedulePauseStatusErrorPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseScheduleResumeOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseScheduleResumePtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseScheduleResumeSettingsOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseScheduleResumeSettingsPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseScheduleResumeStatusOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseScheduleResumeStatusPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseScheduleResumeStatusErrorOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePauseScheduleResumeStatusErrorPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseArrayOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAddInvoiceItemOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAddInvoiceItemArrayOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAddInvoiceItemDiscountOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAddInvoiceItemDiscountArrayOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAddInvoiceItemPeriodOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAddInvoiceItemPeriodPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAddInvoiceItemPeriodEndOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAddInvoiceItemPeriodEndPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAddInvoiceItemPeriodStartOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAddInvoiceItemPeriodStartPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAddInvoiceItemPriceDataOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAddInvoiceItemPriceDataPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAutomaticTaxOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAutomaticTaxPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAutomaticTaxLiabilityOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseAutomaticTaxLiabilityPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseBillingThresholdsOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseBillingThresholdsPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseDiscountOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseDiscountArrayOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseDurationOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseDurationPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseInvoiceSettingsOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseInvoiceSettingsPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseInvoiceSettingsCustomFieldOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseInvoiceSettingsCustomFieldArrayOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseInvoiceSettingsIssuerOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseInvoiceSettingsIssuerPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseItemOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseItemArrayOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseItemBillingThresholdsOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseItemBillingThresholdsPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseItemDiscountOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseItemDiscountArrayOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseItemPriceDataOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseItemPriceDataPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseItemPriceDataRecurringOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseItemPriceDataRecurringPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseTransferDataOutput{})
+	pulumi.RegisterOutputType(SubscriptionSchedulePhaseTransferDataPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionStatusDetailsOutput{})
+	pulumi.RegisterOutputType(SubscriptionStatusDetailsPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionStatusDetailsPausedOutput{})
+	pulumi.RegisterOutputType(SubscriptionStatusDetailsPausedPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionStatusDetailsPausedSubscriptionOutput{})
+	pulumi.RegisterOutputType(SubscriptionStatusDetailsPausedSubscriptionPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionTransferDataOutput{})
+	pulumi.RegisterOutputType(SubscriptionTransferDataPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionTrialSettingsOutput{})
+	pulumi.RegisterOutputType(SubscriptionTrialSettingsPtrOutput{})
+	pulumi.RegisterOutputType(SubscriptionTrialSettingsEndBehaviorOutput{})
+	pulumi.RegisterOutputType(SubscriptionTrialSettingsEndBehaviorPtrOutput{})
+	pulumi.RegisterOutputType(TaxIdOwnerOutput{})
+	pulumi.RegisterOutputType(TaxIdOwnerPtrOutput{})
+	pulumi.RegisterOutputType(TaxIdVerificationOutput{})
+	pulumi.RegisterOutputType(TaxIdVerificationPtrOutput{})
+	pulumi.RegisterOutputType(TaxLocationAddressOutput{})
+	pulumi.RegisterOutputType(TaxLocationAddressPtrOutput{})
+	pulumi.RegisterOutputType(TaxRateFlatAmountOutput{})
+	pulumi.RegisterOutputType(TaxRateFlatAmountPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAeOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAePtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAeStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAeStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAlOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAlPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAlStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAlStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAmOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAmPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAoOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAoPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAoStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAoStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAtOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAtPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAtStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAtStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAuOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAuPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAuStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAuStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAwOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAwPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAwStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAwStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAzOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsAzPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBaOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBaPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBaStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBaStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBbOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBbPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBbStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBbStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBdOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBdPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBdStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBdStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBeOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBePtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBeStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBeStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBfOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBfPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBfStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBfStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBgOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBgPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBgStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBgStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBhOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBhPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBhStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBhStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBjOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBjPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBsOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBsPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBsStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBsStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBwOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsBwPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsByOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsByPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsCaOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsCaPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsCaProvinceStandardOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsCaProvinceStandardPtrOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsCdOutput{})
+	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsCdPtrOutput{})
 	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsCdStandardOutput{})
 	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsCdStandardPtrOutput{})
 	pulumi.RegisterOutputType(TaxRegistrationCountryOptionsChOutput{})
@@ -54843,4 +70952,6 @@ func init() {
 	pulumi.RegisterOutputType(V2MoneyManagementRecipientVerificationMatchResultDetailsPtrOutput{})
 	pulumi.RegisterOutputType(V2MoneyManagementRecipientVerificationStatusTransitionsOutput{})
 	pulumi.RegisterOutputType(V2MoneyManagementRecipientVerificationStatusTransitionsPtrOutput{})
+	pulumi.RegisterOutputType(GetMetronomeBillableMetricsMetricOutput{})
+	pulumi.RegisterOutputType(GetMetronomeBillableMetricsMetricArrayOutput{})
 }

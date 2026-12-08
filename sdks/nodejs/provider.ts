@@ -2,6 +2,8 @@
 // *** Do not edit by hand unless you're certain you know what you are doing! ***
 
 import * as pulumi from "@pulumi/pulumi";
+import * as inputs from "./types/input";
+import * as outputs from "./types/output";
 import * as utilities from "./utilities";
 
 /**
@@ -46,6 +48,7 @@ export class Provider extends pulumi.ProviderResource {
         opts = opts || {};
         {
             resourceInputs["apiKey"] = args?.apiKey ? pulumi.secret(args.apiKey) : undefined;
+            resourceInputs["metronome"] = pulumi.output(args?.metronome).apply(JSON.stringify);
             resourceInputs["stripeAccount"] = args?.stripeAccount;
         }
         opts = pulumi.mergeOptions(utilities.resourceOptsDefaults(), opts);
@@ -73,6 +76,10 @@ export interface ProviderArgs {
      * Stripe API key. Can also be set via the STRIPE_API_KEY environment variable.
      */
     apiKey?: pulumi.Input<string | undefined>;
+    /**
+     * Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
+     */
+    metronome?: pulumi.Input<inputs.ProviderMetronome | undefined>;
     /**
      * Connected account context for Connect-scoped requests. Can also be set via the STRIPE_ACCOUNT environment variable.
      */

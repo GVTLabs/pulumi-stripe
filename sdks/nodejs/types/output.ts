@@ -2711,6 +2711,13 @@ export interface FileFileLinkData {
     metadata?: {[key: string]: string};
 }
 
+export interface GetMetronomeBillableMetricsMetric {
+    aggregationType: string;
+    archivedAt: string;
+    id: string;
+    name: string;
+}
+
 export interface InvoiceAutomaticTax {
     /**
      * If Stripe disabled automatic tax, this enum describes why.
@@ -4474,6 +4481,1223 @@ export interface IssuingPersonalizationDesignRejectionReasons {
      * The reason(s) the carrier text was rejected.
      */
     carrierTexts: string[];
+}
+
+export interface MetronomeCustomerCommitAccessSchedule {
+    /**
+     * SPEND or QUANTITY.
+     */
+    accessType: string;
+    /**
+     * Pricing unit ID for this balance.
+     */
+    creditTypeId: string;
+    scheduleItems: outputs.MetronomeCustomerCommitAccessScheduleScheduleItem[];
+}
+
+export interface MetronomeCustomerCommitAccessScheduleScheduleItem {
+    amount: number;
+    /**
+     * RFC 3339 exclusive end.
+     */
+    endingBefore: string;
+    /**
+     * RFC 3339 inclusive start.
+     */
+    startingAt: string;
+}
+
+export interface MetronomeCustomerCreditAccessSchedule {
+    /**
+     * SPEND or QUANTITY.
+     */
+    accessType: string;
+    /**
+     * Pricing unit ID for this balance.
+     */
+    creditTypeId: string;
+    scheduleItems: outputs.MetronomeCustomerCreditAccessScheduleScheduleItem[];
+}
+
+export interface MetronomeCustomerCreditAccessScheduleScheduleItem {
+    amount: number;
+    /**
+     * RFC 3339 exclusive end.
+     */
+    endingBefore: string;
+    /**
+     * RFC 3339 inclusive start.
+     */
+    startingAt: string;
+}
+
+export interface MetronomeOffsetNotificationPolicy {
+    /**
+     * ISO-8601 duration; negative for before the event. Changes replace the configuration because the current edit endpoint rejects offset policies.
+     */
+    offset: string;
+    /**
+     * Lifecycle event type from LifecycleEventOffsetPolicy.
+     */
+    type: string;
+}
+
+export interface MetronomePackagePackage {
+    /**
+     * Reference this alias when creating a contract. If the same alias is assigned to multiple packages, it will reference the package to which it was most recently assigned. It is not exposed to end customers.
+     */
+    aliases?: outputs.MetronomePackagePackageAlias[];
+    billingProvider?: string;
+    commits?: outputs.MetronomePackagePackageCommit[];
+    contractName?: string;
+    credits?: outputs.MetronomePackagePackageCredit[];
+    deliveryMethod?: string;
+    duration?: outputs.MetronomePackagePackageDuration;
+    /**
+     * Defaults to LOWEST_MULTIPLIER, which applies the greatest discount to list prices automatically. EXPLICIT prioritization requires specifying priorities for each multiplier; the one with the lowest priority value will be prioritized first. If tiered overrides are used, prioritization must be explicit.
+     */
+    multiplierOverridePrioritization?: string;
+    name: string;
+    netPaymentTermsDays?: number;
+    /**
+     * (contains an opaque API field)
+     */
+    overrides?: any;
+    prepaidBalanceThresholdConfiguration?: outputs.MetronomePackagePackagePrepaidBalanceThresholdConfiguration;
+    /**
+     * Selects the rate card linked to the specified alias as of the contract's start date.
+     */
+    rateCardAlias?: string;
+    rateCardId?: string;
+    recurringCommits?: outputs.MetronomePackagePackageRecurringCommit[];
+    recurringCredits?: outputs.MetronomePackagePackageRecurringCredit[];
+    scheduledCharges?: outputs.MetronomePackagePackageScheduledCharge[];
+    scheduledChargesOnUsageInvoices?: string;
+    spendThresholdConfiguration?: outputs.MetronomePackagePackageSpendThresholdConfiguration;
+    spendTrackers?: outputs.MetronomePackagePackageSpendTracker[];
+    subscriptions?: outputs.MetronomePackagePackageSubscription[];
+    uniquenessKey?: string;
+    usageStatementSchedule?: outputs.MetronomePackagePackageUsageStatementSchedule;
+}
+
+export interface MetronomePackagePackageAlias {
+    endingBefore?: string;
+    name: string;
+    startingAt?: string;
+}
+
+export interface MetronomePackagePackageCommit {
+    /**
+     * Required: Schedule for distributing the commit to the customer. For "POSTPAID" commits only one schedule item is allowed and amount must match<span pulumi-lang-nodejs=" invoiceSchedule " pulumi-lang-dotnet=" InvoiceSchedule " pulumi-lang-go=" invoiceSchedule " pulumi-lang-python=" invoice_schedule " pulumi-lang-yaml=" invoiceSchedule " pulumi-lang-java=" invoiceSchedule " pulumi-lang-hcl=" invoice_schedule "> invoiceSchedule </span>total.
+     */
+    accessSchedule: outputs.MetronomePackagePackageCommitAccessSchedule;
+    /**
+     * Which products the commit applies to. If applicable_product_ids,<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>or specifiers are not provided, the commit applies to all products.
+     */
+    applicableProductIds?: string[];
+    /**
+     * Which tags the commit applies to. If applicable_product_ids,<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>or specifiers are not provided, the commit applies to all products.
+     */
+    applicableProductTags?: string[];
+    customFields?: {[key: string]: string};
+    /**
+     * Used only in UI/API. It is not exposed to end customers.
+     */
+    description?: string;
+    /**
+     * Required for "POSTPAID" commits: the true up invoice will be generated at this time and only one schedule item is allowed; the total must match<span pulumi-lang-nodejs=" accessSchedule " pulumi-lang-dotnet=" AccessSchedule " pulumi-lang-go=" accessSchedule " pulumi-lang-python=" access_schedule " pulumi-lang-yaml=" accessSchedule " pulumi-lang-java=" accessSchedule " pulumi-lang-hcl=" access_schedule "> accessSchedule </span>amount. Optional for "PREPAID" commits: if not provided, this will be a "complimentary" commit with no invoice.
+     */
+    invoiceSchedule?: outputs.MetronomePackagePackageCommitInvoiceSchedule;
+    /**
+     * displayed on invoices
+     */
+    name?: string;
+    /**
+     * If multiple commits are applicable, the one with the lower priority will apply first.
+     */
+    priority?: number;
+    productId: string;
+    rateType?: string;
+    /**
+     * Fraction of unused segments that will be rolled over. Must be between 0 and 1.
+     */
+    rolloverFraction?: number;
+    /**
+     * List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+     */
+    specifiers?: outputs.MetronomePackagePackageCommitSpecifier[];
+    /**
+     * A temporary ID for the commit that can be used to reference the commit for commit specific overrides.
+     */
+    temporaryId?: string;
+    type: string;
+}
+
+export interface MetronomePackagePackageCommitAccessSchedule {
+    /**
+     * Determines how the balance is drawn down. `SPEND` deducts the dollar cost of usage. `QUANTITY` deducts the number of units used. Defaults to `SPEND` if omitted.
+     */
+    accessType?: string;
+    /**
+     * Defaults to USD (cents) if not passed
+     */
+    creditTypeId?: string;
+    scheduleItems: outputs.MetronomePackagePackageCommitAccessScheduleScheduleItem[];
+}
+
+export interface MetronomePackagePackageCommitAccessScheduleScheduleItem {
+    amount: number;
+    /**
+     * Offset relative to the start of this segment indicating when it should end.
+     */
+    duration: outputs.MetronomePackagePackageCommitAccessScheduleScheduleItemDuration;
+    /**
+     * Date relative to the contract start date indicating the start of this schedule segment.
+     */
+    startingAtOffset: outputs.MetronomePackagePackageCommitAccessScheduleScheduleItemStartingAtOffset;
+}
+
+export interface MetronomePackagePackageCommitAccessScheduleScheduleItemDuration {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackagePackageCommitAccessScheduleScheduleItemStartingAtOffset {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackagePackageCommitInvoiceSchedule {
+    /**
+     * Defaults to USD (cents) if not passed.
+     */
+    creditTypeId?: string;
+    /**
+     * If true, this schedule will not generate an invoice.
+     */
+    doNotInvoice?: boolean;
+    /**
+     * Either provide amount or provide both<span pulumi-lang-nodejs=" unitPrice " pulumi-lang-dotnet=" UnitPrice " pulumi-lang-go=" unitPrice " pulumi-lang-python=" unit_price " pulumi-lang-yaml=" unitPrice " pulumi-lang-java=" unitPrice " pulumi-lang-hcl=" unit_price "> unitPrice </span>and quantity.
+     */
+    scheduleItems: outputs.MetronomePackagePackageCommitInvoiceScheduleScheduleItem[];
+}
+
+export interface MetronomePackagePackageCommitInvoiceScheduleScheduleItem {
+    /**
+     * Date relative to the contract start date.
+     */
+    dateOffset: outputs.MetronomePackagePackageCommitInvoiceScheduleScheduleItemDateOffset;
+    /**
+     * Quantity for the charge. Will be multiplied by<span pulumi-lang-nodejs=" unitPrice " pulumi-lang-dotnet=" UnitPrice " pulumi-lang-go=" unitPrice " pulumi-lang-python=" unit_price " pulumi-lang-yaml=" unitPrice " pulumi-lang-java=" unitPrice " pulumi-lang-hcl=" unit_price "> unitPrice </span>to determine the amount.
+     */
+    quantity: number;
+    /**
+     * Unit price for the charge. Will be multiplied by quantity to determine the amount.
+     */
+    unitPrice: number;
+}
+
+export interface MetronomePackagePackageCommitInvoiceScheduleScheduleItemDateOffset {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackagePackageCommitSpecifier {
+    /**
+     * If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+     */
+    excludes?: outputs.MetronomePackagePackageCommitSpecifierExclude[];
+    /**
+     * If provided, the specifier will apply to product usage with these set of presentation group values.
+     */
+    presentationGroupValues?: {[key: string]: string};
+    /**
+     * If provided, the specifier will apply to product usage with these set of pricing group values.
+     */
+    pricingGroupValues?: {[key: string]: string};
+    /**
+     * If provided, the specifier will only apply to the product with the specified ID.
+     */
+    productId?: string;
+    /**
+     * If provided, the specifier will only apply to products with all the specified tags.
+     */
+    productTags?: string[];
+}
+
+export interface MetronomePackagePackageCommitSpecifierExclude {
+    /**
+     * If provided, the specifier will not apply to products with all the specified tags.
+     */
+    productTags?: string[];
+}
+
+export interface MetronomePackagePackageCredit {
+    /**
+     * Schedule for distributing the credit to the customer.
+     */
+    accessSchedule: outputs.MetronomePackagePackageCreditAccessSchedule;
+    /**
+     * Which products the credit applies to. If both<span pulumi-lang-nodejs=" applicableProductIds " pulumi-lang-dotnet=" ApplicableProductIds " pulumi-lang-go=" applicableProductIds " pulumi-lang-python=" applicable_product_ids " pulumi-lang-yaml=" applicableProductIds " pulumi-lang-java=" applicableProductIds " pulumi-lang-hcl=" applicable_product_ids "> applicableProductIds </span>and<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>are not provided, the credit applies to all products.
+     */
+    applicableProductIds?: string[];
+    /**
+     * Which tags the credit applies to. If both<span pulumi-lang-nodejs=" applicableProductIds " pulumi-lang-dotnet=" ApplicableProductIds " pulumi-lang-go=" applicableProductIds " pulumi-lang-python=" applicable_product_ids " pulumi-lang-yaml=" applicableProductIds " pulumi-lang-java=" applicableProductIds " pulumi-lang-hcl=" applicable_product_ids "> applicableProductIds </span>and<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>are not provided, the credit applies to all products.
+     */
+    applicableProductTags?: string[];
+    customFields?: {[key: string]: string};
+    /**
+     * Used only in UI/API. It is not exposed to end customers.
+     */
+    description?: string;
+    /**
+     * displayed on invoices
+     */
+    name?: string;
+    /**
+     * If multiple credits are applicable, the one with the lower priority will apply first.
+     */
+    priority?: number;
+    productId: string;
+    rateType?: string;
+    /**
+     * List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+     */
+    specifiers?: outputs.MetronomePackagePackageCreditSpecifier[];
+}
+
+export interface MetronomePackagePackageCreditAccessSchedule {
+    /**
+     * Determines how the balance is drawn down. `SPEND` deducts the dollar cost of usage. `QUANTITY` deducts the number of units used. Defaults to `SPEND` if omitted.
+     */
+    accessType?: string;
+    /**
+     * Defaults to USD (cents) if not passed
+     */
+    creditTypeId?: string;
+    scheduleItems: outputs.MetronomePackagePackageCreditAccessScheduleScheduleItem[];
+}
+
+export interface MetronomePackagePackageCreditAccessScheduleScheduleItem {
+    amount: number;
+    /**
+     * Offset relative to the start of this segment indicating when it should end.
+     */
+    duration: outputs.MetronomePackagePackageCreditAccessScheduleScheduleItemDuration;
+    /**
+     * Date relative to the contract start date indicating the start of this schedule segment.
+     */
+    startingAtOffset: outputs.MetronomePackagePackageCreditAccessScheduleScheduleItemStartingAtOffset;
+}
+
+export interface MetronomePackagePackageCreditAccessScheduleScheduleItemDuration {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackagePackageCreditAccessScheduleScheduleItemStartingAtOffset {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackagePackageCreditSpecifier {
+    /**
+     * If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+     */
+    excludes?: outputs.MetronomePackagePackageCreditSpecifierExclude[];
+    /**
+     * If provided, the specifier will apply to product usage with these set of presentation group values.
+     */
+    presentationGroupValues?: {[key: string]: string};
+    /**
+     * If provided, the specifier will apply to product usage with these set of pricing group values.
+     */
+    pricingGroupValues?: {[key: string]: string};
+    /**
+     * If provided, the specifier will only apply to the product with the specified ID.
+     */
+    productId?: string;
+    /**
+     * If provided, the specifier will only apply to products with all the specified tags.
+     */
+    productTags?: string[];
+}
+
+export interface MetronomePackagePackageCreditSpecifierExclude {
+    /**
+     * If provided, the specifier will not apply to products with all the specified tags.
+     */
+    productTags?: string[];
+}
+
+export interface MetronomePackagePackageDuration {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackagePackagePrepaidBalanceThresholdConfiguration {
+    commit: outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommit;
+    /**
+     * If provided, the threshold, recharge-to amount, and the resulting threshold commit amount will be in terms of this credit type instead of the fiat currency.
+     */
+    customCreditTypeId?: string;
+    discountConfiguration?: outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfiguration;
+    /**
+     * When set to false, the contract will not be evaluated against the threshold_amount. Toggling to true will result an immediate evaluation, regardless of prior state.
+     */
+    isEnabled: boolean;
+    paymentGateConfig: outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfig;
+    /**
+     * Specify the amount the balance should be recharged to.
+     */
+    rechargeToAmount: number;
+    /**
+     * Specify the threshold amount for the contract. Each time the contract's prepaid balance lowers to this amount, a threshold charge will be initiated.
+     */
+    thresholdAmount: number;
+    /**
+     * Determines which balances are excluded from remaining balance calculation for threshold billing.
+     */
+    thresholdBalanceSpecifiers?: outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifier[];
+}
+
+export interface MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommit {
+    /**
+     * Which products the threshold commit applies to. If applicable_product_ids,<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>or specifiers are not provided, the commit applies to all products.
+     */
+    applicableProductIds?: string[];
+    /**
+     * Which tags the threshold commit applies to. If applicable_product_ids,<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>or specifiers are not provided, the commit applies to all products.
+     */
+    applicableProductTags?: string[];
+    description?: string;
+    /**
+     * The length of time the created commit will be valid, starting from the end of the invoice's service period. If not provided, defaults to one year.
+     */
+    duration?: outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitDuration;
+    /**
+     * Specify the name of the line item for the threshold charge. If left blank, it will default to the commit product name.
+     */
+    name?: string;
+    /**
+     * The priority of the commit, used to determine drawdown order. Lower priority commits are consumed first. Defaults to 100 if not specified.
+     */
+    priority?: number;
+    /**
+     * The commit product that will be used to generate the line item for commit payment.
+     */
+    productId: string;
+    /**
+     * Whether the created commits will be charged at commit rate or list rate.
+     */
+    rateType?: string;
+    /**
+     * Fraction of the created commit's unused balance that will roll over. Must be between 0 and 1.
+     */
+    rolloverFraction?: number;
+    /**
+     * List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+     */
+    specifiers?: outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifier[];
+}
+
+export interface MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitDuration {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifier {
+    /**
+     * If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+     */
+    excludes?: outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifierExclude[];
+    /**
+     * If provided, the specifier will apply to product usage with these set of presentation group values.
+     */
+    presentationGroupValues?: {[key: string]: string};
+    /**
+     * If provided, the specifier will apply to product usage with these set of pricing group values.
+     */
+    pricingGroupValues?: {[key: string]: string};
+    /**
+     * If provided, the specifier will only apply to the product with the specified ID.
+     */
+    productId?: string;
+    /**
+     * If provided, the specifier will only apply to products with all the specified tags.
+     */
+    productTags?: string[];
+}
+
+export interface MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifierExclude {
+    /**
+     * If provided, the specifier will not apply to products with all the specified tags.
+     */
+    productTags?: string[];
+}
+
+export interface MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfiguration {
+    /**
+     * If provided, the discount stops applying once the spend tracker has accumulated this much spend in the billing period.
+     */
+    cap?: outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfigurationCap;
+    /**
+     * The fraction of the original amount that the customer pays after applying the discount. For example, 0.85 means the customer pays 85% of the original amount (a 15% discount).
+     */
+    paymentFraction: number;
+}
+
+export interface MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfigurationCap {
+    /**
+     * Accumulated spend ceiling above which the discount stops applying.
+     */
+    amount: number;
+    /**
+     * Alias of the spend tracker this cap is measured against.
+     */
+    spendTrackerAlias: string;
+}
+
+export interface MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfig {
+    /**
+     * Gate access to the commit balance based on successful collection of payment. Select STRIPE for Metronome to facilitate payment via Stripe. Select EXTERNAL to facilitate payment using your own payment integration. Select NONE if you do not wish to payment gate the commit balance.
+     */
+    paymentGateType: string;
+    /**
+     * Only applicable if using PRECALCULATED as your tax type.
+     */
+    precalculatedTaxConfig?: outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig;
+    /**
+     * Only applicable if using STRIPE as your payment gate type.
+     */
+    stripeConfig?: outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigStripeConfig;
+    /**
+     * Stripe tax is only supported for Stripe payment gateway. Select NONE if you do not wish Metronome to calculate tax on your behalf. Leaving this field blank will default to NONE.
+     */
+    taxType?: string;
+}
+
+export interface MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig {
+    /**
+     * Amount of tax to be applied. This should be in the same currency and denomination  as the commit's invoice schedule
+     */
+    taxAmount: number;
+    /**
+     * Name of the tax to be applied. This may be used in an invoice line item description.
+     */
+    taxName?: string;
+}
+
+export interface MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigStripeConfig {
+    /**
+     * Metadata to be added to the Stripe invoice. Only applicable if using INVOICE as your payment type.
+     */
+    invoiceMetadata?: {[key: string]: string};
+    /**
+     * If left blank, will default to INVOICE
+     */
+    paymentType: string;
+}
+
+export interface MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifier {
+    /**
+     * If any of the exclude specifier is met, the balance is not considered when evaluating threshold billing
+     */
+    excludes: outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExclude[];
+}
+
+export interface MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExclude {
+    /**
+     * If provided, balances with all the custom fields will not be considered when evaluating threshold billing
+     */
+    customFieldFilters: outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExcludeCustomFieldFilter[];
+}
+
+export interface MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExcludeCustomFieldFilter {
+    entity: string;
+    key: string;
+    value: string;
+}
+
+export interface MetronomePackagePackageRecurringCommit {
+    /**
+     * The amount of commit to grant.
+     */
+    accessAmount: outputs.MetronomePackagePackageRecurringCommitAccessAmount;
+    /**
+     * Will be passed down to the individual commits
+     */
+    applicableProductIds?: string[];
+    /**
+     * Will be passed down to the individual commits
+     */
+    applicableProductTags?: string[];
+    /**
+     * Defines the length of the access schedule for each created commit/credit. The value represents the number of units. Unit defaults to "PERIODS", where the length of a period is determined by the recurrence_frequency.
+     */
+    commitDuration: outputs.MetronomePackagePackageRecurringCommitCommitDuration;
+    /**
+     * Will be passed down to the individual commits
+     */
+    description?: string;
+    /**
+     * Offset relative to the recurring credit start that determines when the contract will stop creating recurring commits. optional
+     */
+    duration?: outputs.MetronomePackagePackageRecurringCommitDuration;
+    /**
+     * The amount the customer should be billed for the commit. Not required.
+     */
+    invoiceAmount?: outputs.MetronomePackagePackageRecurringCommitInvoiceAmount;
+    /**
+     * displayed on invoices. will be passed through to the individual commits
+     */
+    name?: string;
+    /**
+     * Will be passed down to the individual commits
+     */
+    priority: number;
+    productId: string;
+    /**
+     * Determines whether the first and last commit will be prorated.  If not provided, the default is FIRST_AND_LAST (i.e. prorate both the first and last commits).
+     */
+    proration?: string;
+    /**
+     * Optional rounding configuration for prorated recurring commit amounts.
+     */
+    prorationRounding?: outputs.MetronomePackagePackageRecurringCommitProrationRounding;
+    /**
+     * Whether the created commits will use the commit rate or list rate
+     */
+    rateType?: string;
+    /**
+     * The frequency at which the recurring commits will be created. If not provided: - The commits will be created on the usage invoice frequency. If provided: - The period defined in the duration will correspond to this frequency. - Commits will be created aligned with the recurring commit's<span pulumi-lang-nodejs=" startingAt " pulumi-lang-dotnet=" StartingAt " pulumi-lang-go=" startingAt " pulumi-lang-python=" starting_at " pulumi-lang-yaml=" startingAt " pulumi-lang-java=" startingAt " pulumi-lang-hcl=" starting_at "> startingAt </span>rather than the usage invoice dates. - Daily recurring commits have a limit of one per contract, and are unable to be created with seat-based subscriptions
+     */
+    recurrenceFrequency?: string;
+    /**
+     * Will be passed down to the individual commits. This controls how much of an individual unexpired commit will roll over upon contract transition. Must be between 0 and 1.
+     */
+    rolloverFraction?: number;
+    /**
+     * List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+     */
+    specifiers?: outputs.MetronomePackagePackageRecurringCommitSpecifier[];
+    /**
+     * Offset relative to the contract start date that determines the start time for the first commit
+     */
+    startingAtOffset: outputs.MetronomePackagePackageRecurringCommitStartingAtOffset;
+    /**
+     * Attach a subscription to the recurring commit/credit.
+     */
+    subscriptionConfig?: outputs.MetronomePackagePackageRecurringCommitSubscriptionConfig;
+    /**
+     * A temporary ID that can be used to reference the recurring commit for commit specific overrides.
+     */
+    temporaryId?: string;
+}
+
+export interface MetronomePackagePackageRecurringCommitAccessAmount {
+    /**
+     * Indicates how the balance of child commits is drawn down. `SPEND` deducts the dollar cost of usage. `QUANTITY` deducts the number of units used.
+     */
+    accessType?: string;
+    /**
+     * Defaults to USD (cents) if not passed
+     */
+    creditTypeId?: string;
+    /**
+     * This field is required unless a subscription is attached via <span pulumi-lang-nodejs="`subscriptionConfig`" pulumi-lang-dotnet="`SubscriptionConfig`" pulumi-lang-go="`subscriptionConfig`" pulumi-lang-python="`subscription_config`" pulumi-lang-yaml="`subscriptionConfig`" pulumi-lang-java="`subscriptionConfig`" pulumi-lang-hcl="`subscription_config`">`subscriptionConfig`</span>.
+     */
+    quantity?: number;
+    unitPrice: number;
+}
+
+export interface MetronomePackagePackageRecurringCommitCommitDuration {
+    unit?: string;
+    value: number;
+}
+
+export interface MetronomePackagePackageRecurringCommitDuration {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackagePackageRecurringCommitInvoiceAmount {
+    creditTypeId: string;
+    quantity: number;
+    unitPrice: number;
+}
+
+export interface MetronomePackagePackageRecurringCommitProrationRounding {
+    access?: outputs.MetronomePackagePackageRecurringCommitProrationRoundingAccess;
+    invoice?: outputs.MetronomePackagePackageRecurringCommitProrationRoundingInvoice;
+}
+
+export interface MetronomePackagePackageRecurringCommitProrationRoundingAccess {
+    /**
+     * Number of decimal places to round to. Applied directly to the stored monetary representation. Negative values round to powers of 10 (e.g., -2 rounds to nearest 100 in the stored unit. For USD, this means rounding to the nearest dollar).
+     */
+    decimalPlaces: number;
+    roundingMethod: string;
+}
+
+export interface MetronomePackagePackageRecurringCommitProrationRoundingInvoice {
+    /**
+     * Number of decimal places to round to. Applied directly to the stored monetary representation. Negative values round to powers of 10 (e.g., -2 rounds to nearest 100 in the stored unit. For USD, this means rounding to the nearest dollar).
+     */
+    decimalPlaces: number;
+    roundingMethod: string;
+}
+
+export interface MetronomePackagePackageRecurringCommitSpecifier {
+    /**
+     * If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+     */
+    excludes?: outputs.MetronomePackagePackageRecurringCommitSpecifierExclude[];
+    /**
+     * If provided, the specifier will apply to product usage with these set of presentation group values.
+     */
+    presentationGroupValues?: {[key: string]: string};
+    /**
+     * If provided, the specifier will apply to product usage with these set of pricing group values.
+     */
+    pricingGroupValues?: {[key: string]: string};
+    /**
+     * If provided, the specifier will only apply to the product with the specified ID.
+     */
+    productId?: string;
+    /**
+     * If provided, the specifier will only apply to products with all the specified tags.
+     */
+    productTags?: string[];
+}
+
+export interface MetronomePackagePackageRecurringCommitSpecifierExclude {
+    /**
+     * If provided, the specifier will not apply to products with all the specified tags.
+     */
+    productTags?: string[];
+}
+
+export interface MetronomePackagePackageRecurringCommitStartingAtOffset {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackagePackageRecurringCommitSubscriptionConfig {
+    /**
+     * Controls when a customer can access recurring commit or credit child balances when the attached subscription is payment-gated. `BILLING_PERIOD_PAID` releases each balance after payment for its billing period. `INITIAL_BILLING_PERIOD_PAID_ONLY` releases all balances after the first payment.
+     */
+    accessPolicy?: string;
+    allocation?: string;
+    applySeatIncreaseConfig: outputs.MetronomePackagePackageRecurringCommitSubscriptionConfigApplySeatIncreaseConfig;
+    /**
+     * ID of the subscription to configure on the recurring commit/credit.
+     */
+    subscriptionId: string;
+}
+
+export interface MetronomePackagePackageRecurringCommitSubscriptionConfigApplySeatIncreaseConfig {
+    /**
+     * Indicates whether a mid-period seat increase should be prorated.
+     */
+    isProrated: boolean;
+}
+
+export interface MetronomePackagePackageRecurringCredit {
+    /**
+     * The amount of commit to grant.
+     */
+    accessAmount: outputs.MetronomePackagePackageRecurringCreditAccessAmount;
+    /**
+     * Will be passed down to the individual commits
+     */
+    applicableProductIds?: string[];
+    /**
+     * Will be passed down to the individual commits
+     */
+    applicableProductTags?: string[];
+    /**
+     * Defines the length of the access schedule for each created commit/credit. The value represents the number of units. Unit defaults to "PERIODS", where the length of a period is determined by the recurrence_frequency.
+     */
+    commitDuration: outputs.MetronomePackagePackageRecurringCreditCommitDuration;
+    /**
+     * Will be passed down to the individual commits
+     */
+    description?: string;
+    /**
+     * Offset relative to the recurring credit start that determines when the contract will stop creating recurring commits. optional
+     */
+    duration?: outputs.MetronomePackagePackageRecurringCreditDuration;
+    /**
+     * displayed on invoices. will be passed through to the individual commits
+     */
+    name?: string;
+    /**
+     * Will be passed down to the individual commits
+     */
+    priority: number;
+    productId: string;
+    /**
+     * Determines whether the first and last commit will be prorated.  If not provided, the default is FIRST_AND_LAST (i.e. prorate both the first and last commits).
+     */
+    proration?: string;
+    /**
+     * Optional rounding configuration for prorated recurring credit amounts.
+     */
+    prorationRounding?: outputs.MetronomePackagePackageRecurringCreditProrationRounding;
+    /**
+     * Whether the created commits will use the commit rate or list rate
+     */
+    rateType?: string;
+    /**
+     * The frequency at which the recurring commits will be created. If not provided: - The commits will be created on the usage invoice frequency. If provided: - The period defined in the duration will correspond to this frequency. - Commits will be created aligned with the recurring commit's<span pulumi-lang-nodejs=" startingAt " pulumi-lang-dotnet=" StartingAt " pulumi-lang-go=" startingAt " pulumi-lang-python=" starting_at " pulumi-lang-yaml=" startingAt " pulumi-lang-java=" startingAt " pulumi-lang-hcl=" starting_at "> startingAt </span>rather than the usage invoice dates. - Daily recurring commits have a limit of one per contract, and are unable to be created with seat-based subscriptions
+     */
+    recurrenceFrequency?: string;
+    /**
+     * Will be passed down to the individual commits. This controls how much of an individual unexpired commit will roll over upon contract transition. Must be between 0 and 1.
+     */
+    rolloverFraction?: number;
+    /**
+     * List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+     */
+    specifiers?: outputs.MetronomePackagePackageRecurringCreditSpecifier[];
+    /**
+     * Offset relative to the contract start date that determines the start time for the first commit
+     */
+    startingAtOffset: outputs.MetronomePackagePackageRecurringCreditStartingAtOffset;
+    /**
+     * Attach a subscription to the recurring commit/credit.
+     */
+    subscriptionConfig?: outputs.MetronomePackagePackageRecurringCreditSubscriptionConfig;
+    /**
+     * A temporary ID that can be used to reference the recurring commit for commit specific overrides.
+     */
+    temporaryId?: string;
+}
+
+export interface MetronomePackagePackageRecurringCreditAccessAmount {
+    /**
+     * Indicates how the balance of child commits is drawn down. `SPEND` deducts the dollar cost of usage. `QUANTITY` deducts the number of units used.
+     */
+    accessType?: string;
+    /**
+     * Defaults to USD (cents) if not passed
+     */
+    creditTypeId?: string;
+    /**
+     * This field is required unless a subscription is attached via <span pulumi-lang-nodejs="`subscriptionConfig`" pulumi-lang-dotnet="`SubscriptionConfig`" pulumi-lang-go="`subscriptionConfig`" pulumi-lang-python="`subscription_config`" pulumi-lang-yaml="`subscriptionConfig`" pulumi-lang-java="`subscriptionConfig`" pulumi-lang-hcl="`subscription_config`">`subscriptionConfig`</span>.
+     */
+    quantity?: number;
+    unitPrice: number;
+}
+
+export interface MetronomePackagePackageRecurringCreditCommitDuration {
+    unit?: string;
+    value: number;
+}
+
+export interface MetronomePackagePackageRecurringCreditDuration {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackagePackageRecurringCreditProrationRounding {
+    access?: outputs.MetronomePackagePackageRecurringCreditProrationRoundingAccess;
+}
+
+export interface MetronomePackagePackageRecurringCreditProrationRoundingAccess {
+    /**
+     * Number of decimal places to round to. Applied directly to the stored monetary representation. Negative values round to powers of 10 (e.g., -2 rounds to nearest 100 in the stored unit. For USD, this means rounding to the nearest dollar).
+     */
+    decimalPlaces: number;
+    roundingMethod: string;
+}
+
+export interface MetronomePackagePackageRecurringCreditSpecifier {
+    /**
+     * If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+     */
+    excludes?: outputs.MetronomePackagePackageRecurringCreditSpecifierExclude[];
+    /**
+     * If provided, the specifier will apply to product usage with these set of presentation group values.
+     */
+    presentationGroupValues?: {[key: string]: string};
+    /**
+     * If provided, the specifier will apply to product usage with these set of pricing group values.
+     */
+    pricingGroupValues?: {[key: string]: string};
+    /**
+     * If provided, the specifier will only apply to the product with the specified ID.
+     */
+    productId?: string;
+    /**
+     * If provided, the specifier will only apply to products with all the specified tags.
+     */
+    productTags?: string[];
+}
+
+export interface MetronomePackagePackageRecurringCreditSpecifierExclude {
+    /**
+     * If provided, the specifier will not apply to products with all the specified tags.
+     */
+    productTags?: string[];
+}
+
+export interface MetronomePackagePackageRecurringCreditStartingAtOffset {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackagePackageRecurringCreditSubscriptionConfig {
+    /**
+     * Controls when a customer can access recurring commit or credit child balances when the attached subscription is payment-gated. `BILLING_PERIOD_PAID` releases each balance after payment for its billing period. `INITIAL_BILLING_PERIOD_PAID_ONLY` releases all balances after the first payment.
+     */
+    accessPolicy?: string;
+    allocation?: string;
+    applySeatIncreaseConfig: outputs.MetronomePackagePackageRecurringCreditSubscriptionConfigApplySeatIncreaseConfig;
+    /**
+     * ID of the subscription to configure on the recurring commit/credit.
+     */
+    subscriptionId: string;
+}
+
+export interface MetronomePackagePackageRecurringCreditSubscriptionConfigApplySeatIncreaseConfig {
+    /**
+     * Indicates whether a mid-period seat increase should be prorated.
+     */
+    isProrated: boolean;
+}
+
+export interface MetronomePackagePackageScheduledCharge {
+    customFields?: {[key: string]: string};
+    /**
+     * displayed on invoices
+     */
+    name?: string;
+    productId: string;
+    schedule: outputs.MetronomePackagePackageScheduledChargeSchedule;
+}
+
+export interface MetronomePackagePackageScheduledChargeSchedule {
+    /**
+     * Defaults to USD (cents) if not passed.
+     */
+    creditTypeId?: string;
+    /**
+     * Either provide amount or provide both<span pulumi-lang-nodejs=" unitPrice " pulumi-lang-dotnet=" UnitPrice " pulumi-lang-go=" unitPrice " pulumi-lang-python=" unit_price " pulumi-lang-yaml=" unitPrice " pulumi-lang-java=" unitPrice " pulumi-lang-hcl=" unit_price "> unitPrice </span>and quantity.
+     */
+    scheduleItems: outputs.MetronomePackagePackageScheduledChargeScheduleScheduleItem[];
+}
+
+export interface MetronomePackagePackageScheduledChargeScheduleScheduleItem {
+    /**
+     * Date relative to the contract start date.
+     */
+    dateOffset: outputs.MetronomePackagePackageScheduledChargeScheduleScheduleItemDateOffset;
+    /**
+     * Quantity for the charge. Will be multiplied by<span pulumi-lang-nodejs=" unitPrice " pulumi-lang-dotnet=" UnitPrice " pulumi-lang-go=" unitPrice " pulumi-lang-python=" unit_price " pulumi-lang-yaml=" unitPrice " pulumi-lang-java=" unitPrice " pulumi-lang-hcl=" unit_price "> unitPrice </span>to determine the amount.
+     */
+    quantity: number;
+    /**
+     * Unit price for the charge. Will be multiplied by quantity to determine the amount.
+     */
+    unitPrice: number;
+}
+
+export interface MetronomePackagePackageScheduledChargeScheduleScheduleItemDateOffset {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackagePackageSpendThresholdConfiguration {
+    commit: outputs.MetronomePackagePackageSpendThresholdConfigurationCommit;
+    discountConfiguration?: outputs.MetronomePackagePackageSpendThresholdConfigurationDiscountConfiguration;
+    /**
+     * When set to false, the contract will not be evaluated against the threshold_amount. Toggling to true will result an immediate evaluation, regardless of prior state.
+     */
+    isEnabled: boolean;
+    paymentGateConfig: outputs.MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfig;
+    /**
+     * Specify the threshold amount for the contract. Each time the contract's usage hits this amount, a threshold charge will be initiated.
+     */
+    thresholdAmount: number;
+}
+
+export interface MetronomePackagePackageSpendThresholdConfigurationCommit {
+    description?: string;
+    /**
+     * Specify the name of the line item for the threshold charge. If left blank, it will default to the commit product name.
+     */
+    name?: string;
+    /**
+     * The priority of the commit, used to determine drawdown order. Lower priority commits are consumed first. Defaults to 100 if not specified.
+     */
+    priority?: number;
+    /**
+     * The commit product that will be used to generate the line item for commit payment.
+     */
+    productId: string;
+}
+
+export interface MetronomePackagePackageSpendThresholdConfigurationDiscountConfiguration {
+    /**
+     * If provided, the discount stops applying once the spend tracker has accumulated this much spend in the billing period.
+     */
+    cap?: outputs.MetronomePackagePackageSpendThresholdConfigurationDiscountConfigurationCap;
+    /**
+     * The fraction of the original amount that the customer pays after applying the discount. For example, 0.85 means the customer pays 85% of the original amount (a 15% discount).
+     */
+    paymentFraction: number;
+}
+
+export interface MetronomePackagePackageSpendThresholdConfigurationDiscountConfigurationCap {
+    /**
+     * Accumulated spend ceiling above which the discount stops applying.
+     */
+    amount: number;
+    /**
+     * Alias of the spend tracker this cap is measured against.
+     */
+    spendTrackerAlias: string;
+}
+
+export interface MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfig {
+    /**
+     * Gate access to the commit balance based on successful collection of payment. Select STRIPE for Metronome to facilitate payment via Stripe. Select EXTERNAL to facilitate payment using your own payment integration. Select NONE if you do not wish to payment gate the commit balance.
+     */
+    paymentGateType: string;
+    /**
+     * Only applicable if using PRECALCULATED as your tax type.
+     */
+    precalculatedTaxConfig?: outputs.MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig;
+    /**
+     * Only applicable if using STRIPE as your payment gate type.
+     */
+    stripeConfig?: outputs.MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigStripeConfig;
+    /**
+     * Stripe tax is only supported for Stripe payment gateway. Select NONE if you do not wish Metronome to calculate tax on your behalf. Leaving this field blank will default to NONE.
+     */
+    taxType?: string;
+}
+
+export interface MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig {
+    /**
+     * Amount of tax to be applied. This should be in the same currency and denomination  as the commit's invoice schedule
+     */
+    taxAmount: number;
+    /**
+     * Name of the tax to be applied. This may be used in an invoice line item description.
+     */
+    taxName?: string;
+}
+
+export interface MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigStripeConfig {
+    /**
+     * Metadata to be added to the Stripe invoice. Only applicable if using INVOICE as your payment type.
+     */
+    invoiceMetadata?: {[key: string]: string};
+    /**
+     * If left blank, will default to INVOICE
+     */
+    paymentType: string;
+}
+
+export interface MetronomePackagePackageSpendTracker {
+    /**
+     * Human-readable identifier, unique per contract.
+     */
+    alias: string;
+    applicableSpendSpecifiers: outputs.MetronomePackagePackageSpendTrackerApplicableSpendSpecifier[];
+    creditTypeId: string;
+    resetFrequency: string;
+}
+
+export interface MetronomePackagePackageSpendTrackerApplicableSpendSpecifier {
+    /**
+     * Filter by whether the spend was discounted. Defaults to ANY if omitted.
+     */
+    discounted?: string;
+    sources: string[];
+    spendType: string;
+}
+
+export interface MetronomePackagePackageSubscription {
+    billingCycleConfig?: outputs.MetronomePackagePackageSubscriptionBillingCycleConfig;
+    collectionSchedule: string;
+    customFields?: {[key: string]: string};
+    description?: string;
+    /**
+     * Lifetime of the subscription from its start. If not provided, subscription inherits contract end date.
+     */
+    duration?: outputs.MetronomePackagePackageSubscriptionDuration;
+    /**
+     * The initial quantity for the subscription. It must be non-negative value. Required if<span pulumi-lang-nodejs=" quantityManagementMode " pulumi-lang-dotnet=" QuantityManagementMode " pulumi-lang-go=" quantityManagementMode " pulumi-lang-python=" quantity_management_mode " pulumi-lang-yaml=" quantityManagementMode " pulumi-lang-java=" quantityManagementMode " pulumi-lang-hcl=" quantity_management_mode "> quantityManagementMode </span>is QUANTITY_ONLY.
+     */
+    initialQuantity?: number;
+    name?: string;
+    paymentGateConfig?: outputs.MetronomePackagePackageSubscriptionPaymentGateConfig;
+    proration: outputs.MetronomePackagePackageSubscriptionProration;
+    /**
+     * Determines how the subscription's quantity is controlled. Defaults to QUANTITY_ONLY. **QUANTITY_ONLY**: The subscription quantity is specified directly on the subscription. <span pulumi-lang-nodejs="`initialQuantity`" pulumi-lang-dotnet="`InitialQuantity`" pulumi-lang-go="`initialQuantity`" pulumi-lang-python="`initial_quantity`" pulumi-lang-yaml="`initialQuantity`" pulumi-lang-java="`initialQuantity`" pulumi-lang-hcl="`initial_quantity`">`initialQuantity`</span> must be provided with this option. Compatible with recurring commits/credits that use POOLED allocation. **SEAT_BASED**: Use when you want to pass specific seat identifiers (e.g. add user_123) to increment and decrement a subscription quantity, rather than directly providing the quantity. You must use a **SEAT_BASED** subscription to use a linked recurring credit with an allocation per seat. <span pulumi-lang-nodejs="`seatConfig`" pulumi-lang-dotnet="`SeatConfig`" pulumi-lang-go="`seatConfig`" pulumi-lang-python="`seat_config`" pulumi-lang-yaml="`seatConfig`" pulumi-lang-java="`seatConfig`" pulumi-lang-hcl="`seat_config`">`seatConfig`</span> must be provided with this option.
+     */
+    quantityManagementMode?: string;
+    seatConfig?: outputs.MetronomePackagePackageSubscriptionSeatConfig;
+    /**
+     * Relative date from contract start date corresponding to the inclusive start time for the subscription. If not provided, defaults to contract start date
+     */
+    startingAtOffset?: outputs.MetronomePackagePackageSubscriptionStartingAtOffset;
+    /**
+     * Optional human-readable, per-package-unique alias for this subscription template. Lets a contract customization reference the subscription by alias instead of its template id.
+     */
+    subscriptionAlias?: string;
+    subscriptionRate: outputs.MetronomePackagePackageSubscriptionSubscriptionRate;
+    /**
+     * A temporary ID used to reference the subscription in recurring commit/credit subscription configs created within the same payload.
+     */
+    temporaryId?: string;
+}
+
+export interface MetronomePackagePackageSubscriptionBillingCycleConfig {
+    /**
+     * Controls whether subscriptions consolidate onto usage invoices. Defaults to ON_USAGE_INVOICE if omitted.
+     */
+    invoicePlacement?: string;
+}
+
+export interface MetronomePackagePackageSubscriptionDuration {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackagePackageSubscriptionPaymentGateConfig {
+    /**
+     * Gate access to the subscription based on successful collection of payment. Select STRIPE for Metronome to facilitate payment via Stripe.
+     */
+    paymentGateType: string;
+    /**
+     * Stripe tax is only supported for Stripe payment gateway. Select NONE if you do not wish Metronome to calculate tax on your behalf. Leaving this field blank will default to NONE.
+     */
+    taxType?: string;
+}
+
+export interface MetronomePackagePackageSubscriptionProration {
+    /**
+     * Indicates how mid-period quantity adjustments are invoiced.
+     * **BILL_IMMEDIATELY**: Only available when collection schedule is `ADVANCE`. The quantity increase will be billed immediately on the scheduled date.
+     * **BILL_ON_NEXT_COLLECTION_DATE**: The quantity increase will be billed for in-arrears at the end of the period.
+     */
+    invoiceBehavior?: string;
+    /**
+     * Indicates if the partial period will be prorated or charged a full amount.
+     */
+    isProrated?: boolean;
+    rounding?: outputs.MetronomePackagePackageSubscriptionProrationRounding;
+}
+
+export interface MetronomePackagePackageSubscriptionProrationRounding {
+    /**
+     * Number of decimal places to round to. Applied directly to the stored monetary representation. Negative values round to powers of 10 (e.g., -2 rounds to nearest 100 in the stored unit. For USD, this means rounding to the nearest dollar).
+     */
+    decimalPlaces: number;
+    roundingMethod: string;
+}
+
+export interface MetronomePackagePackageSubscriptionSeatConfig {
+    /**
+     * The initial amount of unassigned seats on this subscription.
+     */
+    initialUnassignedSeats?: number;
+    /**
+     * The property name, sent on usage events, that identifies the seat ID associated with the usage event. For example, the property name might be<span pulumi-lang-nodejs=" seatId " pulumi-lang-dotnet=" SeatId " pulumi-lang-go=" seatId " pulumi-lang-python=" seat_id " pulumi-lang-yaml=" seatId " pulumi-lang-java=" seatId " pulumi-lang-hcl=" seat_id "> seatId </span>or user_id. The property must be set as a group key on billable metrics and a presentation/pricing group key on contract products. This allows linked recurring credits with an allocation per seat to be consumed by only one seat's usage.
+     */
+    seatGroupKey: string;
+}
+
+export interface MetronomePackagePackageSubscriptionStartingAtOffset {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackagePackageSubscriptionSubscriptionRate {
+    /**
+     * Frequency to bill subscription with. Together with product_id, must match existing rate on the rate card.
+     */
+    billingFrequency: string;
+    /**
+     * Must be subscription type product
+     */
+    productId: string;
+}
+
+export interface MetronomePackagePackageUsageStatementSchedule {
+    /**
+     * If not provided, defaults to the first day of the month.
+     */
+    day?: string;
+    frequency: string;
+    /**
+     * The offset at which Metronome should start generating usage invoices, relative to the contract start date.  If unspecified, contract start date will be used. This is useful to set if you want to import historical invoices via our 'Create Historical Invoices' API rather than having Metronome automatically generate them.
+     */
+    invoiceGenerationStartingAtOffset?: outputs.MetronomePackagePackageUsageStatementScheduleInvoiceGenerationStartingAtOffset;
+}
+
+export interface MetronomePackagePackageUsageStatementScheduleInvoiceGenerationStartingAtOffset {
+    unit: string;
+    value: number;
+}
+
+export interface MetronomePackageRecurringCommit {
+    applicableProductIds: string[];
+    creditTypeId: string;
+    fixedProductId: string;
+    /**
+     * Number of monthly periods before each grant expires.
+     */
+    grantDurationPeriods: number;
+    monthlyGrantCents: number;
+    monthlyPriceCents: number;
+    name: string;
+    /**
+     * Use 10 so monthly grants spend before runtime top-ups at 100.
+     */
+    priority: number;
+    /**
+     * Fraction of unused grant that rolls over on contract transition, from 0 to 1.
+     */
+    rolloverFraction: number;
+}
+
+export interface MetronomeRateCardCreditTypeConversion {
+    customCreditTypeId: string;
+    /**
+     * Positive finite fiat minor units per custom credit, e.g. 2 USD cents per AI credit.
+     */
+    fiatPerCustomCredit: number;
+}
+
+export interface MetronomeRateCardRate {
+    /**
+     * Required for a FLAT rate on a SUBSCRIPTION product (e.g. MONTHLY).
+     */
+    billingFrequency?: string;
+    /**
+     * Defaults to the rate card's credit type.
+     */
+    creditTypeId?: string;
+    entitled: boolean;
+    /**
+     * Minor units for FLAT; fractional percentage for PERCENTAGE.
+     */
+    price: number;
+    productId: string;
+    /**
+     * FLAT or PERCENTAGE. FLAT with<span pulumi-lang-nodejs=" billingFrequency " pulumi-lang-dotnet=" BillingFrequency " pulumi-lang-go=" billingFrequency " pulumi-lang-python=" billing_frequency " pulumi-lang-yaml=" billingFrequency " pulumi-lang-java=" billingFrequency " pulumi-lang-hcl=" billing_frequency "> billingFrequency </span>prices a SUBSCRIPTION product.
+     */
+    rateType: string;
+    /**
+     * Inclusive ISO 8601 effective timestamp.
+     */
+    startingAt: string;
 }
 
 export interface PaymentIntentAutomaticPaymentMethods {
@@ -20019,3 +21243,16 @@ export interface V2MoneyManagementRecipientVerificationStatusTransitions {
     consumedAt: string;
 }
 
+export namespace config {
+    export interface Metronome {
+        /**
+         * HTTPS API origin; defaults to METRONOME_BASE_URL, then https://api.metronome.com.
+         */
+        baseUrl?: string;
+        /**
+         * PEM CA file; defaults to METRONOME_CA_CERT_FILE.
+         */
+        caCertFile?: string;
+    }
+
+}

@@ -281,6 +281,95 @@ __all__ = [
     'IssuingPersonalizationDesignCarrierText',
     'IssuingPersonalizationDesignPreferences',
     'IssuingPersonalizationDesignRejectionReasons',
+    'MetronomeCustomerCommitAccessSchedule',
+    'MetronomeCustomerCommitAccessScheduleScheduleItem',
+    'MetronomeCustomerCreditAccessSchedule',
+    'MetronomeCustomerCreditAccessScheduleScheduleItem',
+    'MetronomeOffsetNotificationPolicy',
+    'MetronomePackagePackage',
+    'MetronomePackagePackageAlias',
+    'MetronomePackagePackageCommit',
+    'MetronomePackagePackageCommitAccessSchedule',
+    'MetronomePackagePackageCommitAccessScheduleScheduleItem',
+    'MetronomePackagePackageCommitAccessScheduleScheduleItemDuration',
+    'MetronomePackagePackageCommitAccessScheduleScheduleItemStartingAtOffset',
+    'MetronomePackagePackageCommitInvoiceSchedule',
+    'MetronomePackagePackageCommitInvoiceScheduleScheduleItem',
+    'MetronomePackagePackageCommitInvoiceScheduleScheduleItemDateOffset',
+    'MetronomePackagePackageCommitSpecifier',
+    'MetronomePackagePackageCommitSpecifierExclude',
+    'MetronomePackagePackageCredit',
+    'MetronomePackagePackageCreditAccessSchedule',
+    'MetronomePackagePackageCreditAccessScheduleScheduleItem',
+    'MetronomePackagePackageCreditAccessScheduleScheduleItemDuration',
+    'MetronomePackagePackageCreditAccessScheduleScheduleItemStartingAtOffset',
+    'MetronomePackagePackageCreditSpecifier',
+    'MetronomePackagePackageCreditSpecifierExclude',
+    'MetronomePackagePackageDuration',
+    'MetronomePackagePackagePrepaidBalanceThresholdConfiguration',
+    'MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommit',
+    'MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitDuration',
+    'MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifier',
+    'MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifierExclude',
+    'MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfiguration',
+    'MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfigurationCap',
+    'MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfig',
+    'MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig',
+    'MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigStripeConfig',
+    'MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifier',
+    'MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExclude',
+    'MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExcludeCustomFieldFilter',
+    'MetronomePackagePackageRecurringCommit',
+    'MetronomePackagePackageRecurringCommitAccessAmount',
+    'MetronomePackagePackageRecurringCommitCommitDuration',
+    'MetronomePackagePackageRecurringCommitDuration',
+    'MetronomePackagePackageRecurringCommitInvoiceAmount',
+    'MetronomePackagePackageRecurringCommitProrationRounding',
+    'MetronomePackagePackageRecurringCommitProrationRoundingAccess',
+    'MetronomePackagePackageRecurringCommitProrationRoundingInvoice',
+    'MetronomePackagePackageRecurringCommitSpecifier',
+    'MetronomePackagePackageRecurringCommitSpecifierExclude',
+    'MetronomePackagePackageRecurringCommitStartingAtOffset',
+    'MetronomePackagePackageRecurringCommitSubscriptionConfig',
+    'MetronomePackagePackageRecurringCommitSubscriptionConfigApplySeatIncreaseConfig',
+    'MetronomePackagePackageRecurringCredit',
+    'MetronomePackagePackageRecurringCreditAccessAmount',
+    'MetronomePackagePackageRecurringCreditCommitDuration',
+    'MetronomePackagePackageRecurringCreditDuration',
+    'MetronomePackagePackageRecurringCreditProrationRounding',
+    'MetronomePackagePackageRecurringCreditProrationRoundingAccess',
+    'MetronomePackagePackageRecurringCreditSpecifier',
+    'MetronomePackagePackageRecurringCreditSpecifierExclude',
+    'MetronomePackagePackageRecurringCreditStartingAtOffset',
+    'MetronomePackagePackageRecurringCreditSubscriptionConfig',
+    'MetronomePackagePackageRecurringCreditSubscriptionConfigApplySeatIncreaseConfig',
+    'MetronomePackagePackageScheduledCharge',
+    'MetronomePackagePackageScheduledChargeSchedule',
+    'MetronomePackagePackageScheduledChargeScheduleScheduleItem',
+    'MetronomePackagePackageScheduledChargeScheduleScheduleItemDateOffset',
+    'MetronomePackagePackageSpendThresholdConfiguration',
+    'MetronomePackagePackageSpendThresholdConfigurationCommit',
+    'MetronomePackagePackageSpendThresholdConfigurationDiscountConfiguration',
+    'MetronomePackagePackageSpendThresholdConfigurationDiscountConfigurationCap',
+    'MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfig',
+    'MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig',
+    'MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigStripeConfig',
+    'MetronomePackagePackageSpendTracker',
+    'MetronomePackagePackageSpendTrackerApplicableSpendSpecifier',
+    'MetronomePackagePackageSubscription',
+    'MetronomePackagePackageSubscriptionBillingCycleConfig',
+    'MetronomePackagePackageSubscriptionDuration',
+    'MetronomePackagePackageSubscriptionPaymentGateConfig',
+    'MetronomePackagePackageSubscriptionProration',
+    'MetronomePackagePackageSubscriptionProrationRounding',
+    'MetronomePackagePackageSubscriptionSeatConfig',
+    'MetronomePackagePackageSubscriptionStartingAtOffset',
+    'MetronomePackagePackageSubscriptionSubscriptionRate',
+    'MetronomePackagePackageUsageStatementSchedule',
+    'MetronomePackagePackageUsageStatementScheduleInvoiceGenerationStartingAtOffset',
+    'MetronomePackageRecurringCommit',
+    'MetronomeRateCardCreditTypeConversion',
+    'MetronomeRateCardRate',
     'PaymentIntentAutomaticPaymentMethods',
     'PaymentIntentHooks',
     'PaymentIntentHooksInputs',
@@ -1350,6 +1439,7 @@ __all__ = [
     'V2MoneyManagementRecipientVerificationConsumedBy',
     'V2MoneyManagementRecipientVerificationMatchResultDetails',
     'V2MoneyManagementRecipientVerificationStatusTransitions',
+    'GetMetronomeBillableMetricsMetricResult',
 ]
 
 @pulumi.output_type
@@ -18547,6 +18637,5346 @@ class IssuingPersonalizationDesignRejectionReasons(dict):
         The reason(s) the carrier text was rejected.
         """
         return pulumi.get(self, "carrier_texts")
+
+
+@pulumi.output_type
+class MetronomeCustomerCommitAccessSchedule(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "accessType":
+            suggest = "access_type"
+        elif key == "creditTypeId":
+            suggest = "credit_type_id"
+        elif key == "scheduleItems":
+            suggest = "schedule_items"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomeCustomerCommitAccessSchedule. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomeCustomerCommitAccessSchedule.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomeCustomerCommitAccessSchedule.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 access_type: _builtins.str,
+                 credit_type_id: _builtins.str,
+                 schedule_items: Sequence['outputs.MetronomeCustomerCommitAccessScheduleScheduleItem']):
+        """
+        :param _builtins.str access_type: SPEND or QUANTITY.
+        :param _builtins.str credit_type_id: Pricing unit ID for this balance.
+        """
+        pulumi.set(__self__, "access_type", access_type)
+        pulumi.set(__self__, "credit_type_id", credit_type_id)
+        pulumi.set(__self__, "schedule_items", schedule_items)
+
+    @_builtins.property
+    @pulumi.getter(name="accessType")
+    def access_type(self) -> _builtins.str:
+        """
+        SPEND or QUANTITY.
+        """
+        return pulumi.get(self, "access_type")
+
+    @_builtins.property
+    @pulumi.getter(name="creditTypeId")
+    def credit_type_id(self) -> _builtins.str:
+        """
+        Pricing unit ID for this balance.
+        """
+        return pulumi.get(self, "credit_type_id")
+
+    @_builtins.property
+    @pulumi.getter(name="scheduleItems")
+    def schedule_items(self) -> Sequence['outputs.MetronomeCustomerCommitAccessScheduleScheduleItem']:
+        return pulumi.get(self, "schedule_items")
+
+
+@pulumi.output_type
+class MetronomeCustomerCommitAccessScheduleScheduleItem(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "endingBefore":
+            suggest = "ending_before"
+        elif key == "startingAt":
+            suggest = "starting_at"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomeCustomerCommitAccessScheduleScheduleItem. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomeCustomerCommitAccessScheduleScheduleItem.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomeCustomerCommitAccessScheduleScheduleItem.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 amount: _builtins.float,
+                 ending_before: _builtins.str,
+                 starting_at: _builtins.str):
+        """
+        :param _builtins.str ending_before: RFC 3339 exclusive end.
+        :param _builtins.str starting_at: RFC 3339 inclusive start.
+        """
+        pulumi.set(__self__, "amount", amount)
+        pulumi.set(__self__, "ending_before", ending_before)
+        pulumi.set(__self__, "starting_at", starting_at)
+
+    @_builtins.property
+    @pulumi.getter
+    def amount(self) -> _builtins.float:
+        return pulumi.get(self, "amount")
+
+    @_builtins.property
+    @pulumi.getter(name="endingBefore")
+    def ending_before(self) -> _builtins.str:
+        """
+        RFC 3339 exclusive end.
+        """
+        return pulumi.get(self, "ending_before")
+
+    @_builtins.property
+    @pulumi.getter(name="startingAt")
+    def starting_at(self) -> _builtins.str:
+        """
+        RFC 3339 inclusive start.
+        """
+        return pulumi.get(self, "starting_at")
+
+
+@pulumi.output_type
+class MetronomeCustomerCreditAccessSchedule(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "accessType":
+            suggest = "access_type"
+        elif key == "creditTypeId":
+            suggest = "credit_type_id"
+        elif key == "scheduleItems":
+            suggest = "schedule_items"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomeCustomerCreditAccessSchedule. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomeCustomerCreditAccessSchedule.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomeCustomerCreditAccessSchedule.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 access_type: _builtins.str,
+                 credit_type_id: _builtins.str,
+                 schedule_items: Sequence['outputs.MetronomeCustomerCreditAccessScheduleScheduleItem']):
+        """
+        :param _builtins.str access_type: SPEND or QUANTITY.
+        :param _builtins.str credit_type_id: Pricing unit ID for this balance.
+        """
+        pulumi.set(__self__, "access_type", access_type)
+        pulumi.set(__self__, "credit_type_id", credit_type_id)
+        pulumi.set(__self__, "schedule_items", schedule_items)
+
+    @_builtins.property
+    @pulumi.getter(name="accessType")
+    def access_type(self) -> _builtins.str:
+        """
+        SPEND or QUANTITY.
+        """
+        return pulumi.get(self, "access_type")
+
+    @_builtins.property
+    @pulumi.getter(name="creditTypeId")
+    def credit_type_id(self) -> _builtins.str:
+        """
+        Pricing unit ID for this balance.
+        """
+        return pulumi.get(self, "credit_type_id")
+
+    @_builtins.property
+    @pulumi.getter(name="scheduleItems")
+    def schedule_items(self) -> Sequence['outputs.MetronomeCustomerCreditAccessScheduleScheduleItem']:
+        return pulumi.get(self, "schedule_items")
+
+
+@pulumi.output_type
+class MetronomeCustomerCreditAccessScheduleScheduleItem(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "endingBefore":
+            suggest = "ending_before"
+        elif key == "startingAt":
+            suggest = "starting_at"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomeCustomerCreditAccessScheduleScheduleItem. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomeCustomerCreditAccessScheduleScheduleItem.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomeCustomerCreditAccessScheduleScheduleItem.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 amount: _builtins.float,
+                 ending_before: _builtins.str,
+                 starting_at: _builtins.str):
+        """
+        :param _builtins.str ending_before: RFC 3339 exclusive end.
+        :param _builtins.str starting_at: RFC 3339 inclusive start.
+        """
+        pulumi.set(__self__, "amount", amount)
+        pulumi.set(__self__, "ending_before", ending_before)
+        pulumi.set(__self__, "starting_at", starting_at)
+
+    @_builtins.property
+    @pulumi.getter
+    def amount(self) -> _builtins.float:
+        return pulumi.get(self, "amount")
+
+    @_builtins.property
+    @pulumi.getter(name="endingBefore")
+    def ending_before(self) -> _builtins.str:
+        """
+        RFC 3339 exclusive end.
+        """
+        return pulumi.get(self, "ending_before")
+
+    @_builtins.property
+    @pulumi.getter(name="startingAt")
+    def starting_at(self) -> _builtins.str:
+        """
+        RFC 3339 inclusive start.
+        """
+        return pulumi.get(self, "starting_at")
+
+
+@pulumi.output_type
+class MetronomeOffsetNotificationPolicy(dict):
+    def __init__(__self__, *,
+                 offset: _builtins.str,
+                 type: _builtins.str):
+        """
+        :param _builtins.str offset: ISO-8601 duration; negative for before the event. Changes replace the configuration because the current edit endpoint rejects offset policies.
+        :param _builtins.str type: Lifecycle event type from LifecycleEventOffsetPolicy.
+        """
+        pulumi.set(__self__, "offset", offset)
+        pulumi.set(__self__, "type", type)
+
+    @_builtins.property
+    @pulumi.getter
+    def offset(self) -> _builtins.str:
+        """
+        ISO-8601 duration; negative for before the event. Changes replace the configuration because the current edit endpoint rejects offset policies.
+        """
+        return pulumi.get(self, "offset")
+
+    @_builtins.property
+    @pulumi.getter
+    def type(self) -> _builtins.str:
+        """
+        Lifecycle event type from LifecycleEventOffsetPolicy.
+        """
+        return pulumi.get(self, "type")
+
+
+@pulumi.output_type
+class MetronomePackagePackage(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "billingProvider":
+            suggest = "billing_provider"
+        elif key == "contractName":
+            suggest = "contract_name"
+        elif key == "deliveryMethod":
+            suggest = "delivery_method"
+        elif key == "multiplierOverridePrioritization":
+            suggest = "multiplier_override_prioritization"
+        elif key == "netPaymentTermsDays":
+            suggest = "net_payment_terms_days"
+        elif key == "prepaidBalanceThresholdConfiguration":
+            suggest = "prepaid_balance_threshold_configuration"
+        elif key == "rateCardAlias":
+            suggest = "rate_card_alias"
+        elif key == "rateCardId":
+            suggest = "rate_card_id"
+        elif key == "recurringCommits":
+            suggest = "recurring_commits"
+        elif key == "recurringCredits":
+            suggest = "recurring_credits"
+        elif key == "scheduledCharges":
+            suggest = "scheduled_charges"
+        elif key == "scheduledChargesOnUsageInvoices":
+            suggest = "scheduled_charges_on_usage_invoices"
+        elif key == "spendThresholdConfiguration":
+            suggest = "spend_threshold_configuration"
+        elif key == "spendTrackers":
+            suggest = "spend_trackers"
+        elif key == "uniquenessKey":
+            suggest = "uniqueness_key"
+        elif key == "usageStatementSchedule":
+            suggest = "usage_statement_schedule"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackage. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackage.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackage.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 name: _builtins.str,
+                 aliases: Optional[Sequence['outputs.MetronomePackagePackageAlias']] = None,
+                 billing_provider: Optional[_builtins.str] = None,
+                 commits: Optional[Sequence['outputs.MetronomePackagePackageCommit']] = None,
+                 contract_name: Optional[_builtins.str] = None,
+                 credits: Optional[Sequence['outputs.MetronomePackagePackageCredit']] = None,
+                 delivery_method: Optional[_builtins.str] = None,
+                 duration: Optional['outputs.MetronomePackagePackageDuration'] = None,
+                 multiplier_override_prioritization: Optional[_builtins.str] = None,
+                 net_payment_terms_days: Optional[_builtins.float] = None,
+                 overrides: Optional[Any] = None,
+                 prepaid_balance_threshold_configuration: Optional['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfiguration'] = None,
+                 rate_card_alias: Optional[_builtins.str] = None,
+                 rate_card_id: Optional[_builtins.str] = None,
+                 recurring_commits: Optional[Sequence['outputs.MetronomePackagePackageRecurringCommit']] = None,
+                 recurring_credits: Optional[Sequence['outputs.MetronomePackagePackageRecurringCredit']] = None,
+                 scheduled_charges: Optional[Sequence['outputs.MetronomePackagePackageScheduledCharge']] = None,
+                 scheduled_charges_on_usage_invoices: Optional[_builtins.str] = None,
+                 spend_threshold_configuration: Optional['outputs.MetronomePackagePackageSpendThresholdConfiguration'] = None,
+                 spend_trackers: Optional[Sequence['outputs.MetronomePackagePackageSpendTracker']] = None,
+                 subscriptions: Optional[Sequence['outputs.MetronomePackagePackageSubscription']] = None,
+                 uniqueness_key: Optional[_builtins.str] = None,
+                 usage_statement_schedule: Optional['outputs.MetronomePackagePackageUsageStatementSchedule'] = None):
+        """
+        :param Sequence['MetronomePackagePackageAliasArgs'] aliases: Reference this alias when creating a contract. If the same alias is assigned to multiple packages, it will reference the package to which it was most recently assigned. It is not exposed to end customers.
+        :param _builtins.str multiplier_override_prioritization: Defaults to LOWEST_MULTIPLIER, which applies the greatest discount to list prices automatically. EXPLICIT prioritization requires specifying priorities for each multiplier; the one with the lowest priority value will be prioritized first. If tiered overrides are used, prioritization must be explicit.
+        :param Any overrides: (contains an opaque API field)
+        :param _builtins.str rate_card_alias: Selects the rate card linked to the specified alias as of the contract's start date.
+        """
+        pulumi.set(__self__, "name", name)
+        if aliases is not None:
+            pulumi.set(__self__, "aliases", aliases)
+        if billing_provider is not None:
+            pulumi.set(__self__, "billing_provider", billing_provider)
+        if commits is not None:
+            pulumi.set(__self__, "commits", commits)
+        if contract_name is not None:
+            pulumi.set(__self__, "contract_name", contract_name)
+        if credits is not None:
+            pulumi.set(__self__, "credits", credits)
+        if delivery_method is not None:
+            pulumi.set(__self__, "delivery_method", delivery_method)
+        if duration is not None:
+            pulumi.set(__self__, "duration", duration)
+        if multiplier_override_prioritization is not None:
+            pulumi.set(__self__, "multiplier_override_prioritization", multiplier_override_prioritization)
+        if net_payment_terms_days is not None:
+            pulumi.set(__self__, "net_payment_terms_days", net_payment_terms_days)
+        if overrides is not None:
+            pulumi.set(__self__, "overrides", overrides)
+        if prepaid_balance_threshold_configuration is not None:
+            pulumi.set(__self__, "prepaid_balance_threshold_configuration", prepaid_balance_threshold_configuration)
+        if rate_card_alias is not None:
+            pulumi.set(__self__, "rate_card_alias", rate_card_alias)
+        if rate_card_id is not None:
+            pulumi.set(__self__, "rate_card_id", rate_card_id)
+        if recurring_commits is not None:
+            pulumi.set(__self__, "recurring_commits", recurring_commits)
+        if recurring_credits is not None:
+            pulumi.set(__self__, "recurring_credits", recurring_credits)
+        if scheduled_charges is not None:
+            pulumi.set(__self__, "scheduled_charges", scheduled_charges)
+        if scheduled_charges_on_usage_invoices is not None:
+            pulumi.set(__self__, "scheduled_charges_on_usage_invoices", scheduled_charges_on_usage_invoices)
+        if spend_threshold_configuration is not None:
+            pulumi.set(__self__, "spend_threshold_configuration", spend_threshold_configuration)
+        if spend_trackers is not None:
+            pulumi.set(__self__, "spend_trackers", spend_trackers)
+        if subscriptions is not None:
+            pulumi.set(__self__, "subscriptions", subscriptions)
+        if uniqueness_key is not None:
+            pulumi.set(__self__, "uniqueness_key", uniqueness_key)
+        if usage_statement_schedule is not None:
+            pulumi.set(__self__, "usage_statement_schedule", usage_statement_schedule)
+
+    @_builtins.property
+    @pulumi.getter
+    def name(self) -> _builtins.str:
+        return pulumi.get(self, "name")
+
+    @_builtins.property
+    @pulumi.getter
+    def aliases(self) -> Optional[Sequence['outputs.MetronomePackagePackageAlias']]:
+        """
+        Reference this alias when creating a contract. If the same alias is assigned to multiple packages, it will reference the package to which it was most recently assigned. It is not exposed to end customers.
+        """
+        return pulumi.get(self, "aliases")
+
+    @_builtins.property
+    @pulumi.getter(name="billingProvider")
+    def billing_provider(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "billing_provider")
+
+    @_builtins.property
+    @pulumi.getter
+    def commits(self) -> Optional[Sequence['outputs.MetronomePackagePackageCommit']]:
+        return pulumi.get(self, "commits")
+
+    @_builtins.property
+    @pulumi.getter(name="contractName")
+    def contract_name(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "contract_name")
+
+    @_builtins.property
+    @pulumi.getter
+    def credits(self) -> Optional[Sequence['outputs.MetronomePackagePackageCredit']]:
+        return pulumi.get(self, "credits")
+
+    @_builtins.property
+    @pulumi.getter(name="deliveryMethod")
+    def delivery_method(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "delivery_method")
+
+    @_builtins.property
+    @pulumi.getter
+    def duration(self) -> Optional['outputs.MetronomePackagePackageDuration']:
+        return pulumi.get(self, "duration")
+
+    @_builtins.property
+    @pulumi.getter(name="multiplierOverridePrioritization")
+    def multiplier_override_prioritization(self) -> Optional[_builtins.str]:
+        """
+        Defaults to LOWEST_MULTIPLIER, which applies the greatest discount to list prices automatically. EXPLICIT prioritization requires specifying priorities for each multiplier; the one with the lowest priority value will be prioritized first. If tiered overrides are used, prioritization must be explicit.
+        """
+        return pulumi.get(self, "multiplier_override_prioritization")
+
+    @_builtins.property
+    @pulumi.getter(name="netPaymentTermsDays")
+    def net_payment_terms_days(self) -> Optional[_builtins.float]:
+        return pulumi.get(self, "net_payment_terms_days")
+
+    @_builtins.property
+    @pulumi.getter
+    def overrides(self) -> Optional[Any]:
+        """
+        (contains an opaque API field)
+        """
+        return pulumi.get(self, "overrides")
+
+    @_builtins.property
+    @pulumi.getter(name="prepaidBalanceThresholdConfiguration")
+    def prepaid_balance_threshold_configuration(self) -> Optional['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfiguration']:
+        return pulumi.get(self, "prepaid_balance_threshold_configuration")
+
+    @_builtins.property
+    @pulumi.getter(name="rateCardAlias")
+    def rate_card_alias(self) -> Optional[_builtins.str]:
+        """
+        Selects the rate card linked to the specified alias as of the contract's start date.
+        """
+        return pulumi.get(self, "rate_card_alias")
+
+    @_builtins.property
+    @pulumi.getter(name="rateCardId")
+    def rate_card_id(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "rate_card_id")
+
+    @_builtins.property
+    @pulumi.getter(name="recurringCommits")
+    def recurring_commits(self) -> Optional[Sequence['outputs.MetronomePackagePackageRecurringCommit']]:
+        return pulumi.get(self, "recurring_commits")
+
+    @_builtins.property
+    @pulumi.getter(name="recurringCredits")
+    def recurring_credits(self) -> Optional[Sequence['outputs.MetronomePackagePackageRecurringCredit']]:
+        return pulumi.get(self, "recurring_credits")
+
+    @_builtins.property
+    @pulumi.getter(name="scheduledCharges")
+    def scheduled_charges(self) -> Optional[Sequence['outputs.MetronomePackagePackageScheduledCharge']]:
+        return pulumi.get(self, "scheduled_charges")
+
+    @_builtins.property
+    @pulumi.getter(name="scheduledChargesOnUsageInvoices")
+    def scheduled_charges_on_usage_invoices(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "scheduled_charges_on_usage_invoices")
+
+    @_builtins.property
+    @pulumi.getter(name="spendThresholdConfiguration")
+    def spend_threshold_configuration(self) -> Optional['outputs.MetronomePackagePackageSpendThresholdConfiguration']:
+        return pulumi.get(self, "spend_threshold_configuration")
+
+    @_builtins.property
+    @pulumi.getter(name="spendTrackers")
+    def spend_trackers(self) -> Optional[Sequence['outputs.MetronomePackagePackageSpendTracker']]:
+        return pulumi.get(self, "spend_trackers")
+
+    @_builtins.property
+    @pulumi.getter
+    def subscriptions(self) -> Optional[Sequence['outputs.MetronomePackagePackageSubscription']]:
+        return pulumi.get(self, "subscriptions")
+
+    @_builtins.property
+    @pulumi.getter(name="uniquenessKey")
+    def uniqueness_key(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "uniqueness_key")
+
+    @_builtins.property
+    @pulumi.getter(name="usageStatementSchedule")
+    def usage_statement_schedule(self) -> Optional['outputs.MetronomePackagePackageUsageStatementSchedule']:
+        return pulumi.get(self, "usage_statement_schedule")
+
+
+@pulumi.output_type
+class MetronomePackagePackageAlias(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "endingBefore":
+            suggest = "ending_before"
+        elif key == "startingAt":
+            suggest = "starting_at"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageAlias. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageAlias.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageAlias.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 name: _builtins.str,
+                 ending_before: Optional[_builtins.str] = None,
+                 starting_at: Optional[_builtins.str] = None):
+        pulumi.set(__self__, "name", name)
+        if ending_before is not None:
+            pulumi.set(__self__, "ending_before", ending_before)
+        if starting_at is not None:
+            pulumi.set(__self__, "starting_at", starting_at)
+
+    @_builtins.property
+    @pulumi.getter
+    def name(self) -> _builtins.str:
+        return pulumi.get(self, "name")
+
+    @_builtins.property
+    @pulumi.getter(name="endingBefore")
+    def ending_before(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "ending_before")
+
+    @_builtins.property
+    @pulumi.getter(name="startingAt")
+    def starting_at(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "starting_at")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCommit(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "accessSchedule":
+            suggest = "access_schedule"
+        elif key == "productId":
+            suggest = "product_id"
+        elif key == "applicableProductIds":
+            suggest = "applicable_product_ids"
+        elif key == "applicableProductTags":
+            suggest = "applicable_product_tags"
+        elif key == "customFields":
+            suggest = "custom_fields"
+        elif key == "invoiceSchedule":
+            suggest = "invoice_schedule"
+        elif key == "rateType":
+            suggest = "rate_type"
+        elif key == "rolloverFraction":
+            suggest = "rollover_fraction"
+        elif key == "temporaryId":
+            suggest = "temporary_id"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageCommit. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageCommit.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageCommit.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 access_schedule: 'outputs.MetronomePackagePackageCommitAccessSchedule',
+                 product_id: _builtins.str,
+                 type: _builtins.str,
+                 applicable_product_ids: Optional[Sequence[_builtins.str]] = None,
+                 applicable_product_tags: Optional[Sequence[_builtins.str]] = None,
+                 custom_fields: Optional[Mapping[str, _builtins.str]] = None,
+                 description: Optional[_builtins.str] = None,
+                 invoice_schedule: Optional['outputs.MetronomePackagePackageCommitInvoiceSchedule'] = None,
+                 name: Optional[_builtins.str] = None,
+                 priority: Optional[_builtins.float] = None,
+                 rate_type: Optional[_builtins.str] = None,
+                 rollover_fraction: Optional[_builtins.float] = None,
+                 specifiers: Optional[Sequence['outputs.MetronomePackagePackageCommitSpecifier']] = None,
+                 temporary_id: Optional[_builtins.str] = None):
+        """
+        :param 'MetronomePackagePackageCommitAccessScheduleArgs' access_schedule: Required: Schedule for distributing the commit to the customer. For "POSTPAID" commits only one schedule item is allowed and amount must match<span pulumi-lang-nodejs=" invoiceSchedule " pulumi-lang-dotnet=" InvoiceSchedule " pulumi-lang-go=" invoiceSchedule " pulumi-lang-python=" invoice_schedule " pulumi-lang-yaml=" invoiceSchedule " pulumi-lang-java=" invoiceSchedule " pulumi-lang-hcl=" invoice_schedule "> invoiceSchedule </span>total.
+        :param Sequence[_builtins.str] applicable_product_ids: Which products the commit applies to. If applicable_product_ids,<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>or specifiers are not provided, the commit applies to all products.
+        :param Sequence[_builtins.str] applicable_product_tags: Which tags the commit applies to. If applicable_product_ids,<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>or specifiers are not provided, the commit applies to all products.
+        :param _builtins.str description: Used only in UI/API. It is not exposed to end customers.
+        :param 'MetronomePackagePackageCommitInvoiceScheduleArgs' invoice_schedule: Required for "POSTPAID" commits: the true up invoice will be generated at this time and only one schedule item is allowed; the total must match<span pulumi-lang-nodejs=" accessSchedule " pulumi-lang-dotnet=" AccessSchedule " pulumi-lang-go=" accessSchedule " pulumi-lang-python=" access_schedule " pulumi-lang-yaml=" accessSchedule " pulumi-lang-java=" accessSchedule " pulumi-lang-hcl=" access_schedule "> accessSchedule </span>amount. Optional for "PREPAID" commits: if not provided, this will be a "complimentary" commit with no invoice.
+        :param _builtins.str name: displayed on invoices
+        :param _builtins.float priority: If multiple commits are applicable, the one with the lower priority will apply first.
+        :param _builtins.float rollover_fraction: Fraction of unused segments that will be rolled over. Must be between 0 and 1.
+        :param Sequence['MetronomePackagePackageCommitSpecifierArgs'] specifiers: List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+        :param _builtins.str temporary_id: A temporary ID for the commit that can be used to reference the commit for commit specific overrides.
+        """
+        pulumi.set(__self__, "access_schedule", access_schedule)
+        pulumi.set(__self__, "product_id", product_id)
+        pulumi.set(__self__, "type", type)
+        if applicable_product_ids is not None:
+            pulumi.set(__self__, "applicable_product_ids", applicable_product_ids)
+        if applicable_product_tags is not None:
+            pulumi.set(__self__, "applicable_product_tags", applicable_product_tags)
+        if custom_fields is not None:
+            pulumi.set(__self__, "custom_fields", custom_fields)
+        if description is not None:
+            pulumi.set(__self__, "description", description)
+        if invoice_schedule is not None:
+            pulumi.set(__self__, "invoice_schedule", invoice_schedule)
+        if name is not None:
+            pulumi.set(__self__, "name", name)
+        if priority is not None:
+            pulumi.set(__self__, "priority", priority)
+        if rate_type is not None:
+            pulumi.set(__self__, "rate_type", rate_type)
+        if rollover_fraction is not None:
+            pulumi.set(__self__, "rollover_fraction", rollover_fraction)
+        if specifiers is not None:
+            pulumi.set(__self__, "specifiers", specifiers)
+        if temporary_id is not None:
+            pulumi.set(__self__, "temporary_id", temporary_id)
+
+    @_builtins.property
+    @pulumi.getter(name="accessSchedule")
+    def access_schedule(self) -> 'outputs.MetronomePackagePackageCommitAccessSchedule':
+        """
+        Required: Schedule for distributing the commit to the customer. For "POSTPAID" commits only one schedule item is allowed and amount must match<span pulumi-lang-nodejs=" invoiceSchedule " pulumi-lang-dotnet=" InvoiceSchedule " pulumi-lang-go=" invoiceSchedule " pulumi-lang-python=" invoice_schedule " pulumi-lang-yaml=" invoiceSchedule " pulumi-lang-java=" invoiceSchedule " pulumi-lang-hcl=" invoice_schedule "> invoiceSchedule </span>total.
+        """
+        return pulumi.get(self, "access_schedule")
+
+    @_builtins.property
+    @pulumi.getter(name="productId")
+    def product_id(self) -> _builtins.str:
+        return pulumi.get(self, "product_id")
+
+    @_builtins.property
+    @pulumi.getter
+    def type(self) -> _builtins.str:
+        return pulumi.get(self, "type")
+
+    @_builtins.property
+    @pulumi.getter(name="applicableProductIds")
+    def applicable_product_ids(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Which products the commit applies to. If applicable_product_ids,<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>or specifiers are not provided, the commit applies to all products.
+        """
+        return pulumi.get(self, "applicable_product_ids")
+
+    @_builtins.property
+    @pulumi.getter(name="applicableProductTags")
+    def applicable_product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Which tags the commit applies to. If applicable_product_ids,<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>or specifiers are not provided, the commit applies to all products.
+        """
+        return pulumi.get(self, "applicable_product_tags")
+
+    @_builtins.property
+    @pulumi.getter(name="customFields")
+    def custom_fields(self) -> Optional[Mapping[str, _builtins.str]]:
+        return pulumi.get(self, "custom_fields")
+
+    @_builtins.property
+    @pulumi.getter
+    def description(self) -> Optional[_builtins.str]:
+        """
+        Used only in UI/API. It is not exposed to end customers.
+        """
+        return pulumi.get(self, "description")
+
+    @_builtins.property
+    @pulumi.getter(name="invoiceSchedule")
+    def invoice_schedule(self) -> Optional['outputs.MetronomePackagePackageCommitInvoiceSchedule']:
+        """
+        Required for "POSTPAID" commits: the true up invoice will be generated at this time and only one schedule item is allowed; the total must match<span pulumi-lang-nodejs=" accessSchedule " pulumi-lang-dotnet=" AccessSchedule " pulumi-lang-go=" accessSchedule " pulumi-lang-python=" access_schedule " pulumi-lang-yaml=" accessSchedule " pulumi-lang-java=" accessSchedule " pulumi-lang-hcl=" access_schedule "> accessSchedule </span>amount. Optional for "PREPAID" commits: if not provided, this will be a "complimentary" commit with no invoice.
+        """
+        return pulumi.get(self, "invoice_schedule")
+
+    @_builtins.property
+    @pulumi.getter
+    def name(self) -> Optional[_builtins.str]:
+        """
+        displayed on invoices
+        """
+        return pulumi.get(self, "name")
+
+    @_builtins.property
+    @pulumi.getter
+    def priority(self) -> Optional[_builtins.float]:
+        """
+        If multiple commits are applicable, the one with the lower priority will apply first.
+        """
+        return pulumi.get(self, "priority")
+
+    @_builtins.property
+    @pulumi.getter(name="rateType")
+    def rate_type(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "rate_type")
+
+    @_builtins.property
+    @pulumi.getter(name="rolloverFraction")
+    def rollover_fraction(self) -> Optional[_builtins.float]:
+        """
+        Fraction of unused segments that will be rolled over. Must be between 0 and 1.
+        """
+        return pulumi.get(self, "rollover_fraction")
+
+    @_builtins.property
+    @pulumi.getter
+    def specifiers(self) -> Optional[Sequence['outputs.MetronomePackagePackageCommitSpecifier']]:
+        """
+        List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+        """
+        return pulumi.get(self, "specifiers")
+
+    @_builtins.property
+    @pulumi.getter(name="temporaryId")
+    def temporary_id(self) -> Optional[_builtins.str]:
+        """
+        A temporary ID for the commit that can be used to reference the commit for commit specific overrides.
+        """
+        return pulumi.get(self, "temporary_id")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCommitAccessSchedule(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "scheduleItems":
+            suggest = "schedule_items"
+        elif key == "accessType":
+            suggest = "access_type"
+        elif key == "creditTypeId":
+            suggest = "credit_type_id"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageCommitAccessSchedule. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageCommitAccessSchedule.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageCommitAccessSchedule.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 schedule_items: Sequence['outputs.MetronomePackagePackageCommitAccessScheduleScheduleItem'],
+                 access_type: Optional[_builtins.str] = None,
+                 credit_type_id: Optional[_builtins.str] = None):
+        """
+        :param _builtins.str access_type: Determines how the balance is drawn down. `SPEND` deducts the dollar cost of usage. `QUANTITY` deducts the number of units used. Defaults to `SPEND` if omitted.
+        :param _builtins.str credit_type_id: Defaults to USD (cents) if not passed
+        """
+        pulumi.set(__self__, "schedule_items", schedule_items)
+        if access_type is not None:
+            pulumi.set(__self__, "access_type", access_type)
+        if credit_type_id is not None:
+            pulumi.set(__self__, "credit_type_id", credit_type_id)
+
+    @_builtins.property
+    @pulumi.getter(name="scheduleItems")
+    def schedule_items(self) -> Sequence['outputs.MetronomePackagePackageCommitAccessScheduleScheduleItem']:
+        return pulumi.get(self, "schedule_items")
+
+    @_builtins.property
+    @pulumi.getter(name="accessType")
+    def access_type(self) -> Optional[_builtins.str]:
+        """
+        Determines how the balance is drawn down. `SPEND` deducts the dollar cost of usage. `QUANTITY` deducts the number of units used. Defaults to `SPEND` if omitted.
+        """
+        return pulumi.get(self, "access_type")
+
+    @_builtins.property
+    @pulumi.getter(name="creditTypeId")
+    def credit_type_id(self) -> Optional[_builtins.str]:
+        """
+        Defaults to USD (cents) if not passed
+        """
+        return pulumi.get(self, "credit_type_id")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCommitAccessScheduleScheduleItem(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "startingAtOffset":
+            suggest = "starting_at_offset"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageCommitAccessScheduleScheduleItem. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageCommitAccessScheduleScheduleItem.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageCommitAccessScheduleScheduleItem.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 amount: _builtins.float,
+                 duration: 'outputs.MetronomePackagePackageCommitAccessScheduleScheduleItemDuration',
+                 starting_at_offset: 'outputs.MetronomePackagePackageCommitAccessScheduleScheduleItemStartingAtOffset'):
+        """
+        :param 'MetronomePackagePackageCommitAccessScheduleScheduleItemDurationArgs' duration: Offset relative to the start of this segment indicating when it should end.
+        :param 'MetronomePackagePackageCommitAccessScheduleScheduleItemStartingAtOffsetArgs' starting_at_offset: Date relative to the contract start date indicating the start of this schedule segment.
+        """
+        pulumi.set(__self__, "amount", amount)
+        pulumi.set(__self__, "duration", duration)
+        pulumi.set(__self__, "starting_at_offset", starting_at_offset)
+
+    @_builtins.property
+    @pulumi.getter
+    def amount(self) -> _builtins.float:
+        return pulumi.get(self, "amount")
+
+    @_builtins.property
+    @pulumi.getter
+    def duration(self) -> 'outputs.MetronomePackagePackageCommitAccessScheduleScheduleItemDuration':
+        """
+        Offset relative to the start of this segment indicating when it should end.
+        """
+        return pulumi.get(self, "duration")
+
+    @_builtins.property
+    @pulumi.getter(name="startingAtOffset")
+    def starting_at_offset(self) -> 'outputs.MetronomePackagePackageCommitAccessScheduleScheduleItemStartingAtOffset':
+        """
+        Date relative to the contract start date indicating the start of this schedule segment.
+        """
+        return pulumi.get(self, "starting_at_offset")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCommitAccessScheduleScheduleItemDuration(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCommitAccessScheduleScheduleItemStartingAtOffset(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCommitInvoiceSchedule(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "scheduleItems":
+            suggest = "schedule_items"
+        elif key == "creditTypeId":
+            suggest = "credit_type_id"
+        elif key == "doNotInvoice":
+            suggest = "do_not_invoice"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageCommitInvoiceSchedule. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageCommitInvoiceSchedule.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageCommitInvoiceSchedule.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 schedule_items: Sequence['outputs.MetronomePackagePackageCommitInvoiceScheduleScheduleItem'],
+                 credit_type_id: Optional[_builtins.str] = None,
+                 do_not_invoice: Optional[_builtins.bool] = None):
+        """
+        :param Sequence['MetronomePackagePackageCommitInvoiceScheduleScheduleItemArgs'] schedule_items: Either provide amount or provide both<span pulumi-lang-nodejs=" unitPrice " pulumi-lang-dotnet=" UnitPrice " pulumi-lang-go=" unitPrice " pulumi-lang-python=" unit_price " pulumi-lang-yaml=" unitPrice " pulumi-lang-java=" unitPrice " pulumi-lang-hcl=" unit_price "> unitPrice </span>and quantity.
+        :param _builtins.str credit_type_id: Defaults to USD (cents) if not passed.
+        :param _builtins.bool do_not_invoice: If true, this schedule will not generate an invoice.
+        """
+        pulumi.set(__self__, "schedule_items", schedule_items)
+        if credit_type_id is not None:
+            pulumi.set(__self__, "credit_type_id", credit_type_id)
+        if do_not_invoice is not None:
+            pulumi.set(__self__, "do_not_invoice", do_not_invoice)
+
+    @_builtins.property
+    @pulumi.getter(name="scheduleItems")
+    def schedule_items(self) -> Sequence['outputs.MetronomePackagePackageCommitInvoiceScheduleScheduleItem']:
+        """
+        Either provide amount or provide both<span pulumi-lang-nodejs=" unitPrice " pulumi-lang-dotnet=" UnitPrice " pulumi-lang-go=" unitPrice " pulumi-lang-python=" unit_price " pulumi-lang-yaml=" unitPrice " pulumi-lang-java=" unitPrice " pulumi-lang-hcl=" unit_price "> unitPrice </span>and quantity.
+        """
+        return pulumi.get(self, "schedule_items")
+
+    @_builtins.property
+    @pulumi.getter(name="creditTypeId")
+    def credit_type_id(self) -> Optional[_builtins.str]:
+        """
+        Defaults to USD (cents) if not passed.
+        """
+        return pulumi.get(self, "credit_type_id")
+
+    @_builtins.property
+    @pulumi.getter(name="doNotInvoice")
+    def do_not_invoice(self) -> Optional[_builtins.bool]:
+        """
+        If true, this schedule will not generate an invoice.
+        """
+        return pulumi.get(self, "do_not_invoice")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCommitInvoiceScheduleScheduleItem(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "dateOffset":
+            suggest = "date_offset"
+        elif key == "unitPrice":
+            suggest = "unit_price"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageCommitInvoiceScheduleScheduleItem. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageCommitInvoiceScheduleScheduleItem.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageCommitInvoiceScheduleScheduleItem.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 date_offset: 'outputs.MetronomePackagePackageCommitInvoiceScheduleScheduleItemDateOffset',
+                 quantity: _builtins.float,
+                 unit_price: _builtins.float):
+        """
+        :param 'MetronomePackagePackageCommitInvoiceScheduleScheduleItemDateOffsetArgs' date_offset: Date relative to the contract start date.
+        :param _builtins.float quantity: Quantity for the charge. Will be multiplied by<span pulumi-lang-nodejs=" unitPrice " pulumi-lang-dotnet=" UnitPrice " pulumi-lang-go=" unitPrice " pulumi-lang-python=" unit_price " pulumi-lang-yaml=" unitPrice " pulumi-lang-java=" unitPrice " pulumi-lang-hcl=" unit_price "> unitPrice </span>to determine the amount.
+        :param _builtins.float unit_price: Unit price for the charge. Will be multiplied by quantity to determine the amount.
+        """
+        pulumi.set(__self__, "date_offset", date_offset)
+        pulumi.set(__self__, "quantity", quantity)
+        pulumi.set(__self__, "unit_price", unit_price)
+
+    @_builtins.property
+    @pulumi.getter(name="dateOffset")
+    def date_offset(self) -> 'outputs.MetronomePackagePackageCommitInvoiceScheduleScheduleItemDateOffset':
+        """
+        Date relative to the contract start date.
+        """
+        return pulumi.get(self, "date_offset")
+
+    @_builtins.property
+    @pulumi.getter
+    def quantity(self) -> _builtins.float:
+        """
+        Quantity for the charge. Will be multiplied by<span pulumi-lang-nodejs=" unitPrice " pulumi-lang-dotnet=" UnitPrice " pulumi-lang-go=" unitPrice " pulumi-lang-python=" unit_price " pulumi-lang-yaml=" unitPrice " pulumi-lang-java=" unitPrice " pulumi-lang-hcl=" unit_price "> unitPrice </span>to determine the amount.
+        """
+        return pulumi.get(self, "quantity")
+
+    @_builtins.property
+    @pulumi.getter(name="unitPrice")
+    def unit_price(self) -> _builtins.float:
+        """
+        Unit price for the charge. Will be multiplied by quantity to determine the amount.
+        """
+        return pulumi.get(self, "unit_price")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCommitInvoiceScheduleScheduleItemDateOffset(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCommitSpecifier(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "presentationGroupValues":
+            suggest = "presentation_group_values"
+        elif key == "pricingGroupValues":
+            suggest = "pricing_group_values"
+        elif key == "productId":
+            suggest = "product_id"
+        elif key == "productTags":
+            suggest = "product_tags"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageCommitSpecifier. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageCommitSpecifier.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageCommitSpecifier.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 excludes: Optional[Sequence['outputs.MetronomePackagePackageCommitSpecifierExclude']] = None,
+                 presentation_group_values: Optional[Mapping[str, _builtins.str]] = None,
+                 pricing_group_values: Optional[Mapping[str, _builtins.str]] = None,
+                 product_id: Optional[_builtins.str] = None,
+                 product_tags: Optional[Sequence[_builtins.str]] = None):
+        """
+        :param Sequence['MetronomePackagePackageCommitSpecifierExcludeArgs'] excludes: If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+        :param Mapping[str, _builtins.str] presentation_group_values: If provided, the specifier will apply to product usage with these set of presentation group values.
+        :param Mapping[str, _builtins.str] pricing_group_values: If provided, the specifier will apply to product usage with these set of pricing group values.
+        :param _builtins.str product_id: If provided, the specifier will only apply to the product with the specified ID.
+        :param Sequence[_builtins.str] product_tags: If provided, the specifier will only apply to products with all the specified tags.
+        """
+        if excludes is not None:
+            pulumi.set(__self__, "excludes", excludes)
+        if presentation_group_values is not None:
+            pulumi.set(__self__, "presentation_group_values", presentation_group_values)
+        if pricing_group_values is not None:
+            pulumi.set(__self__, "pricing_group_values", pricing_group_values)
+        if product_id is not None:
+            pulumi.set(__self__, "product_id", product_id)
+        if product_tags is not None:
+            pulumi.set(__self__, "product_tags", product_tags)
+
+    @_builtins.property
+    @pulumi.getter
+    def excludes(self) -> Optional[Sequence['outputs.MetronomePackagePackageCommitSpecifierExclude']]:
+        """
+        If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+        """
+        return pulumi.get(self, "excludes")
+
+    @_builtins.property
+    @pulumi.getter(name="presentationGroupValues")
+    def presentation_group_values(self) -> Optional[Mapping[str, _builtins.str]]:
+        """
+        If provided, the specifier will apply to product usage with these set of presentation group values.
+        """
+        return pulumi.get(self, "presentation_group_values")
+
+    @_builtins.property
+    @pulumi.getter(name="pricingGroupValues")
+    def pricing_group_values(self) -> Optional[Mapping[str, _builtins.str]]:
+        """
+        If provided, the specifier will apply to product usage with these set of pricing group values.
+        """
+        return pulumi.get(self, "pricing_group_values")
+
+    @_builtins.property
+    @pulumi.getter(name="productId")
+    def product_id(self) -> Optional[_builtins.str]:
+        """
+        If provided, the specifier will only apply to the product with the specified ID.
+        """
+        return pulumi.get(self, "product_id")
+
+    @_builtins.property
+    @pulumi.getter(name="productTags")
+    def product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        If provided, the specifier will only apply to products with all the specified tags.
+        """
+        return pulumi.get(self, "product_tags")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCommitSpecifierExclude(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "productTags":
+            suggest = "product_tags"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageCommitSpecifierExclude. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageCommitSpecifierExclude.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageCommitSpecifierExclude.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 product_tags: Optional[Sequence[_builtins.str]] = None):
+        """
+        :param Sequence[_builtins.str] product_tags: If provided, the specifier will not apply to products with all the specified tags.
+        """
+        if product_tags is not None:
+            pulumi.set(__self__, "product_tags", product_tags)
+
+    @_builtins.property
+    @pulumi.getter(name="productTags")
+    def product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        If provided, the specifier will not apply to products with all the specified tags.
+        """
+        return pulumi.get(self, "product_tags")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCredit(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "accessSchedule":
+            suggest = "access_schedule"
+        elif key == "productId":
+            suggest = "product_id"
+        elif key == "applicableProductIds":
+            suggest = "applicable_product_ids"
+        elif key == "applicableProductTags":
+            suggest = "applicable_product_tags"
+        elif key == "customFields":
+            suggest = "custom_fields"
+        elif key == "rateType":
+            suggest = "rate_type"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageCredit. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageCredit.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageCredit.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 access_schedule: 'outputs.MetronomePackagePackageCreditAccessSchedule',
+                 product_id: _builtins.str,
+                 applicable_product_ids: Optional[Sequence[_builtins.str]] = None,
+                 applicable_product_tags: Optional[Sequence[_builtins.str]] = None,
+                 custom_fields: Optional[Mapping[str, _builtins.str]] = None,
+                 description: Optional[_builtins.str] = None,
+                 name: Optional[_builtins.str] = None,
+                 priority: Optional[_builtins.float] = None,
+                 rate_type: Optional[_builtins.str] = None,
+                 specifiers: Optional[Sequence['outputs.MetronomePackagePackageCreditSpecifier']] = None):
+        """
+        :param 'MetronomePackagePackageCreditAccessScheduleArgs' access_schedule: Schedule for distributing the credit to the customer.
+        :param Sequence[_builtins.str] applicable_product_ids: Which products the credit applies to. If both<span pulumi-lang-nodejs=" applicableProductIds " pulumi-lang-dotnet=" ApplicableProductIds " pulumi-lang-go=" applicableProductIds " pulumi-lang-python=" applicable_product_ids " pulumi-lang-yaml=" applicableProductIds " pulumi-lang-java=" applicableProductIds " pulumi-lang-hcl=" applicable_product_ids "> applicableProductIds </span>and<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>are not provided, the credit applies to all products.
+        :param Sequence[_builtins.str] applicable_product_tags: Which tags the credit applies to. If both<span pulumi-lang-nodejs=" applicableProductIds " pulumi-lang-dotnet=" ApplicableProductIds " pulumi-lang-go=" applicableProductIds " pulumi-lang-python=" applicable_product_ids " pulumi-lang-yaml=" applicableProductIds " pulumi-lang-java=" applicableProductIds " pulumi-lang-hcl=" applicable_product_ids "> applicableProductIds </span>and<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>are not provided, the credit applies to all products.
+        :param _builtins.str description: Used only in UI/API. It is not exposed to end customers.
+        :param _builtins.str name: displayed on invoices
+        :param _builtins.float priority: If multiple credits are applicable, the one with the lower priority will apply first.
+        :param Sequence['MetronomePackagePackageCreditSpecifierArgs'] specifiers: List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+        """
+        pulumi.set(__self__, "access_schedule", access_schedule)
+        pulumi.set(__self__, "product_id", product_id)
+        if applicable_product_ids is not None:
+            pulumi.set(__self__, "applicable_product_ids", applicable_product_ids)
+        if applicable_product_tags is not None:
+            pulumi.set(__self__, "applicable_product_tags", applicable_product_tags)
+        if custom_fields is not None:
+            pulumi.set(__self__, "custom_fields", custom_fields)
+        if description is not None:
+            pulumi.set(__self__, "description", description)
+        if name is not None:
+            pulumi.set(__self__, "name", name)
+        if priority is not None:
+            pulumi.set(__self__, "priority", priority)
+        if rate_type is not None:
+            pulumi.set(__self__, "rate_type", rate_type)
+        if specifiers is not None:
+            pulumi.set(__self__, "specifiers", specifiers)
+
+    @_builtins.property
+    @pulumi.getter(name="accessSchedule")
+    def access_schedule(self) -> 'outputs.MetronomePackagePackageCreditAccessSchedule':
+        """
+        Schedule for distributing the credit to the customer.
+        """
+        return pulumi.get(self, "access_schedule")
+
+    @_builtins.property
+    @pulumi.getter(name="productId")
+    def product_id(self) -> _builtins.str:
+        return pulumi.get(self, "product_id")
+
+    @_builtins.property
+    @pulumi.getter(name="applicableProductIds")
+    def applicable_product_ids(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Which products the credit applies to. If both<span pulumi-lang-nodejs=" applicableProductIds " pulumi-lang-dotnet=" ApplicableProductIds " pulumi-lang-go=" applicableProductIds " pulumi-lang-python=" applicable_product_ids " pulumi-lang-yaml=" applicableProductIds " pulumi-lang-java=" applicableProductIds " pulumi-lang-hcl=" applicable_product_ids "> applicableProductIds </span>and<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>are not provided, the credit applies to all products.
+        """
+        return pulumi.get(self, "applicable_product_ids")
+
+    @_builtins.property
+    @pulumi.getter(name="applicableProductTags")
+    def applicable_product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Which tags the credit applies to. If both<span pulumi-lang-nodejs=" applicableProductIds " pulumi-lang-dotnet=" ApplicableProductIds " pulumi-lang-go=" applicableProductIds " pulumi-lang-python=" applicable_product_ids " pulumi-lang-yaml=" applicableProductIds " pulumi-lang-java=" applicableProductIds " pulumi-lang-hcl=" applicable_product_ids "> applicableProductIds </span>and<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>are not provided, the credit applies to all products.
+        """
+        return pulumi.get(self, "applicable_product_tags")
+
+    @_builtins.property
+    @pulumi.getter(name="customFields")
+    def custom_fields(self) -> Optional[Mapping[str, _builtins.str]]:
+        return pulumi.get(self, "custom_fields")
+
+    @_builtins.property
+    @pulumi.getter
+    def description(self) -> Optional[_builtins.str]:
+        """
+        Used only in UI/API. It is not exposed to end customers.
+        """
+        return pulumi.get(self, "description")
+
+    @_builtins.property
+    @pulumi.getter
+    def name(self) -> Optional[_builtins.str]:
+        """
+        displayed on invoices
+        """
+        return pulumi.get(self, "name")
+
+    @_builtins.property
+    @pulumi.getter
+    def priority(self) -> Optional[_builtins.float]:
+        """
+        If multiple credits are applicable, the one with the lower priority will apply first.
+        """
+        return pulumi.get(self, "priority")
+
+    @_builtins.property
+    @pulumi.getter(name="rateType")
+    def rate_type(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "rate_type")
+
+    @_builtins.property
+    @pulumi.getter
+    def specifiers(self) -> Optional[Sequence['outputs.MetronomePackagePackageCreditSpecifier']]:
+        """
+        List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+        """
+        return pulumi.get(self, "specifiers")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCreditAccessSchedule(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "scheduleItems":
+            suggest = "schedule_items"
+        elif key == "accessType":
+            suggest = "access_type"
+        elif key == "creditTypeId":
+            suggest = "credit_type_id"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageCreditAccessSchedule. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageCreditAccessSchedule.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageCreditAccessSchedule.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 schedule_items: Sequence['outputs.MetronomePackagePackageCreditAccessScheduleScheduleItem'],
+                 access_type: Optional[_builtins.str] = None,
+                 credit_type_id: Optional[_builtins.str] = None):
+        """
+        :param _builtins.str access_type: Determines how the balance is drawn down. `SPEND` deducts the dollar cost of usage. `QUANTITY` deducts the number of units used. Defaults to `SPEND` if omitted.
+        :param _builtins.str credit_type_id: Defaults to USD (cents) if not passed
+        """
+        pulumi.set(__self__, "schedule_items", schedule_items)
+        if access_type is not None:
+            pulumi.set(__self__, "access_type", access_type)
+        if credit_type_id is not None:
+            pulumi.set(__self__, "credit_type_id", credit_type_id)
+
+    @_builtins.property
+    @pulumi.getter(name="scheduleItems")
+    def schedule_items(self) -> Sequence['outputs.MetronomePackagePackageCreditAccessScheduleScheduleItem']:
+        return pulumi.get(self, "schedule_items")
+
+    @_builtins.property
+    @pulumi.getter(name="accessType")
+    def access_type(self) -> Optional[_builtins.str]:
+        """
+        Determines how the balance is drawn down. `SPEND` deducts the dollar cost of usage. `QUANTITY` deducts the number of units used. Defaults to `SPEND` if omitted.
+        """
+        return pulumi.get(self, "access_type")
+
+    @_builtins.property
+    @pulumi.getter(name="creditTypeId")
+    def credit_type_id(self) -> Optional[_builtins.str]:
+        """
+        Defaults to USD (cents) if not passed
+        """
+        return pulumi.get(self, "credit_type_id")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCreditAccessScheduleScheduleItem(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "startingAtOffset":
+            suggest = "starting_at_offset"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageCreditAccessScheduleScheduleItem. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageCreditAccessScheduleScheduleItem.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageCreditAccessScheduleScheduleItem.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 amount: _builtins.float,
+                 duration: 'outputs.MetronomePackagePackageCreditAccessScheduleScheduleItemDuration',
+                 starting_at_offset: 'outputs.MetronomePackagePackageCreditAccessScheduleScheduleItemStartingAtOffset'):
+        """
+        :param 'MetronomePackagePackageCreditAccessScheduleScheduleItemDurationArgs' duration: Offset relative to the start of this segment indicating when it should end.
+        :param 'MetronomePackagePackageCreditAccessScheduleScheduleItemStartingAtOffsetArgs' starting_at_offset: Date relative to the contract start date indicating the start of this schedule segment.
+        """
+        pulumi.set(__self__, "amount", amount)
+        pulumi.set(__self__, "duration", duration)
+        pulumi.set(__self__, "starting_at_offset", starting_at_offset)
+
+    @_builtins.property
+    @pulumi.getter
+    def amount(self) -> _builtins.float:
+        return pulumi.get(self, "amount")
+
+    @_builtins.property
+    @pulumi.getter
+    def duration(self) -> 'outputs.MetronomePackagePackageCreditAccessScheduleScheduleItemDuration':
+        """
+        Offset relative to the start of this segment indicating when it should end.
+        """
+        return pulumi.get(self, "duration")
+
+    @_builtins.property
+    @pulumi.getter(name="startingAtOffset")
+    def starting_at_offset(self) -> 'outputs.MetronomePackagePackageCreditAccessScheduleScheduleItemStartingAtOffset':
+        """
+        Date relative to the contract start date indicating the start of this schedule segment.
+        """
+        return pulumi.get(self, "starting_at_offset")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCreditAccessScheduleScheduleItemDuration(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCreditAccessScheduleScheduleItemStartingAtOffset(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCreditSpecifier(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "presentationGroupValues":
+            suggest = "presentation_group_values"
+        elif key == "pricingGroupValues":
+            suggest = "pricing_group_values"
+        elif key == "productId":
+            suggest = "product_id"
+        elif key == "productTags":
+            suggest = "product_tags"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageCreditSpecifier. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageCreditSpecifier.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageCreditSpecifier.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 excludes: Optional[Sequence['outputs.MetronomePackagePackageCreditSpecifierExclude']] = None,
+                 presentation_group_values: Optional[Mapping[str, _builtins.str]] = None,
+                 pricing_group_values: Optional[Mapping[str, _builtins.str]] = None,
+                 product_id: Optional[_builtins.str] = None,
+                 product_tags: Optional[Sequence[_builtins.str]] = None):
+        """
+        :param Sequence['MetronomePackagePackageCreditSpecifierExcludeArgs'] excludes: If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+        :param Mapping[str, _builtins.str] presentation_group_values: If provided, the specifier will apply to product usage with these set of presentation group values.
+        :param Mapping[str, _builtins.str] pricing_group_values: If provided, the specifier will apply to product usage with these set of pricing group values.
+        :param _builtins.str product_id: If provided, the specifier will only apply to the product with the specified ID.
+        :param Sequence[_builtins.str] product_tags: If provided, the specifier will only apply to products with all the specified tags.
+        """
+        if excludes is not None:
+            pulumi.set(__self__, "excludes", excludes)
+        if presentation_group_values is not None:
+            pulumi.set(__self__, "presentation_group_values", presentation_group_values)
+        if pricing_group_values is not None:
+            pulumi.set(__self__, "pricing_group_values", pricing_group_values)
+        if product_id is not None:
+            pulumi.set(__self__, "product_id", product_id)
+        if product_tags is not None:
+            pulumi.set(__self__, "product_tags", product_tags)
+
+    @_builtins.property
+    @pulumi.getter
+    def excludes(self) -> Optional[Sequence['outputs.MetronomePackagePackageCreditSpecifierExclude']]:
+        """
+        If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+        """
+        return pulumi.get(self, "excludes")
+
+    @_builtins.property
+    @pulumi.getter(name="presentationGroupValues")
+    def presentation_group_values(self) -> Optional[Mapping[str, _builtins.str]]:
+        """
+        If provided, the specifier will apply to product usage with these set of presentation group values.
+        """
+        return pulumi.get(self, "presentation_group_values")
+
+    @_builtins.property
+    @pulumi.getter(name="pricingGroupValues")
+    def pricing_group_values(self) -> Optional[Mapping[str, _builtins.str]]:
+        """
+        If provided, the specifier will apply to product usage with these set of pricing group values.
+        """
+        return pulumi.get(self, "pricing_group_values")
+
+    @_builtins.property
+    @pulumi.getter(name="productId")
+    def product_id(self) -> Optional[_builtins.str]:
+        """
+        If provided, the specifier will only apply to the product with the specified ID.
+        """
+        return pulumi.get(self, "product_id")
+
+    @_builtins.property
+    @pulumi.getter(name="productTags")
+    def product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        If provided, the specifier will only apply to products with all the specified tags.
+        """
+        return pulumi.get(self, "product_tags")
+
+
+@pulumi.output_type
+class MetronomePackagePackageCreditSpecifierExclude(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "productTags":
+            suggest = "product_tags"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageCreditSpecifierExclude. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageCreditSpecifierExclude.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageCreditSpecifierExclude.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 product_tags: Optional[Sequence[_builtins.str]] = None):
+        """
+        :param Sequence[_builtins.str] product_tags: If provided, the specifier will not apply to products with all the specified tags.
+        """
+        if product_tags is not None:
+            pulumi.set(__self__, "product_tags", product_tags)
+
+    @_builtins.property
+    @pulumi.getter(name="productTags")
+    def product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        If provided, the specifier will not apply to products with all the specified tags.
+        """
+        return pulumi.get(self, "product_tags")
+
+
+@pulumi.output_type
+class MetronomePackagePackageDuration(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackagePrepaidBalanceThresholdConfiguration(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "isEnabled":
+            suggest = "is_enabled"
+        elif key == "paymentGateConfig":
+            suggest = "payment_gate_config"
+        elif key == "rechargeToAmount":
+            suggest = "recharge_to_amount"
+        elif key == "thresholdAmount":
+            suggest = "threshold_amount"
+        elif key == "customCreditTypeId":
+            suggest = "custom_credit_type_id"
+        elif key == "discountConfiguration":
+            suggest = "discount_configuration"
+        elif key == "thresholdBalanceSpecifiers":
+            suggest = "threshold_balance_specifiers"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackagePrepaidBalanceThresholdConfiguration. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfiguration.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfiguration.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 commit: 'outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommit',
+                 is_enabled: _builtins.bool,
+                 payment_gate_config: 'outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfig',
+                 recharge_to_amount: _builtins.float,
+                 threshold_amount: _builtins.float,
+                 custom_credit_type_id: Optional[_builtins.str] = None,
+                 discount_configuration: Optional['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfiguration'] = None,
+                 threshold_balance_specifiers: Optional[Sequence['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifier']] = None):
+        """
+        :param _builtins.bool is_enabled: When set to false, the contract will not be evaluated against the threshold_amount. Toggling to true will result an immediate evaluation, regardless of prior state.
+        :param _builtins.float recharge_to_amount: Specify the amount the balance should be recharged to.
+        :param _builtins.float threshold_amount: Specify the threshold amount for the contract. Each time the contract's prepaid balance lowers to this amount, a threshold charge will be initiated.
+        :param _builtins.str custom_credit_type_id: If provided, the threshold, recharge-to amount, and the resulting threshold commit amount will be in terms of this credit type instead of the fiat currency.
+        :param Sequence['MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierArgs'] threshold_balance_specifiers: Determines which balances are excluded from remaining balance calculation for threshold billing.
+        """
+        pulumi.set(__self__, "commit", commit)
+        pulumi.set(__self__, "is_enabled", is_enabled)
+        pulumi.set(__self__, "payment_gate_config", payment_gate_config)
+        pulumi.set(__self__, "recharge_to_amount", recharge_to_amount)
+        pulumi.set(__self__, "threshold_amount", threshold_amount)
+        if custom_credit_type_id is not None:
+            pulumi.set(__self__, "custom_credit_type_id", custom_credit_type_id)
+        if discount_configuration is not None:
+            pulumi.set(__self__, "discount_configuration", discount_configuration)
+        if threshold_balance_specifiers is not None:
+            pulumi.set(__self__, "threshold_balance_specifiers", threshold_balance_specifiers)
+
+    @_builtins.property
+    @pulumi.getter
+    def commit(self) -> 'outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommit':
+        return pulumi.get(self, "commit")
+
+    @_builtins.property
+    @pulumi.getter(name="isEnabled")
+    def is_enabled(self) -> _builtins.bool:
+        """
+        When set to false, the contract will not be evaluated against the threshold_amount. Toggling to true will result an immediate evaluation, regardless of prior state.
+        """
+        return pulumi.get(self, "is_enabled")
+
+    @_builtins.property
+    @pulumi.getter(name="paymentGateConfig")
+    def payment_gate_config(self) -> 'outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfig':
+        return pulumi.get(self, "payment_gate_config")
+
+    @_builtins.property
+    @pulumi.getter(name="rechargeToAmount")
+    def recharge_to_amount(self) -> _builtins.float:
+        """
+        Specify the amount the balance should be recharged to.
+        """
+        return pulumi.get(self, "recharge_to_amount")
+
+    @_builtins.property
+    @pulumi.getter(name="thresholdAmount")
+    def threshold_amount(self) -> _builtins.float:
+        """
+        Specify the threshold amount for the contract. Each time the contract's prepaid balance lowers to this amount, a threshold charge will be initiated.
+        """
+        return pulumi.get(self, "threshold_amount")
+
+    @_builtins.property
+    @pulumi.getter(name="customCreditTypeId")
+    def custom_credit_type_id(self) -> Optional[_builtins.str]:
+        """
+        If provided, the threshold, recharge-to amount, and the resulting threshold commit amount will be in terms of this credit type instead of the fiat currency.
+        """
+        return pulumi.get(self, "custom_credit_type_id")
+
+    @_builtins.property
+    @pulumi.getter(name="discountConfiguration")
+    def discount_configuration(self) -> Optional['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfiguration']:
+        return pulumi.get(self, "discount_configuration")
+
+    @_builtins.property
+    @pulumi.getter(name="thresholdBalanceSpecifiers")
+    def threshold_balance_specifiers(self) -> Optional[Sequence['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifier']]:
+        """
+        Determines which balances are excluded from remaining balance calculation for threshold billing.
+        """
+        return pulumi.get(self, "threshold_balance_specifiers")
+
+
+@pulumi.output_type
+class MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommit(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "productId":
+            suggest = "product_id"
+        elif key == "applicableProductIds":
+            suggest = "applicable_product_ids"
+        elif key == "applicableProductTags":
+            suggest = "applicable_product_tags"
+        elif key == "rateType":
+            suggest = "rate_type"
+        elif key == "rolloverFraction":
+            suggest = "rollover_fraction"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommit. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommit.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommit.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 product_id: _builtins.str,
+                 applicable_product_ids: Optional[Sequence[_builtins.str]] = None,
+                 applicable_product_tags: Optional[Sequence[_builtins.str]] = None,
+                 description: Optional[_builtins.str] = None,
+                 duration: Optional['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitDuration'] = None,
+                 name: Optional[_builtins.str] = None,
+                 priority: Optional[_builtins.float] = None,
+                 rate_type: Optional[_builtins.str] = None,
+                 rollover_fraction: Optional[_builtins.float] = None,
+                 specifiers: Optional[Sequence['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifier']] = None):
+        """
+        :param _builtins.str product_id: The commit product that will be used to generate the line item for commit payment.
+        :param Sequence[_builtins.str] applicable_product_ids: Which products the threshold commit applies to. If applicable_product_ids,<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>or specifiers are not provided, the commit applies to all products.
+        :param Sequence[_builtins.str] applicable_product_tags: Which tags the threshold commit applies to. If applicable_product_ids,<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>or specifiers are not provided, the commit applies to all products.
+        :param 'MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitDurationArgs' duration: The length of time the created commit will be valid, starting from the end of the invoice's service period. If not provided, defaults to one year.
+        :param _builtins.str name: Specify the name of the line item for the threshold charge. If left blank, it will default to the commit product name.
+        :param _builtins.float priority: The priority of the commit, used to determine drawdown order. Lower priority commits are consumed first. Defaults to 100 if not specified.
+        :param _builtins.str rate_type: Whether the created commits will be charged at commit rate or list rate.
+        :param _builtins.float rollover_fraction: Fraction of the created commit's unused balance that will roll over. Must be between 0 and 1.
+        :param Sequence['MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifierArgs'] specifiers: List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+        """
+        pulumi.set(__self__, "product_id", product_id)
+        if applicable_product_ids is not None:
+            pulumi.set(__self__, "applicable_product_ids", applicable_product_ids)
+        if applicable_product_tags is not None:
+            pulumi.set(__self__, "applicable_product_tags", applicable_product_tags)
+        if description is not None:
+            pulumi.set(__self__, "description", description)
+        if duration is not None:
+            pulumi.set(__self__, "duration", duration)
+        if name is not None:
+            pulumi.set(__self__, "name", name)
+        if priority is not None:
+            pulumi.set(__self__, "priority", priority)
+        if rate_type is not None:
+            pulumi.set(__self__, "rate_type", rate_type)
+        if rollover_fraction is not None:
+            pulumi.set(__self__, "rollover_fraction", rollover_fraction)
+        if specifiers is not None:
+            pulumi.set(__self__, "specifiers", specifiers)
+
+    @_builtins.property
+    @pulumi.getter(name="productId")
+    def product_id(self) -> _builtins.str:
+        """
+        The commit product that will be used to generate the line item for commit payment.
+        """
+        return pulumi.get(self, "product_id")
+
+    @_builtins.property
+    @pulumi.getter(name="applicableProductIds")
+    def applicable_product_ids(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Which products the threshold commit applies to. If applicable_product_ids,<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>or specifiers are not provided, the commit applies to all products.
+        """
+        return pulumi.get(self, "applicable_product_ids")
+
+    @_builtins.property
+    @pulumi.getter(name="applicableProductTags")
+    def applicable_product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Which tags the threshold commit applies to. If applicable_product_ids,<span pulumi-lang-nodejs=" applicableProductTags " pulumi-lang-dotnet=" ApplicableProductTags " pulumi-lang-go=" applicableProductTags " pulumi-lang-python=" applicable_product_tags " pulumi-lang-yaml=" applicableProductTags " pulumi-lang-java=" applicableProductTags " pulumi-lang-hcl=" applicable_product_tags "> applicableProductTags </span>or specifiers are not provided, the commit applies to all products.
+        """
+        return pulumi.get(self, "applicable_product_tags")
+
+    @_builtins.property
+    @pulumi.getter
+    def description(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "description")
+
+    @_builtins.property
+    @pulumi.getter
+    def duration(self) -> Optional['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitDuration']:
+        """
+        The length of time the created commit will be valid, starting from the end of the invoice's service period. If not provided, defaults to one year.
+        """
+        return pulumi.get(self, "duration")
+
+    @_builtins.property
+    @pulumi.getter
+    def name(self) -> Optional[_builtins.str]:
+        """
+        Specify the name of the line item for the threshold charge. If left blank, it will default to the commit product name.
+        """
+        return pulumi.get(self, "name")
+
+    @_builtins.property
+    @pulumi.getter
+    def priority(self) -> Optional[_builtins.float]:
+        """
+        The priority of the commit, used to determine drawdown order. Lower priority commits are consumed first. Defaults to 100 if not specified.
+        """
+        return pulumi.get(self, "priority")
+
+    @_builtins.property
+    @pulumi.getter(name="rateType")
+    def rate_type(self) -> Optional[_builtins.str]:
+        """
+        Whether the created commits will be charged at commit rate or list rate.
+        """
+        return pulumi.get(self, "rate_type")
+
+    @_builtins.property
+    @pulumi.getter(name="rolloverFraction")
+    def rollover_fraction(self) -> Optional[_builtins.float]:
+        """
+        Fraction of the created commit's unused balance that will roll over. Must be between 0 and 1.
+        """
+        return pulumi.get(self, "rollover_fraction")
+
+    @_builtins.property
+    @pulumi.getter
+    def specifiers(self) -> Optional[Sequence['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifier']]:
+        """
+        List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+        """
+        return pulumi.get(self, "specifiers")
+
+
+@pulumi.output_type
+class MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitDuration(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifier(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "presentationGroupValues":
+            suggest = "presentation_group_values"
+        elif key == "pricingGroupValues":
+            suggest = "pricing_group_values"
+        elif key == "productId":
+            suggest = "product_id"
+        elif key == "productTags":
+            suggest = "product_tags"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifier. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifier.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifier.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 excludes: Optional[Sequence['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifierExclude']] = None,
+                 presentation_group_values: Optional[Mapping[str, _builtins.str]] = None,
+                 pricing_group_values: Optional[Mapping[str, _builtins.str]] = None,
+                 product_id: Optional[_builtins.str] = None,
+                 product_tags: Optional[Sequence[_builtins.str]] = None):
+        """
+        :param Sequence['MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifierExcludeArgs'] excludes: If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+        :param Mapping[str, _builtins.str] presentation_group_values: If provided, the specifier will apply to product usage with these set of presentation group values.
+        :param Mapping[str, _builtins.str] pricing_group_values: If provided, the specifier will apply to product usage with these set of pricing group values.
+        :param _builtins.str product_id: If provided, the specifier will only apply to the product with the specified ID.
+        :param Sequence[_builtins.str] product_tags: If provided, the specifier will only apply to products with all the specified tags.
+        """
+        if excludes is not None:
+            pulumi.set(__self__, "excludes", excludes)
+        if presentation_group_values is not None:
+            pulumi.set(__self__, "presentation_group_values", presentation_group_values)
+        if pricing_group_values is not None:
+            pulumi.set(__self__, "pricing_group_values", pricing_group_values)
+        if product_id is not None:
+            pulumi.set(__self__, "product_id", product_id)
+        if product_tags is not None:
+            pulumi.set(__self__, "product_tags", product_tags)
+
+    @_builtins.property
+    @pulumi.getter
+    def excludes(self) -> Optional[Sequence['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifierExclude']]:
+        """
+        If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+        """
+        return pulumi.get(self, "excludes")
+
+    @_builtins.property
+    @pulumi.getter(name="presentationGroupValues")
+    def presentation_group_values(self) -> Optional[Mapping[str, _builtins.str]]:
+        """
+        If provided, the specifier will apply to product usage with these set of presentation group values.
+        """
+        return pulumi.get(self, "presentation_group_values")
+
+    @_builtins.property
+    @pulumi.getter(name="pricingGroupValues")
+    def pricing_group_values(self) -> Optional[Mapping[str, _builtins.str]]:
+        """
+        If provided, the specifier will apply to product usage with these set of pricing group values.
+        """
+        return pulumi.get(self, "pricing_group_values")
+
+    @_builtins.property
+    @pulumi.getter(name="productId")
+    def product_id(self) -> Optional[_builtins.str]:
+        """
+        If provided, the specifier will only apply to the product with the specified ID.
+        """
+        return pulumi.get(self, "product_id")
+
+    @_builtins.property
+    @pulumi.getter(name="productTags")
+    def product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        If provided, the specifier will only apply to products with all the specified tags.
+        """
+        return pulumi.get(self, "product_tags")
+
+
+@pulumi.output_type
+class MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifierExclude(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "productTags":
+            suggest = "product_tags"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifierExclude. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifierExclude.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationCommitSpecifierExclude.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 product_tags: Optional[Sequence[_builtins.str]] = None):
+        """
+        :param Sequence[_builtins.str] product_tags: If provided, the specifier will not apply to products with all the specified tags.
+        """
+        if product_tags is not None:
+            pulumi.set(__self__, "product_tags", product_tags)
+
+    @_builtins.property
+    @pulumi.getter(name="productTags")
+    def product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        If provided, the specifier will not apply to products with all the specified tags.
+        """
+        return pulumi.get(self, "product_tags")
+
+
+@pulumi.output_type
+class MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfiguration(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "paymentFraction":
+            suggest = "payment_fraction"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfiguration. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfiguration.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfiguration.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 payment_fraction: _builtins.float,
+                 cap: Optional['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfigurationCap'] = None):
+        """
+        :param _builtins.float payment_fraction: The fraction of the original amount that the customer pays after applying the discount. For example, 0.85 means the customer pays 85% of the original amount (a 15% discount).
+        :param 'MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfigurationCapArgs' cap: If provided, the discount stops applying once the spend tracker has accumulated this much spend in the billing period.
+        """
+        pulumi.set(__self__, "payment_fraction", payment_fraction)
+        if cap is not None:
+            pulumi.set(__self__, "cap", cap)
+
+    @_builtins.property
+    @pulumi.getter(name="paymentFraction")
+    def payment_fraction(self) -> _builtins.float:
+        """
+        The fraction of the original amount that the customer pays after applying the discount. For example, 0.85 means the customer pays 85% of the original amount (a 15% discount).
+        """
+        return pulumi.get(self, "payment_fraction")
+
+    @_builtins.property
+    @pulumi.getter
+    def cap(self) -> Optional['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfigurationCap']:
+        """
+        If provided, the discount stops applying once the spend tracker has accumulated this much spend in the billing period.
+        """
+        return pulumi.get(self, "cap")
+
+
+@pulumi.output_type
+class MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfigurationCap(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "spendTrackerAlias":
+            suggest = "spend_tracker_alias"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfigurationCap. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfigurationCap.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationDiscountConfigurationCap.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 amount: _builtins.float,
+                 spend_tracker_alias: _builtins.str):
+        """
+        :param _builtins.float amount: Accumulated spend ceiling above which the discount stops applying.
+        :param _builtins.str spend_tracker_alias: Alias of the spend tracker this cap is measured against.
+        """
+        pulumi.set(__self__, "amount", amount)
+        pulumi.set(__self__, "spend_tracker_alias", spend_tracker_alias)
+
+    @_builtins.property
+    @pulumi.getter
+    def amount(self) -> _builtins.float:
+        """
+        Accumulated spend ceiling above which the discount stops applying.
+        """
+        return pulumi.get(self, "amount")
+
+    @_builtins.property
+    @pulumi.getter(name="spendTrackerAlias")
+    def spend_tracker_alias(self) -> _builtins.str:
+        """
+        Alias of the spend tracker this cap is measured against.
+        """
+        return pulumi.get(self, "spend_tracker_alias")
+
+
+@pulumi.output_type
+class MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfig(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "paymentGateType":
+            suggest = "payment_gate_type"
+        elif key == "precalculatedTaxConfig":
+            suggest = "precalculated_tax_config"
+        elif key == "stripeConfig":
+            suggest = "stripe_config"
+        elif key == "taxType":
+            suggest = "tax_type"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfig. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfig.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfig.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 payment_gate_type: _builtins.str,
+                 precalculated_tax_config: Optional['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig'] = None,
+                 stripe_config: Optional['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigStripeConfig'] = None,
+                 tax_type: Optional[_builtins.str] = None):
+        """
+        :param _builtins.str payment_gate_type: Gate access to the commit balance based on successful collection of payment. Select STRIPE for Metronome to facilitate payment via Stripe. Select EXTERNAL to facilitate payment using your own payment integration. Select NONE if you do not wish to payment gate the commit balance.
+        :param 'MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfigArgs' precalculated_tax_config: Only applicable if using PRECALCULATED as your tax type.
+        :param 'MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigStripeConfigArgs' stripe_config: Only applicable if using STRIPE as your payment gate type.
+        :param _builtins.str tax_type: Stripe tax is only supported for Stripe payment gateway. Select NONE if you do not wish Metronome to calculate tax on your behalf. Leaving this field blank will default to NONE.
+        """
+        pulumi.set(__self__, "payment_gate_type", payment_gate_type)
+        if precalculated_tax_config is not None:
+            pulumi.set(__self__, "precalculated_tax_config", precalculated_tax_config)
+        if stripe_config is not None:
+            pulumi.set(__self__, "stripe_config", stripe_config)
+        if tax_type is not None:
+            pulumi.set(__self__, "tax_type", tax_type)
+
+    @_builtins.property
+    @pulumi.getter(name="paymentGateType")
+    def payment_gate_type(self) -> _builtins.str:
+        """
+        Gate access to the commit balance based on successful collection of payment. Select STRIPE for Metronome to facilitate payment via Stripe. Select EXTERNAL to facilitate payment using your own payment integration. Select NONE if you do not wish to payment gate the commit balance.
+        """
+        return pulumi.get(self, "payment_gate_type")
+
+    @_builtins.property
+    @pulumi.getter(name="precalculatedTaxConfig")
+    def precalculated_tax_config(self) -> Optional['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig']:
+        """
+        Only applicable if using PRECALCULATED as your tax type.
+        """
+        return pulumi.get(self, "precalculated_tax_config")
+
+    @_builtins.property
+    @pulumi.getter(name="stripeConfig")
+    def stripe_config(self) -> Optional['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigStripeConfig']:
+        """
+        Only applicable if using STRIPE as your payment gate type.
+        """
+        return pulumi.get(self, "stripe_config")
+
+    @_builtins.property
+    @pulumi.getter(name="taxType")
+    def tax_type(self) -> Optional[_builtins.str]:
+        """
+        Stripe tax is only supported for Stripe payment gateway. Select NONE if you do not wish Metronome to calculate tax on your behalf. Leaving this field blank will default to NONE.
+        """
+        return pulumi.get(self, "tax_type")
+
+
+@pulumi.output_type
+class MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "taxAmount":
+            suggest = "tax_amount"
+        elif key == "taxName":
+            suggest = "tax_name"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 tax_amount: _builtins.float,
+                 tax_name: Optional[_builtins.str] = None):
+        """
+        :param _builtins.float tax_amount: Amount of tax to be applied. This should be in the same currency and denomination  as the commit's invoice schedule
+        :param _builtins.str tax_name: Name of the tax to be applied. This may be used in an invoice line item description.
+        """
+        pulumi.set(__self__, "tax_amount", tax_amount)
+        if tax_name is not None:
+            pulumi.set(__self__, "tax_name", tax_name)
+
+    @_builtins.property
+    @pulumi.getter(name="taxAmount")
+    def tax_amount(self) -> _builtins.float:
+        """
+        Amount of tax to be applied. This should be in the same currency and denomination  as the commit's invoice schedule
+        """
+        return pulumi.get(self, "tax_amount")
+
+    @_builtins.property
+    @pulumi.getter(name="taxName")
+    def tax_name(self) -> Optional[_builtins.str]:
+        """
+        Name of the tax to be applied. This may be used in an invoice line item description.
+        """
+        return pulumi.get(self, "tax_name")
+
+
+@pulumi.output_type
+class MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigStripeConfig(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "paymentType":
+            suggest = "payment_type"
+        elif key == "invoiceMetadata":
+            suggest = "invoice_metadata"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigStripeConfig. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigStripeConfig.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationPaymentGateConfigStripeConfig.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 payment_type: _builtins.str,
+                 invoice_metadata: Optional[Mapping[str, _builtins.str]] = None):
+        """
+        :param _builtins.str payment_type: If left blank, will default to INVOICE
+        :param Mapping[str, _builtins.str] invoice_metadata: Metadata to be added to the Stripe invoice. Only applicable if using INVOICE as your payment type.
+        """
+        pulumi.set(__self__, "payment_type", payment_type)
+        if invoice_metadata is not None:
+            pulumi.set(__self__, "invoice_metadata", invoice_metadata)
+
+    @_builtins.property
+    @pulumi.getter(name="paymentType")
+    def payment_type(self) -> _builtins.str:
+        """
+        If left blank, will default to INVOICE
+        """
+        return pulumi.get(self, "payment_type")
+
+    @_builtins.property
+    @pulumi.getter(name="invoiceMetadata")
+    def invoice_metadata(self) -> Optional[Mapping[str, _builtins.str]]:
+        """
+        Metadata to be added to the Stripe invoice. Only applicable if using INVOICE as your payment type.
+        """
+        return pulumi.get(self, "invoice_metadata")
+
+
+@pulumi.output_type
+class MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifier(dict):
+    def __init__(__self__, *,
+                 excludes: Sequence['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExclude']):
+        """
+        :param Sequence['MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExcludeArgs'] excludes: If any of the exclude specifier is met, the balance is not considered when evaluating threshold billing
+        """
+        pulumi.set(__self__, "excludes", excludes)
+
+    @_builtins.property
+    @pulumi.getter
+    def excludes(self) -> Sequence['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExclude']:
+        """
+        If any of the exclude specifier is met, the balance is not considered when evaluating threshold billing
+        """
+        return pulumi.get(self, "excludes")
+
+
+@pulumi.output_type
+class MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExclude(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "customFieldFilters":
+            suggest = "custom_field_filters"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExclude. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExclude.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExclude.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 custom_field_filters: Sequence['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExcludeCustomFieldFilter']):
+        """
+        :param Sequence['MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExcludeCustomFieldFilterArgs'] custom_field_filters: If provided, balances with all the custom fields will not be considered when evaluating threshold billing
+        """
+        pulumi.set(__self__, "custom_field_filters", custom_field_filters)
+
+    @_builtins.property
+    @pulumi.getter(name="customFieldFilters")
+    def custom_field_filters(self) -> Sequence['outputs.MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExcludeCustomFieldFilter']:
+        """
+        If provided, balances with all the custom fields will not be considered when evaluating threshold billing
+        """
+        return pulumi.get(self, "custom_field_filters")
+
+
+@pulumi.output_type
+class MetronomePackagePackagePrepaidBalanceThresholdConfigurationThresholdBalanceSpecifierExcludeCustomFieldFilter(dict):
+    def __init__(__self__, *,
+                 entity: _builtins.str,
+                 key: _builtins.str,
+                 value: _builtins.str):
+        pulumi.set(__self__, "entity", entity)
+        pulumi.set(__self__, "key", key)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def entity(self) -> _builtins.str:
+        return pulumi.get(self, "entity")
+
+    @_builtins.property
+    @pulumi.getter
+    def key(self) -> _builtins.str:
+        return pulumi.get(self, "key")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.str:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCommit(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "accessAmount":
+            suggest = "access_amount"
+        elif key == "commitDuration":
+            suggest = "commit_duration"
+        elif key == "productId":
+            suggest = "product_id"
+        elif key == "startingAtOffset":
+            suggest = "starting_at_offset"
+        elif key == "applicableProductIds":
+            suggest = "applicable_product_ids"
+        elif key == "applicableProductTags":
+            suggest = "applicable_product_tags"
+        elif key == "invoiceAmount":
+            suggest = "invoice_amount"
+        elif key == "prorationRounding":
+            suggest = "proration_rounding"
+        elif key == "rateType":
+            suggest = "rate_type"
+        elif key == "recurrenceFrequency":
+            suggest = "recurrence_frequency"
+        elif key == "rolloverFraction":
+            suggest = "rollover_fraction"
+        elif key == "subscriptionConfig":
+            suggest = "subscription_config"
+        elif key == "temporaryId":
+            suggest = "temporary_id"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCommit. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCommit.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCommit.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 access_amount: 'outputs.MetronomePackagePackageRecurringCommitAccessAmount',
+                 commit_duration: 'outputs.MetronomePackagePackageRecurringCommitCommitDuration',
+                 priority: _builtins.float,
+                 product_id: _builtins.str,
+                 starting_at_offset: 'outputs.MetronomePackagePackageRecurringCommitStartingAtOffset',
+                 applicable_product_ids: Optional[Sequence[_builtins.str]] = None,
+                 applicable_product_tags: Optional[Sequence[_builtins.str]] = None,
+                 description: Optional[_builtins.str] = None,
+                 duration: Optional['outputs.MetronomePackagePackageRecurringCommitDuration'] = None,
+                 invoice_amount: Optional['outputs.MetronomePackagePackageRecurringCommitInvoiceAmount'] = None,
+                 name: Optional[_builtins.str] = None,
+                 proration: Optional[_builtins.str] = None,
+                 proration_rounding: Optional['outputs.MetronomePackagePackageRecurringCommitProrationRounding'] = None,
+                 rate_type: Optional[_builtins.str] = None,
+                 recurrence_frequency: Optional[_builtins.str] = None,
+                 rollover_fraction: Optional[_builtins.float] = None,
+                 specifiers: Optional[Sequence['outputs.MetronomePackagePackageRecurringCommitSpecifier']] = None,
+                 subscription_config: Optional['outputs.MetronomePackagePackageRecurringCommitSubscriptionConfig'] = None,
+                 temporary_id: Optional[_builtins.str] = None):
+        """
+        :param 'MetronomePackagePackageRecurringCommitAccessAmountArgs' access_amount: The amount of commit to grant.
+        :param 'MetronomePackagePackageRecurringCommitCommitDurationArgs' commit_duration: Defines the length of the access schedule for each created commit/credit. The value represents the number of units. Unit defaults to "PERIODS", where the length of a period is determined by the recurrence_frequency.
+        :param _builtins.float priority: Will be passed down to the individual commits
+        :param 'MetronomePackagePackageRecurringCommitStartingAtOffsetArgs' starting_at_offset: Offset relative to the contract start date that determines the start time for the first commit
+        :param Sequence[_builtins.str] applicable_product_ids: Will be passed down to the individual commits
+        :param Sequence[_builtins.str] applicable_product_tags: Will be passed down to the individual commits
+        :param _builtins.str description: Will be passed down to the individual commits
+        :param 'MetronomePackagePackageRecurringCommitDurationArgs' duration: Offset relative to the recurring credit start that determines when the contract will stop creating recurring commits. optional
+        :param 'MetronomePackagePackageRecurringCommitInvoiceAmountArgs' invoice_amount: The amount the customer should be billed for the commit. Not required.
+        :param _builtins.str name: displayed on invoices. will be passed through to the individual commits
+        :param _builtins.str proration: Determines whether the first and last commit will be prorated.  If not provided, the default is FIRST_AND_LAST (i.e. prorate both the first and last commits).
+        :param 'MetronomePackagePackageRecurringCommitProrationRoundingArgs' proration_rounding: Optional rounding configuration for prorated recurring commit amounts.
+        :param _builtins.str rate_type: Whether the created commits will use the commit rate or list rate
+        :param _builtins.str recurrence_frequency: The frequency at which the recurring commits will be created. If not provided: - The commits will be created on the usage invoice frequency. If provided: - The period defined in the duration will correspond to this frequency. - Commits will be created aligned with the recurring commit's<span pulumi-lang-nodejs=" startingAt " pulumi-lang-dotnet=" StartingAt " pulumi-lang-go=" startingAt " pulumi-lang-python=" starting_at " pulumi-lang-yaml=" startingAt " pulumi-lang-java=" startingAt " pulumi-lang-hcl=" starting_at "> startingAt </span>rather than the usage invoice dates. - Daily recurring commits have a limit of one per contract, and are unable to be created with seat-based subscriptions
+        :param _builtins.float rollover_fraction: Will be passed down to the individual commits. This controls how much of an individual unexpired commit will roll over upon contract transition. Must be between 0 and 1.
+        :param Sequence['MetronomePackagePackageRecurringCommitSpecifierArgs'] specifiers: List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+        :param 'MetronomePackagePackageRecurringCommitSubscriptionConfigArgs' subscription_config: Attach a subscription to the recurring commit/credit.
+        :param _builtins.str temporary_id: A temporary ID that can be used to reference the recurring commit for commit specific overrides.
+        """
+        pulumi.set(__self__, "access_amount", access_amount)
+        pulumi.set(__self__, "commit_duration", commit_duration)
+        pulumi.set(__self__, "priority", priority)
+        pulumi.set(__self__, "product_id", product_id)
+        pulumi.set(__self__, "starting_at_offset", starting_at_offset)
+        if applicable_product_ids is not None:
+            pulumi.set(__self__, "applicable_product_ids", applicable_product_ids)
+        if applicable_product_tags is not None:
+            pulumi.set(__self__, "applicable_product_tags", applicable_product_tags)
+        if description is not None:
+            pulumi.set(__self__, "description", description)
+        if duration is not None:
+            pulumi.set(__self__, "duration", duration)
+        if invoice_amount is not None:
+            pulumi.set(__self__, "invoice_amount", invoice_amount)
+        if name is not None:
+            pulumi.set(__self__, "name", name)
+        if proration is not None:
+            pulumi.set(__self__, "proration", proration)
+        if proration_rounding is not None:
+            pulumi.set(__self__, "proration_rounding", proration_rounding)
+        if rate_type is not None:
+            pulumi.set(__self__, "rate_type", rate_type)
+        if recurrence_frequency is not None:
+            pulumi.set(__self__, "recurrence_frequency", recurrence_frequency)
+        if rollover_fraction is not None:
+            pulumi.set(__self__, "rollover_fraction", rollover_fraction)
+        if specifiers is not None:
+            pulumi.set(__self__, "specifiers", specifiers)
+        if subscription_config is not None:
+            pulumi.set(__self__, "subscription_config", subscription_config)
+        if temporary_id is not None:
+            pulumi.set(__self__, "temporary_id", temporary_id)
+
+    @_builtins.property
+    @pulumi.getter(name="accessAmount")
+    def access_amount(self) -> 'outputs.MetronomePackagePackageRecurringCommitAccessAmount':
+        """
+        The amount of commit to grant.
+        """
+        return pulumi.get(self, "access_amount")
+
+    @_builtins.property
+    @pulumi.getter(name="commitDuration")
+    def commit_duration(self) -> 'outputs.MetronomePackagePackageRecurringCommitCommitDuration':
+        """
+        Defines the length of the access schedule for each created commit/credit. The value represents the number of units. Unit defaults to "PERIODS", where the length of a period is determined by the recurrence_frequency.
+        """
+        return pulumi.get(self, "commit_duration")
+
+    @_builtins.property
+    @pulumi.getter
+    def priority(self) -> _builtins.float:
+        """
+        Will be passed down to the individual commits
+        """
+        return pulumi.get(self, "priority")
+
+    @_builtins.property
+    @pulumi.getter(name="productId")
+    def product_id(self) -> _builtins.str:
+        return pulumi.get(self, "product_id")
+
+    @_builtins.property
+    @pulumi.getter(name="startingAtOffset")
+    def starting_at_offset(self) -> 'outputs.MetronomePackagePackageRecurringCommitStartingAtOffset':
+        """
+        Offset relative to the contract start date that determines the start time for the first commit
+        """
+        return pulumi.get(self, "starting_at_offset")
+
+    @_builtins.property
+    @pulumi.getter(name="applicableProductIds")
+    def applicable_product_ids(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Will be passed down to the individual commits
+        """
+        return pulumi.get(self, "applicable_product_ids")
+
+    @_builtins.property
+    @pulumi.getter(name="applicableProductTags")
+    def applicable_product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Will be passed down to the individual commits
+        """
+        return pulumi.get(self, "applicable_product_tags")
+
+    @_builtins.property
+    @pulumi.getter
+    def description(self) -> Optional[_builtins.str]:
+        """
+        Will be passed down to the individual commits
+        """
+        return pulumi.get(self, "description")
+
+    @_builtins.property
+    @pulumi.getter
+    def duration(self) -> Optional['outputs.MetronomePackagePackageRecurringCommitDuration']:
+        """
+        Offset relative to the recurring credit start that determines when the contract will stop creating recurring commits. optional
+        """
+        return pulumi.get(self, "duration")
+
+    @_builtins.property
+    @pulumi.getter(name="invoiceAmount")
+    def invoice_amount(self) -> Optional['outputs.MetronomePackagePackageRecurringCommitInvoiceAmount']:
+        """
+        The amount the customer should be billed for the commit. Not required.
+        """
+        return pulumi.get(self, "invoice_amount")
+
+    @_builtins.property
+    @pulumi.getter
+    def name(self) -> Optional[_builtins.str]:
+        """
+        displayed on invoices. will be passed through to the individual commits
+        """
+        return pulumi.get(self, "name")
+
+    @_builtins.property
+    @pulumi.getter
+    def proration(self) -> Optional[_builtins.str]:
+        """
+        Determines whether the first and last commit will be prorated.  If not provided, the default is FIRST_AND_LAST (i.e. prorate both the first and last commits).
+        """
+        return pulumi.get(self, "proration")
+
+    @_builtins.property
+    @pulumi.getter(name="prorationRounding")
+    def proration_rounding(self) -> Optional['outputs.MetronomePackagePackageRecurringCommitProrationRounding']:
+        """
+        Optional rounding configuration for prorated recurring commit amounts.
+        """
+        return pulumi.get(self, "proration_rounding")
+
+    @_builtins.property
+    @pulumi.getter(name="rateType")
+    def rate_type(self) -> Optional[_builtins.str]:
+        """
+        Whether the created commits will use the commit rate or list rate
+        """
+        return pulumi.get(self, "rate_type")
+
+    @_builtins.property
+    @pulumi.getter(name="recurrenceFrequency")
+    def recurrence_frequency(self) -> Optional[_builtins.str]:
+        """
+        The frequency at which the recurring commits will be created. If not provided: - The commits will be created on the usage invoice frequency. If provided: - The period defined in the duration will correspond to this frequency. - Commits will be created aligned with the recurring commit's<span pulumi-lang-nodejs=" startingAt " pulumi-lang-dotnet=" StartingAt " pulumi-lang-go=" startingAt " pulumi-lang-python=" starting_at " pulumi-lang-yaml=" startingAt " pulumi-lang-java=" startingAt " pulumi-lang-hcl=" starting_at "> startingAt </span>rather than the usage invoice dates. - Daily recurring commits have a limit of one per contract, and are unable to be created with seat-based subscriptions
+        """
+        return pulumi.get(self, "recurrence_frequency")
+
+    @_builtins.property
+    @pulumi.getter(name="rolloverFraction")
+    def rollover_fraction(self) -> Optional[_builtins.float]:
+        """
+        Will be passed down to the individual commits. This controls how much of an individual unexpired commit will roll over upon contract transition. Must be between 0 and 1.
+        """
+        return pulumi.get(self, "rollover_fraction")
+
+    @_builtins.property
+    @pulumi.getter
+    def specifiers(self) -> Optional[Sequence['outputs.MetronomePackagePackageRecurringCommitSpecifier']]:
+        """
+        List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+        """
+        return pulumi.get(self, "specifiers")
+
+    @_builtins.property
+    @pulumi.getter(name="subscriptionConfig")
+    def subscription_config(self) -> Optional['outputs.MetronomePackagePackageRecurringCommitSubscriptionConfig']:
+        """
+        Attach a subscription to the recurring commit/credit.
+        """
+        return pulumi.get(self, "subscription_config")
+
+    @_builtins.property
+    @pulumi.getter(name="temporaryId")
+    def temporary_id(self) -> Optional[_builtins.str]:
+        """
+        A temporary ID that can be used to reference the recurring commit for commit specific overrides.
+        """
+        return pulumi.get(self, "temporary_id")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCommitAccessAmount(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "unitPrice":
+            suggest = "unit_price"
+        elif key == "accessType":
+            suggest = "access_type"
+        elif key == "creditTypeId":
+            suggest = "credit_type_id"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCommitAccessAmount. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCommitAccessAmount.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCommitAccessAmount.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 unit_price: _builtins.float,
+                 access_type: Optional[_builtins.str] = None,
+                 credit_type_id: Optional[_builtins.str] = None,
+                 quantity: Optional[_builtins.float] = None):
+        """
+        :param _builtins.str access_type: Indicates how the balance of child commits is drawn down. `SPEND` deducts the dollar cost of usage. `QUANTITY` deducts the number of units used.
+        :param _builtins.str credit_type_id: Defaults to USD (cents) if not passed
+        :param _builtins.float quantity: This field is required unless a subscription is attached via <span pulumi-lang-nodejs="`subscriptionConfig`" pulumi-lang-dotnet="`SubscriptionConfig`" pulumi-lang-go="`subscriptionConfig`" pulumi-lang-python="`subscription_config`" pulumi-lang-yaml="`subscriptionConfig`" pulumi-lang-java="`subscriptionConfig`" pulumi-lang-hcl="`subscription_config`">`subscriptionConfig`</span>.
+        """
+        pulumi.set(__self__, "unit_price", unit_price)
+        if access_type is not None:
+            pulumi.set(__self__, "access_type", access_type)
+        if credit_type_id is not None:
+            pulumi.set(__self__, "credit_type_id", credit_type_id)
+        if quantity is not None:
+            pulumi.set(__self__, "quantity", quantity)
+
+    @_builtins.property
+    @pulumi.getter(name="unitPrice")
+    def unit_price(self) -> _builtins.float:
+        return pulumi.get(self, "unit_price")
+
+    @_builtins.property
+    @pulumi.getter(name="accessType")
+    def access_type(self) -> Optional[_builtins.str]:
+        """
+        Indicates how the balance of child commits is drawn down. `SPEND` deducts the dollar cost of usage. `QUANTITY` deducts the number of units used.
+        """
+        return pulumi.get(self, "access_type")
+
+    @_builtins.property
+    @pulumi.getter(name="creditTypeId")
+    def credit_type_id(self) -> Optional[_builtins.str]:
+        """
+        Defaults to USD (cents) if not passed
+        """
+        return pulumi.get(self, "credit_type_id")
+
+    @_builtins.property
+    @pulumi.getter
+    def quantity(self) -> Optional[_builtins.float]:
+        """
+        This field is required unless a subscription is attached via <span pulumi-lang-nodejs="`subscriptionConfig`" pulumi-lang-dotnet="`SubscriptionConfig`" pulumi-lang-go="`subscriptionConfig`" pulumi-lang-python="`subscription_config`" pulumi-lang-yaml="`subscriptionConfig`" pulumi-lang-java="`subscriptionConfig`" pulumi-lang-hcl="`subscription_config`">`subscriptionConfig`</span>.
+        """
+        return pulumi.get(self, "quantity")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCommitCommitDuration(dict):
+    def __init__(__self__, *,
+                 value: _builtins.float,
+                 unit: Optional[_builtins.str] = None):
+        pulumi.set(__self__, "value", value)
+        if unit is not None:
+            pulumi.set(__self__, "unit", unit)
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "unit")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCommitDuration(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCommitInvoiceAmount(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "creditTypeId":
+            suggest = "credit_type_id"
+        elif key == "unitPrice":
+            suggest = "unit_price"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCommitInvoiceAmount. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCommitInvoiceAmount.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCommitInvoiceAmount.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 credit_type_id: _builtins.str,
+                 quantity: _builtins.float,
+                 unit_price: _builtins.float):
+        pulumi.set(__self__, "credit_type_id", credit_type_id)
+        pulumi.set(__self__, "quantity", quantity)
+        pulumi.set(__self__, "unit_price", unit_price)
+
+    @_builtins.property
+    @pulumi.getter(name="creditTypeId")
+    def credit_type_id(self) -> _builtins.str:
+        return pulumi.get(self, "credit_type_id")
+
+    @_builtins.property
+    @pulumi.getter
+    def quantity(self) -> _builtins.float:
+        return pulumi.get(self, "quantity")
+
+    @_builtins.property
+    @pulumi.getter(name="unitPrice")
+    def unit_price(self) -> _builtins.float:
+        return pulumi.get(self, "unit_price")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCommitProrationRounding(dict):
+    def __init__(__self__, *,
+                 access: Optional['outputs.MetronomePackagePackageRecurringCommitProrationRoundingAccess'] = None,
+                 invoice: Optional['outputs.MetronomePackagePackageRecurringCommitProrationRoundingInvoice'] = None):
+        if access is not None:
+            pulumi.set(__self__, "access", access)
+        if invoice is not None:
+            pulumi.set(__self__, "invoice", invoice)
+
+    @_builtins.property
+    @pulumi.getter
+    def access(self) -> Optional['outputs.MetronomePackagePackageRecurringCommitProrationRoundingAccess']:
+        return pulumi.get(self, "access")
+
+    @_builtins.property
+    @pulumi.getter
+    def invoice(self) -> Optional['outputs.MetronomePackagePackageRecurringCommitProrationRoundingInvoice']:
+        return pulumi.get(self, "invoice")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCommitProrationRoundingAccess(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "decimalPlaces":
+            suggest = "decimal_places"
+        elif key == "roundingMethod":
+            suggest = "rounding_method"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCommitProrationRoundingAccess. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCommitProrationRoundingAccess.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCommitProrationRoundingAccess.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 decimal_places: _builtins.float,
+                 rounding_method: _builtins.str):
+        """
+        :param _builtins.float decimal_places: Number of decimal places to round to. Applied directly to the stored monetary representation. Negative values round to powers of 10 (e.g., -2 rounds to nearest 100 in the stored unit. For USD, this means rounding to the nearest dollar).
+        """
+        pulumi.set(__self__, "decimal_places", decimal_places)
+        pulumi.set(__self__, "rounding_method", rounding_method)
+
+    @_builtins.property
+    @pulumi.getter(name="decimalPlaces")
+    def decimal_places(self) -> _builtins.float:
+        """
+        Number of decimal places to round to. Applied directly to the stored monetary representation. Negative values round to powers of 10 (e.g., -2 rounds to nearest 100 in the stored unit. For USD, this means rounding to the nearest dollar).
+        """
+        return pulumi.get(self, "decimal_places")
+
+    @_builtins.property
+    @pulumi.getter(name="roundingMethod")
+    def rounding_method(self) -> _builtins.str:
+        return pulumi.get(self, "rounding_method")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCommitProrationRoundingInvoice(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "decimalPlaces":
+            suggest = "decimal_places"
+        elif key == "roundingMethod":
+            suggest = "rounding_method"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCommitProrationRoundingInvoice. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCommitProrationRoundingInvoice.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCommitProrationRoundingInvoice.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 decimal_places: _builtins.float,
+                 rounding_method: _builtins.str):
+        """
+        :param _builtins.float decimal_places: Number of decimal places to round to. Applied directly to the stored monetary representation. Negative values round to powers of 10 (e.g., -2 rounds to nearest 100 in the stored unit. For USD, this means rounding to the nearest dollar).
+        """
+        pulumi.set(__self__, "decimal_places", decimal_places)
+        pulumi.set(__self__, "rounding_method", rounding_method)
+
+    @_builtins.property
+    @pulumi.getter(name="decimalPlaces")
+    def decimal_places(self) -> _builtins.float:
+        """
+        Number of decimal places to round to. Applied directly to the stored monetary representation. Negative values round to powers of 10 (e.g., -2 rounds to nearest 100 in the stored unit. For USD, this means rounding to the nearest dollar).
+        """
+        return pulumi.get(self, "decimal_places")
+
+    @_builtins.property
+    @pulumi.getter(name="roundingMethod")
+    def rounding_method(self) -> _builtins.str:
+        return pulumi.get(self, "rounding_method")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCommitSpecifier(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "presentationGroupValues":
+            suggest = "presentation_group_values"
+        elif key == "pricingGroupValues":
+            suggest = "pricing_group_values"
+        elif key == "productId":
+            suggest = "product_id"
+        elif key == "productTags":
+            suggest = "product_tags"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCommitSpecifier. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCommitSpecifier.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCommitSpecifier.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 excludes: Optional[Sequence['outputs.MetronomePackagePackageRecurringCommitSpecifierExclude']] = None,
+                 presentation_group_values: Optional[Mapping[str, _builtins.str]] = None,
+                 pricing_group_values: Optional[Mapping[str, _builtins.str]] = None,
+                 product_id: Optional[_builtins.str] = None,
+                 product_tags: Optional[Sequence[_builtins.str]] = None):
+        """
+        :param Sequence['MetronomePackagePackageRecurringCommitSpecifierExcludeArgs'] excludes: If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+        :param Mapping[str, _builtins.str] presentation_group_values: If provided, the specifier will apply to product usage with these set of presentation group values.
+        :param Mapping[str, _builtins.str] pricing_group_values: If provided, the specifier will apply to product usage with these set of pricing group values.
+        :param _builtins.str product_id: If provided, the specifier will only apply to the product with the specified ID.
+        :param Sequence[_builtins.str] product_tags: If provided, the specifier will only apply to products with all the specified tags.
+        """
+        if excludes is not None:
+            pulumi.set(__self__, "excludes", excludes)
+        if presentation_group_values is not None:
+            pulumi.set(__self__, "presentation_group_values", presentation_group_values)
+        if pricing_group_values is not None:
+            pulumi.set(__self__, "pricing_group_values", pricing_group_values)
+        if product_id is not None:
+            pulumi.set(__self__, "product_id", product_id)
+        if product_tags is not None:
+            pulumi.set(__self__, "product_tags", product_tags)
+
+    @_builtins.property
+    @pulumi.getter
+    def excludes(self) -> Optional[Sequence['outputs.MetronomePackagePackageRecurringCommitSpecifierExclude']]:
+        """
+        If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+        """
+        return pulumi.get(self, "excludes")
+
+    @_builtins.property
+    @pulumi.getter(name="presentationGroupValues")
+    def presentation_group_values(self) -> Optional[Mapping[str, _builtins.str]]:
+        """
+        If provided, the specifier will apply to product usage with these set of presentation group values.
+        """
+        return pulumi.get(self, "presentation_group_values")
+
+    @_builtins.property
+    @pulumi.getter(name="pricingGroupValues")
+    def pricing_group_values(self) -> Optional[Mapping[str, _builtins.str]]:
+        """
+        If provided, the specifier will apply to product usage with these set of pricing group values.
+        """
+        return pulumi.get(self, "pricing_group_values")
+
+    @_builtins.property
+    @pulumi.getter(name="productId")
+    def product_id(self) -> Optional[_builtins.str]:
+        """
+        If provided, the specifier will only apply to the product with the specified ID.
+        """
+        return pulumi.get(self, "product_id")
+
+    @_builtins.property
+    @pulumi.getter(name="productTags")
+    def product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        If provided, the specifier will only apply to products with all the specified tags.
+        """
+        return pulumi.get(self, "product_tags")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCommitSpecifierExclude(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "productTags":
+            suggest = "product_tags"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCommitSpecifierExclude. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCommitSpecifierExclude.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCommitSpecifierExclude.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 product_tags: Optional[Sequence[_builtins.str]] = None):
+        """
+        :param Sequence[_builtins.str] product_tags: If provided, the specifier will not apply to products with all the specified tags.
+        """
+        if product_tags is not None:
+            pulumi.set(__self__, "product_tags", product_tags)
+
+    @_builtins.property
+    @pulumi.getter(name="productTags")
+    def product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        If provided, the specifier will not apply to products with all the specified tags.
+        """
+        return pulumi.get(self, "product_tags")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCommitStartingAtOffset(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCommitSubscriptionConfig(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "applySeatIncreaseConfig":
+            suggest = "apply_seat_increase_config"
+        elif key == "subscriptionId":
+            suggest = "subscription_id"
+        elif key == "accessPolicy":
+            suggest = "access_policy"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCommitSubscriptionConfig. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCommitSubscriptionConfig.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCommitSubscriptionConfig.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 apply_seat_increase_config: 'outputs.MetronomePackagePackageRecurringCommitSubscriptionConfigApplySeatIncreaseConfig',
+                 subscription_id: _builtins.str,
+                 access_policy: Optional[_builtins.str] = None,
+                 allocation: Optional[_builtins.str] = None):
+        """
+        :param _builtins.str subscription_id: ID of the subscription to configure on the recurring commit/credit.
+        :param _builtins.str access_policy: Controls when a customer can access recurring commit or credit child balances when the attached subscription is payment-gated. `BILLING_PERIOD_PAID` releases each balance after payment for its billing period. `INITIAL_BILLING_PERIOD_PAID_ONLY` releases all balances after the first payment.
+        """
+        pulumi.set(__self__, "apply_seat_increase_config", apply_seat_increase_config)
+        pulumi.set(__self__, "subscription_id", subscription_id)
+        if access_policy is not None:
+            pulumi.set(__self__, "access_policy", access_policy)
+        if allocation is not None:
+            pulumi.set(__self__, "allocation", allocation)
+
+    @_builtins.property
+    @pulumi.getter(name="applySeatIncreaseConfig")
+    def apply_seat_increase_config(self) -> 'outputs.MetronomePackagePackageRecurringCommitSubscriptionConfigApplySeatIncreaseConfig':
+        return pulumi.get(self, "apply_seat_increase_config")
+
+    @_builtins.property
+    @pulumi.getter(name="subscriptionId")
+    def subscription_id(self) -> _builtins.str:
+        """
+        ID of the subscription to configure on the recurring commit/credit.
+        """
+        return pulumi.get(self, "subscription_id")
+
+    @_builtins.property
+    @pulumi.getter(name="accessPolicy")
+    def access_policy(self) -> Optional[_builtins.str]:
+        """
+        Controls when a customer can access recurring commit or credit child balances when the attached subscription is payment-gated. `BILLING_PERIOD_PAID` releases each balance after payment for its billing period. `INITIAL_BILLING_PERIOD_PAID_ONLY` releases all balances after the first payment.
+        """
+        return pulumi.get(self, "access_policy")
+
+    @_builtins.property
+    @pulumi.getter
+    def allocation(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "allocation")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCommitSubscriptionConfigApplySeatIncreaseConfig(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "isProrated":
+            suggest = "is_prorated"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCommitSubscriptionConfigApplySeatIncreaseConfig. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCommitSubscriptionConfigApplySeatIncreaseConfig.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCommitSubscriptionConfigApplySeatIncreaseConfig.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 is_prorated: _builtins.bool):
+        """
+        :param _builtins.bool is_prorated: Indicates whether a mid-period seat increase should be prorated.
+        """
+        pulumi.set(__self__, "is_prorated", is_prorated)
+
+    @_builtins.property
+    @pulumi.getter(name="isProrated")
+    def is_prorated(self) -> _builtins.bool:
+        """
+        Indicates whether a mid-period seat increase should be prorated.
+        """
+        return pulumi.get(self, "is_prorated")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCredit(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "accessAmount":
+            suggest = "access_amount"
+        elif key == "commitDuration":
+            suggest = "commit_duration"
+        elif key == "productId":
+            suggest = "product_id"
+        elif key == "startingAtOffset":
+            suggest = "starting_at_offset"
+        elif key == "applicableProductIds":
+            suggest = "applicable_product_ids"
+        elif key == "applicableProductTags":
+            suggest = "applicable_product_tags"
+        elif key == "prorationRounding":
+            suggest = "proration_rounding"
+        elif key == "rateType":
+            suggest = "rate_type"
+        elif key == "recurrenceFrequency":
+            suggest = "recurrence_frequency"
+        elif key == "rolloverFraction":
+            suggest = "rollover_fraction"
+        elif key == "subscriptionConfig":
+            suggest = "subscription_config"
+        elif key == "temporaryId":
+            suggest = "temporary_id"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCredit. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCredit.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCredit.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 access_amount: 'outputs.MetronomePackagePackageRecurringCreditAccessAmount',
+                 commit_duration: 'outputs.MetronomePackagePackageRecurringCreditCommitDuration',
+                 priority: _builtins.float,
+                 product_id: _builtins.str,
+                 starting_at_offset: 'outputs.MetronomePackagePackageRecurringCreditStartingAtOffset',
+                 applicable_product_ids: Optional[Sequence[_builtins.str]] = None,
+                 applicable_product_tags: Optional[Sequence[_builtins.str]] = None,
+                 description: Optional[_builtins.str] = None,
+                 duration: Optional['outputs.MetronomePackagePackageRecurringCreditDuration'] = None,
+                 name: Optional[_builtins.str] = None,
+                 proration: Optional[_builtins.str] = None,
+                 proration_rounding: Optional['outputs.MetronomePackagePackageRecurringCreditProrationRounding'] = None,
+                 rate_type: Optional[_builtins.str] = None,
+                 recurrence_frequency: Optional[_builtins.str] = None,
+                 rollover_fraction: Optional[_builtins.float] = None,
+                 specifiers: Optional[Sequence['outputs.MetronomePackagePackageRecurringCreditSpecifier']] = None,
+                 subscription_config: Optional['outputs.MetronomePackagePackageRecurringCreditSubscriptionConfig'] = None,
+                 temporary_id: Optional[_builtins.str] = None):
+        """
+        :param 'MetronomePackagePackageRecurringCreditAccessAmountArgs' access_amount: The amount of commit to grant.
+        :param 'MetronomePackagePackageRecurringCreditCommitDurationArgs' commit_duration: Defines the length of the access schedule for each created commit/credit. The value represents the number of units. Unit defaults to "PERIODS", where the length of a period is determined by the recurrence_frequency.
+        :param _builtins.float priority: Will be passed down to the individual commits
+        :param 'MetronomePackagePackageRecurringCreditStartingAtOffsetArgs' starting_at_offset: Offset relative to the contract start date that determines the start time for the first commit
+        :param Sequence[_builtins.str] applicable_product_ids: Will be passed down to the individual commits
+        :param Sequence[_builtins.str] applicable_product_tags: Will be passed down to the individual commits
+        :param _builtins.str description: Will be passed down to the individual commits
+        :param 'MetronomePackagePackageRecurringCreditDurationArgs' duration: Offset relative to the recurring credit start that determines when the contract will stop creating recurring commits. optional
+        :param _builtins.str name: displayed on invoices. will be passed through to the individual commits
+        :param _builtins.str proration: Determines whether the first and last commit will be prorated.  If not provided, the default is FIRST_AND_LAST (i.e. prorate both the first and last commits).
+        :param 'MetronomePackagePackageRecurringCreditProrationRoundingArgs' proration_rounding: Optional rounding configuration for prorated recurring credit amounts.
+        :param _builtins.str rate_type: Whether the created commits will use the commit rate or list rate
+        :param _builtins.str recurrence_frequency: The frequency at which the recurring commits will be created. If not provided: - The commits will be created on the usage invoice frequency. If provided: - The period defined in the duration will correspond to this frequency. - Commits will be created aligned with the recurring commit's<span pulumi-lang-nodejs=" startingAt " pulumi-lang-dotnet=" StartingAt " pulumi-lang-go=" startingAt " pulumi-lang-python=" starting_at " pulumi-lang-yaml=" startingAt " pulumi-lang-java=" startingAt " pulumi-lang-hcl=" starting_at "> startingAt </span>rather than the usage invoice dates. - Daily recurring commits have a limit of one per contract, and are unable to be created with seat-based subscriptions
+        :param _builtins.float rollover_fraction: Will be passed down to the individual commits. This controls how much of an individual unexpired commit will roll over upon contract transition. Must be between 0 and 1.
+        :param Sequence['MetronomePackagePackageRecurringCreditSpecifierArgs'] specifiers: List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+        :param 'MetronomePackagePackageRecurringCreditSubscriptionConfigArgs' subscription_config: Attach a subscription to the recurring commit/credit.
+        :param _builtins.str temporary_id: A temporary ID that can be used to reference the recurring commit for commit specific overrides.
+        """
+        pulumi.set(__self__, "access_amount", access_amount)
+        pulumi.set(__self__, "commit_duration", commit_duration)
+        pulumi.set(__self__, "priority", priority)
+        pulumi.set(__self__, "product_id", product_id)
+        pulumi.set(__self__, "starting_at_offset", starting_at_offset)
+        if applicable_product_ids is not None:
+            pulumi.set(__self__, "applicable_product_ids", applicable_product_ids)
+        if applicable_product_tags is not None:
+            pulumi.set(__self__, "applicable_product_tags", applicable_product_tags)
+        if description is not None:
+            pulumi.set(__self__, "description", description)
+        if duration is not None:
+            pulumi.set(__self__, "duration", duration)
+        if name is not None:
+            pulumi.set(__self__, "name", name)
+        if proration is not None:
+            pulumi.set(__self__, "proration", proration)
+        if proration_rounding is not None:
+            pulumi.set(__self__, "proration_rounding", proration_rounding)
+        if rate_type is not None:
+            pulumi.set(__self__, "rate_type", rate_type)
+        if recurrence_frequency is not None:
+            pulumi.set(__self__, "recurrence_frequency", recurrence_frequency)
+        if rollover_fraction is not None:
+            pulumi.set(__self__, "rollover_fraction", rollover_fraction)
+        if specifiers is not None:
+            pulumi.set(__self__, "specifiers", specifiers)
+        if subscription_config is not None:
+            pulumi.set(__self__, "subscription_config", subscription_config)
+        if temporary_id is not None:
+            pulumi.set(__self__, "temporary_id", temporary_id)
+
+    @_builtins.property
+    @pulumi.getter(name="accessAmount")
+    def access_amount(self) -> 'outputs.MetronomePackagePackageRecurringCreditAccessAmount':
+        """
+        The amount of commit to grant.
+        """
+        return pulumi.get(self, "access_amount")
+
+    @_builtins.property
+    @pulumi.getter(name="commitDuration")
+    def commit_duration(self) -> 'outputs.MetronomePackagePackageRecurringCreditCommitDuration':
+        """
+        Defines the length of the access schedule for each created commit/credit. The value represents the number of units. Unit defaults to "PERIODS", where the length of a period is determined by the recurrence_frequency.
+        """
+        return pulumi.get(self, "commit_duration")
+
+    @_builtins.property
+    @pulumi.getter
+    def priority(self) -> _builtins.float:
+        """
+        Will be passed down to the individual commits
+        """
+        return pulumi.get(self, "priority")
+
+    @_builtins.property
+    @pulumi.getter(name="productId")
+    def product_id(self) -> _builtins.str:
+        return pulumi.get(self, "product_id")
+
+    @_builtins.property
+    @pulumi.getter(name="startingAtOffset")
+    def starting_at_offset(self) -> 'outputs.MetronomePackagePackageRecurringCreditStartingAtOffset':
+        """
+        Offset relative to the contract start date that determines the start time for the first commit
+        """
+        return pulumi.get(self, "starting_at_offset")
+
+    @_builtins.property
+    @pulumi.getter(name="applicableProductIds")
+    def applicable_product_ids(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Will be passed down to the individual commits
+        """
+        return pulumi.get(self, "applicable_product_ids")
+
+    @_builtins.property
+    @pulumi.getter(name="applicableProductTags")
+    def applicable_product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Will be passed down to the individual commits
+        """
+        return pulumi.get(self, "applicable_product_tags")
+
+    @_builtins.property
+    @pulumi.getter
+    def description(self) -> Optional[_builtins.str]:
+        """
+        Will be passed down to the individual commits
+        """
+        return pulumi.get(self, "description")
+
+    @_builtins.property
+    @pulumi.getter
+    def duration(self) -> Optional['outputs.MetronomePackagePackageRecurringCreditDuration']:
+        """
+        Offset relative to the recurring credit start that determines when the contract will stop creating recurring commits. optional
+        """
+        return pulumi.get(self, "duration")
+
+    @_builtins.property
+    @pulumi.getter
+    def name(self) -> Optional[_builtins.str]:
+        """
+        displayed on invoices. will be passed through to the individual commits
+        """
+        return pulumi.get(self, "name")
+
+    @_builtins.property
+    @pulumi.getter
+    def proration(self) -> Optional[_builtins.str]:
+        """
+        Determines whether the first and last commit will be prorated.  If not provided, the default is FIRST_AND_LAST (i.e. prorate both the first and last commits).
+        """
+        return pulumi.get(self, "proration")
+
+    @_builtins.property
+    @pulumi.getter(name="prorationRounding")
+    def proration_rounding(self) -> Optional['outputs.MetronomePackagePackageRecurringCreditProrationRounding']:
+        """
+        Optional rounding configuration for prorated recurring credit amounts.
+        """
+        return pulumi.get(self, "proration_rounding")
+
+    @_builtins.property
+    @pulumi.getter(name="rateType")
+    def rate_type(self) -> Optional[_builtins.str]:
+        """
+        Whether the created commits will use the commit rate or list rate
+        """
+        return pulumi.get(self, "rate_type")
+
+    @_builtins.property
+    @pulumi.getter(name="recurrenceFrequency")
+    def recurrence_frequency(self) -> Optional[_builtins.str]:
+        """
+        The frequency at which the recurring commits will be created. If not provided: - The commits will be created on the usage invoice frequency. If provided: - The period defined in the duration will correspond to this frequency. - Commits will be created aligned with the recurring commit's<span pulumi-lang-nodejs=" startingAt " pulumi-lang-dotnet=" StartingAt " pulumi-lang-go=" startingAt " pulumi-lang-python=" starting_at " pulumi-lang-yaml=" startingAt " pulumi-lang-java=" startingAt " pulumi-lang-hcl=" starting_at "> startingAt </span>rather than the usage invoice dates. - Daily recurring commits have a limit of one per contract, and are unable to be created with seat-based subscriptions
+        """
+        return pulumi.get(self, "recurrence_frequency")
+
+    @_builtins.property
+    @pulumi.getter(name="rolloverFraction")
+    def rollover_fraction(self) -> Optional[_builtins.float]:
+        """
+        Will be passed down to the individual commits. This controls how much of an individual unexpired commit will roll over upon contract transition. Must be between 0 and 1.
+        """
+        return pulumi.get(self, "rollover_fraction")
+
+    @_builtins.property
+    @pulumi.getter
+    def specifiers(self) -> Optional[Sequence['outputs.MetronomePackagePackageRecurringCreditSpecifier']]:
+        """
+        List of filters that determine what kind of customer usage draws down a commit or credit. A customer's usage needs to meet the condition of at least one of the specifiers to contribute to a commit's or credit's drawdown. This field cannot be used together with <span pulumi-lang-nodejs="`applicableProductIds`" pulumi-lang-dotnet="`ApplicableProductIds`" pulumi-lang-go="`applicableProductIds`" pulumi-lang-python="`applicable_product_ids`" pulumi-lang-yaml="`applicableProductIds`" pulumi-lang-java="`applicableProductIds`" pulumi-lang-hcl="`applicable_product_ids`">`applicableProductIds`</span> or <span pulumi-lang-nodejs="`applicableProductTags`" pulumi-lang-dotnet="`ApplicableProductTags`" pulumi-lang-go="`applicableProductTags`" pulumi-lang-python="`applicable_product_tags`" pulumi-lang-yaml="`applicableProductTags`" pulumi-lang-java="`applicableProductTags`" pulumi-lang-hcl="`applicable_product_tags`">`applicableProductTags`</span>.
+        """
+        return pulumi.get(self, "specifiers")
+
+    @_builtins.property
+    @pulumi.getter(name="subscriptionConfig")
+    def subscription_config(self) -> Optional['outputs.MetronomePackagePackageRecurringCreditSubscriptionConfig']:
+        """
+        Attach a subscription to the recurring commit/credit.
+        """
+        return pulumi.get(self, "subscription_config")
+
+    @_builtins.property
+    @pulumi.getter(name="temporaryId")
+    def temporary_id(self) -> Optional[_builtins.str]:
+        """
+        A temporary ID that can be used to reference the recurring commit for commit specific overrides.
+        """
+        return pulumi.get(self, "temporary_id")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCreditAccessAmount(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "unitPrice":
+            suggest = "unit_price"
+        elif key == "accessType":
+            suggest = "access_type"
+        elif key == "creditTypeId":
+            suggest = "credit_type_id"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCreditAccessAmount. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCreditAccessAmount.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCreditAccessAmount.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 unit_price: _builtins.float,
+                 access_type: Optional[_builtins.str] = None,
+                 credit_type_id: Optional[_builtins.str] = None,
+                 quantity: Optional[_builtins.float] = None):
+        """
+        :param _builtins.str access_type: Indicates how the balance of child commits is drawn down. `SPEND` deducts the dollar cost of usage. `QUANTITY` deducts the number of units used.
+        :param _builtins.str credit_type_id: Defaults to USD (cents) if not passed
+        :param _builtins.float quantity: This field is required unless a subscription is attached via <span pulumi-lang-nodejs="`subscriptionConfig`" pulumi-lang-dotnet="`SubscriptionConfig`" pulumi-lang-go="`subscriptionConfig`" pulumi-lang-python="`subscription_config`" pulumi-lang-yaml="`subscriptionConfig`" pulumi-lang-java="`subscriptionConfig`" pulumi-lang-hcl="`subscription_config`">`subscriptionConfig`</span>.
+        """
+        pulumi.set(__self__, "unit_price", unit_price)
+        if access_type is not None:
+            pulumi.set(__self__, "access_type", access_type)
+        if credit_type_id is not None:
+            pulumi.set(__self__, "credit_type_id", credit_type_id)
+        if quantity is not None:
+            pulumi.set(__self__, "quantity", quantity)
+
+    @_builtins.property
+    @pulumi.getter(name="unitPrice")
+    def unit_price(self) -> _builtins.float:
+        return pulumi.get(self, "unit_price")
+
+    @_builtins.property
+    @pulumi.getter(name="accessType")
+    def access_type(self) -> Optional[_builtins.str]:
+        """
+        Indicates how the balance of child commits is drawn down. `SPEND` deducts the dollar cost of usage. `QUANTITY` deducts the number of units used.
+        """
+        return pulumi.get(self, "access_type")
+
+    @_builtins.property
+    @pulumi.getter(name="creditTypeId")
+    def credit_type_id(self) -> Optional[_builtins.str]:
+        """
+        Defaults to USD (cents) if not passed
+        """
+        return pulumi.get(self, "credit_type_id")
+
+    @_builtins.property
+    @pulumi.getter
+    def quantity(self) -> Optional[_builtins.float]:
+        """
+        This field is required unless a subscription is attached via <span pulumi-lang-nodejs="`subscriptionConfig`" pulumi-lang-dotnet="`SubscriptionConfig`" pulumi-lang-go="`subscriptionConfig`" pulumi-lang-python="`subscription_config`" pulumi-lang-yaml="`subscriptionConfig`" pulumi-lang-java="`subscriptionConfig`" pulumi-lang-hcl="`subscription_config`">`subscriptionConfig`</span>.
+        """
+        return pulumi.get(self, "quantity")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCreditCommitDuration(dict):
+    def __init__(__self__, *,
+                 value: _builtins.float,
+                 unit: Optional[_builtins.str] = None):
+        pulumi.set(__self__, "value", value)
+        if unit is not None:
+            pulumi.set(__self__, "unit", unit)
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "unit")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCreditDuration(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCreditProrationRounding(dict):
+    def __init__(__self__, *,
+                 access: Optional['outputs.MetronomePackagePackageRecurringCreditProrationRoundingAccess'] = None):
+        if access is not None:
+            pulumi.set(__self__, "access", access)
+
+    @_builtins.property
+    @pulumi.getter
+    def access(self) -> Optional['outputs.MetronomePackagePackageRecurringCreditProrationRoundingAccess']:
+        return pulumi.get(self, "access")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCreditProrationRoundingAccess(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "decimalPlaces":
+            suggest = "decimal_places"
+        elif key == "roundingMethod":
+            suggest = "rounding_method"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCreditProrationRoundingAccess. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCreditProrationRoundingAccess.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCreditProrationRoundingAccess.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 decimal_places: _builtins.float,
+                 rounding_method: _builtins.str):
+        """
+        :param _builtins.float decimal_places: Number of decimal places to round to. Applied directly to the stored monetary representation. Negative values round to powers of 10 (e.g., -2 rounds to nearest 100 in the stored unit. For USD, this means rounding to the nearest dollar).
+        """
+        pulumi.set(__self__, "decimal_places", decimal_places)
+        pulumi.set(__self__, "rounding_method", rounding_method)
+
+    @_builtins.property
+    @pulumi.getter(name="decimalPlaces")
+    def decimal_places(self) -> _builtins.float:
+        """
+        Number of decimal places to round to. Applied directly to the stored monetary representation. Negative values round to powers of 10 (e.g., -2 rounds to nearest 100 in the stored unit. For USD, this means rounding to the nearest dollar).
+        """
+        return pulumi.get(self, "decimal_places")
+
+    @_builtins.property
+    @pulumi.getter(name="roundingMethod")
+    def rounding_method(self) -> _builtins.str:
+        return pulumi.get(self, "rounding_method")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCreditSpecifier(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "presentationGroupValues":
+            suggest = "presentation_group_values"
+        elif key == "pricingGroupValues":
+            suggest = "pricing_group_values"
+        elif key == "productId":
+            suggest = "product_id"
+        elif key == "productTags":
+            suggest = "product_tags"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCreditSpecifier. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCreditSpecifier.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCreditSpecifier.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 excludes: Optional[Sequence['outputs.MetronomePackagePackageRecurringCreditSpecifierExclude']] = None,
+                 presentation_group_values: Optional[Mapping[str, _builtins.str]] = None,
+                 pricing_group_values: Optional[Mapping[str, _builtins.str]] = None,
+                 product_id: Optional[_builtins.str] = None,
+                 product_tags: Optional[Sequence[_builtins.str]] = None):
+        """
+        :param Sequence['MetronomePackagePackageRecurringCreditSpecifierExcludeArgs'] excludes: If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+        :param Mapping[str, _builtins.str] presentation_group_values: If provided, the specifier will apply to product usage with these set of presentation group values.
+        :param Mapping[str, _builtins.str] pricing_group_values: If provided, the specifier will apply to product usage with these set of pricing group values.
+        :param _builtins.str product_id: If provided, the specifier will only apply to the product with the specified ID.
+        :param Sequence[_builtins.str] product_tags: If provided, the specifier will only apply to products with all the specified tags.
+        """
+        if excludes is not None:
+            pulumi.set(__self__, "excludes", excludes)
+        if presentation_group_values is not None:
+            pulumi.set(__self__, "presentation_group_values", presentation_group_values)
+        if pricing_group_values is not None:
+            pulumi.set(__self__, "pricing_group_values", pricing_group_values)
+        if product_id is not None:
+            pulumi.set(__self__, "product_id", product_id)
+        if product_tags is not None:
+            pulumi.set(__self__, "product_tags", product_tags)
+
+    @_builtins.property
+    @pulumi.getter
+    def excludes(self) -> Optional[Sequence['outputs.MetronomePackagePackageRecurringCreditSpecifierExclude']]:
+        """
+        If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.
+        """
+        return pulumi.get(self, "excludes")
+
+    @_builtins.property
+    @pulumi.getter(name="presentationGroupValues")
+    def presentation_group_values(self) -> Optional[Mapping[str, _builtins.str]]:
+        """
+        If provided, the specifier will apply to product usage with these set of presentation group values.
+        """
+        return pulumi.get(self, "presentation_group_values")
+
+    @_builtins.property
+    @pulumi.getter(name="pricingGroupValues")
+    def pricing_group_values(self) -> Optional[Mapping[str, _builtins.str]]:
+        """
+        If provided, the specifier will apply to product usage with these set of pricing group values.
+        """
+        return pulumi.get(self, "pricing_group_values")
+
+    @_builtins.property
+    @pulumi.getter(name="productId")
+    def product_id(self) -> Optional[_builtins.str]:
+        """
+        If provided, the specifier will only apply to the product with the specified ID.
+        """
+        return pulumi.get(self, "product_id")
+
+    @_builtins.property
+    @pulumi.getter(name="productTags")
+    def product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        If provided, the specifier will only apply to products with all the specified tags.
+        """
+        return pulumi.get(self, "product_tags")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCreditSpecifierExclude(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "productTags":
+            suggest = "product_tags"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCreditSpecifierExclude. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCreditSpecifierExclude.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCreditSpecifierExclude.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 product_tags: Optional[Sequence[_builtins.str]] = None):
+        """
+        :param Sequence[_builtins.str] product_tags: If provided, the specifier will not apply to products with all the specified tags.
+        """
+        if product_tags is not None:
+            pulumi.set(__self__, "product_tags", product_tags)
+
+    @_builtins.property
+    @pulumi.getter(name="productTags")
+    def product_tags(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        If provided, the specifier will not apply to products with all the specified tags.
+        """
+        return pulumi.get(self, "product_tags")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCreditStartingAtOffset(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCreditSubscriptionConfig(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "applySeatIncreaseConfig":
+            suggest = "apply_seat_increase_config"
+        elif key == "subscriptionId":
+            suggest = "subscription_id"
+        elif key == "accessPolicy":
+            suggest = "access_policy"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCreditSubscriptionConfig. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCreditSubscriptionConfig.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCreditSubscriptionConfig.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 apply_seat_increase_config: 'outputs.MetronomePackagePackageRecurringCreditSubscriptionConfigApplySeatIncreaseConfig',
+                 subscription_id: _builtins.str,
+                 access_policy: Optional[_builtins.str] = None,
+                 allocation: Optional[_builtins.str] = None):
+        """
+        :param _builtins.str subscription_id: ID of the subscription to configure on the recurring commit/credit.
+        :param _builtins.str access_policy: Controls when a customer can access recurring commit or credit child balances when the attached subscription is payment-gated. `BILLING_PERIOD_PAID` releases each balance after payment for its billing period. `INITIAL_BILLING_PERIOD_PAID_ONLY` releases all balances after the first payment.
+        """
+        pulumi.set(__self__, "apply_seat_increase_config", apply_seat_increase_config)
+        pulumi.set(__self__, "subscription_id", subscription_id)
+        if access_policy is not None:
+            pulumi.set(__self__, "access_policy", access_policy)
+        if allocation is not None:
+            pulumi.set(__self__, "allocation", allocation)
+
+    @_builtins.property
+    @pulumi.getter(name="applySeatIncreaseConfig")
+    def apply_seat_increase_config(self) -> 'outputs.MetronomePackagePackageRecurringCreditSubscriptionConfigApplySeatIncreaseConfig':
+        return pulumi.get(self, "apply_seat_increase_config")
+
+    @_builtins.property
+    @pulumi.getter(name="subscriptionId")
+    def subscription_id(self) -> _builtins.str:
+        """
+        ID of the subscription to configure on the recurring commit/credit.
+        """
+        return pulumi.get(self, "subscription_id")
+
+    @_builtins.property
+    @pulumi.getter(name="accessPolicy")
+    def access_policy(self) -> Optional[_builtins.str]:
+        """
+        Controls when a customer can access recurring commit or credit child balances when the attached subscription is payment-gated. `BILLING_PERIOD_PAID` releases each balance after payment for its billing period. `INITIAL_BILLING_PERIOD_PAID_ONLY` releases all balances after the first payment.
+        """
+        return pulumi.get(self, "access_policy")
+
+    @_builtins.property
+    @pulumi.getter
+    def allocation(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "allocation")
+
+
+@pulumi.output_type
+class MetronomePackagePackageRecurringCreditSubscriptionConfigApplySeatIncreaseConfig(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "isProrated":
+            suggest = "is_prorated"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageRecurringCreditSubscriptionConfigApplySeatIncreaseConfig. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageRecurringCreditSubscriptionConfigApplySeatIncreaseConfig.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageRecurringCreditSubscriptionConfigApplySeatIncreaseConfig.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 is_prorated: _builtins.bool):
+        """
+        :param _builtins.bool is_prorated: Indicates whether a mid-period seat increase should be prorated.
+        """
+        pulumi.set(__self__, "is_prorated", is_prorated)
+
+    @_builtins.property
+    @pulumi.getter(name="isProrated")
+    def is_prorated(self) -> _builtins.bool:
+        """
+        Indicates whether a mid-period seat increase should be prorated.
+        """
+        return pulumi.get(self, "is_prorated")
+
+
+@pulumi.output_type
+class MetronomePackagePackageScheduledCharge(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "productId":
+            suggest = "product_id"
+        elif key == "customFields":
+            suggest = "custom_fields"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageScheduledCharge. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageScheduledCharge.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageScheduledCharge.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 product_id: _builtins.str,
+                 schedule: 'outputs.MetronomePackagePackageScheduledChargeSchedule',
+                 custom_fields: Optional[Mapping[str, _builtins.str]] = None,
+                 name: Optional[_builtins.str] = None):
+        """
+        :param _builtins.str name: displayed on invoices
+        """
+        pulumi.set(__self__, "product_id", product_id)
+        pulumi.set(__self__, "schedule", schedule)
+        if custom_fields is not None:
+            pulumi.set(__self__, "custom_fields", custom_fields)
+        if name is not None:
+            pulumi.set(__self__, "name", name)
+
+    @_builtins.property
+    @pulumi.getter(name="productId")
+    def product_id(self) -> _builtins.str:
+        return pulumi.get(self, "product_id")
+
+    @_builtins.property
+    @pulumi.getter
+    def schedule(self) -> 'outputs.MetronomePackagePackageScheduledChargeSchedule':
+        return pulumi.get(self, "schedule")
+
+    @_builtins.property
+    @pulumi.getter(name="customFields")
+    def custom_fields(self) -> Optional[Mapping[str, _builtins.str]]:
+        return pulumi.get(self, "custom_fields")
+
+    @_builtins.property
+    @pulumi.getter
+    def name(self) -> Optional[_builtins.str]:
+        """
+        displayed on invoices
+        """
+        return pulumi.get(self, "name")
+
+
+@pulumi.output_type
+class MetronomePackagePackageScheduledChargeSchedule(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "scheduleItems":
+            suggest = "schedule_items"
+        elif key == "creditTypeId":
+            suggest = "credit_type_id"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageScheduledChargeSchedule. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageScheduledChargeSchedule.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageScheduledChargeSchedule.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 schedule_items: Sequence['outputs.MetronomePackagePackageScheduledChargeScheduleScheduleItem'],
+                 credit_type_id: Optional[_builtins.str] = None):
+        """
+        :param Sequence['MetronomePackagePackageScheduledChargeScheduleScheduleItemArgs'] schedule_items: Either provide amount or provide both<span pulumi-lang-nodejs=" unitPrice " pulumi-lang-dotnet=" UnitPrice " pulumi-lang-go=" unitPrice " pulumi-lang-python=" unit_price " pulumi-lang-yaml=" unitPrice " pulumi-lang-java=" unitPrice " pulumi-lang-hcl=" unit_price "> unitPrice </span>and quantity.
+        :param _builtins.str credit_type_id: Defaults to USD (cents) if not passed.
+        """
+        pulumi.set(__self__, "schedule_items", schedule_items)
+        if credit_type_id is not None:
+            pulumi.set(__self__, "credit_type_id", credit_type_id)
+
+    @_builtins.property
+    @pulumi.getter(name="scheduleItems")
+    def schedule_items(self) -> Sequence['outputs.MetronomePackagePackageScheduledChargeScheduleScheduleItem']:
+        """
+        Either provide amount or provide both<span pulumi-lang-nodejs=" unitPrice " pulumi-lang-dotnet=" UnitPrice " pulumi-lang-go=" unitPrice " pulumi-lang-python=" unit_price " pulumi-lang-yaml=" unitPrice " pulumi-lang-java=" unitPrice " pulumi-lang-hcl=" unit_price "> unitPrice </span>and quantity.
+        """
+        return pulumi.get(self, "schedule_items")
+
+    @_builtins.property
+    @pulumi.getter(name="creditTypeId")
+    def credit_type_id(self) -> Optional[_builtins.str]:
+        """
+        Defaults to USD (cents) if not passed.
+        """
+        return pulumi.get(self, "credit_type_id")
+
+
+@pulumi.output_type
+class MetronomePackagePackageScheduledChargeScheduleScheduleItem(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "dateOffset":
+            suggest = "date_offset"
+        elif key == "unitPrice":
+            suggest = "unit_price"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageScheduledChargeScheduleScheduleItem. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageScheduledChargeScheduleScheduleItem.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageScheduledChargeScheduleScheduleItem.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 date_offset: 'outputs.MetronomePackagePackageScheduledChargeScheduleScheduleItemDateOffset',
+                 quantity: _builtins.float,
+                 unit_price: _builtins.float):
+        """
+        :param 'MetronomePackagePackageScheduledChargeScheduleScheduleItemDateOffsetArgs' date_offset: Date relative to the contract start date.
+        :param _builtins.float quantity: Quantity for the charge. Will be multiplied by<span pulumi-lang-nodejs=" unitPrice " pulumi-lang-dotnet=" UnitPrice " pulumi-lang-go=" unitPrice " pulumi-lang-python=" unit_price " pulumi-lang-yaml=" unitPrice " pulumi-lang-java=" unitPrice " pulumi-lang-hcl=" unit_price "> unitPrice </span>to determine the amount.
+        :param _builtins.float unit_price: Unit price for the charge. Will be multiplied by quantity to determine the amount.
+        """
+        pulumi.set(__self__, "date_offset", date_offset)
+        pulumi.set(__self__, "quantity", quantity)
+        pulumi.set(__self__, "unit_price", unit_price)
+
+    @_builtins.property
+    @pulumi.getter(name="dateOffset")
+    def date_offset(self) -> 'outputs.MetronomePackagePackageScheduledChargeScheduleScheduleItemDateOffset':
+        """
+        Date relative to the contract start date.
+        """
+        return pulumi.get(self, "date_offset")
+
+    @_builtins.property
+    @pulumi.getter
+    def quantity(self) -> _builtins.float:
+        """
+        Quantity for the charge. Will be multiplied by<span pulumi-lang-nodejs=" unitPrice " pulumi-lang-dotnet=" UnitPrice " pulumi-lang-go=" unitPrice " pulumi-lang-python=" unit_price " pulumi-lang-yaml=" unitPrice " pulumi-lang-java=" unitPrice " pulumi-lang-hcl=" unit_price "> unitPrice </span>to determine the amount.
+        """
+        return pulumi.get(self, "quantity")
+
+    @_builtins.property
+    @pulumi.getter(name="unitPrice")
+    def unit_price(self) -> _builtins.float:
+        """
+        Unit price for the charge. Will be multiplied by quantity to determine the amount.
+        """
+        return pulumi.get(self, "unit_price")
+
+
+@pulumi.output_type
+class MetronomePackagePackageScheduledChargeScheduleScheduleItemDateOffset(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSpendThresholdConfiguration(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "isEnabled":
+            suggest = "is_enabled"
+        elif key == "paymentGateConfig":
+            suggest = "payment_gate_config"
+        elif key == "thresholdAmount":
+            suggest = "threshold_amount"
+        elif key == "discountConfiguration":
+            suggest = "discount_configuration"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSpendThresholdConfiguration. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSpendThresholdConfiguration.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSpendThresholdConfiguration.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 commit: 'outputs.MetronomePackagePackageSpendThresholdConfigurationCommit',
+                 is_enabled: _builtins.bool,
+                 payment_gate_config: 'outputs.MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfig',
+                 threshold_amount: _builtins.float,
+                 discount_configuration: Optional['outputs.MetronomePackagePackageSpendThresholdConfigurationDiscountConfiguration'] = None):
+        """
+        :param _builtins.bool is_enabled: When set to false, the contract will not be evaluated against the threshold_amount. Toggling to true will result an immediate evaluation, regardless of prior state.
+        :param _builtins.float threshold_amount: Specify the threshold amount for the contract. Each time the contract's usage hits this amount, a threshold charge will be initiated.
+        """
+        pulumi.set(__self__, "commit", commit)
+        pulumi.set(__self__, "is_enabled", is_enabled)
+        pulumi.set(__self__, "payment_gate_config", payment_gate_config)
+        pulumi.set(__self__, "threshold_amount", threshold_amount)
+        if discount_configuration is not None:
+            pulumi.set(__self__, "discount_configuration", discount_configuration)
+
+    @_builtins.property
+    @pulumi.getter
+    def commit(self) -> 'outputs.MetronomePackagePackageSpendThresholdConfigurationCommit':
+        return pulumi.get(self, "commit")
+
+    @_builtins.property
+    @pulumi.getter(name="isEnabled")
+    def is_enabled(self) -> _builtins.bool:
+        """
+        When set to false, the contract will not be evaluated against the threshold_amount. Toggling to true will result an immediate evaluation, regardless of prior state.
+        """
+        return pulumi.get(self, "is_enabled")
+
+    @_builtins.property
+    @pulumi.getter(name="paymentGateConfig")
+    def payment_gate_config(self) -> 'outputs.MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfig':
+        return pulumi.get(self, "payment_gate_config")
+
+    @_builtins.property
+    @pulumi.getter(name="thresholdAmount")
+    def threshold_amount(self) -> _builtins.float:
+        """
+        Specify the threshold amount for the contract. Each time the contract's usage hits this amount, a threshold charge will be initiated.
+        """
+        return pulumi.get(self, "threshold_amount")
+
+    @_builtins.property
+    @pulumi.getter(name="discountConfiguration")
+    def discount_configuration(self) -> Optional['outputs.MetronomePackagePackageSpendThresholdConfigurationDiscountConfiguration']:
+        return pulumi.get(self, "discount_configuration")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSpendThresholdConfigurationCommit(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "productId":
+            suggest = "product_id"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSpendThresholdConfigurationCommit. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSpendThresholdConfigurationCommit.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSpendThresholdConfigurationCommit.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 product_id: _builtins.str,
+                 description: Optional[_builtins.str] = None,
+                 name: Optional[_builtins.str] = None,
+                 priority: Optional[_builtins.float] = None):
+        """
+        :param _builtins.str product_id: The commit product that will be used to generate the line item for commit payment.
+        :param _builtins.str name: Specify the name of the line item for the threshold charge. If left blank, it will default to the commit product name.
+        :param _builtins.float priority: The priority of the commit, used to determine drawdown order. Lower priority commits are consumed first. Defaults to 100 if not specified.
+        """
+        pulumi.set(__self__, "product_id", product_id)
+        if description is not None:
+            pulumi.set(__self__, "description", description)
+        if name is not None:
+            pulumi.set(__self__, "name", name)
+        if priority is not None:
+            pulumi.set(__self__, "priority", priority)
+
+    @_builtins.property
+    @pulumi.getter(name="productId")
+    def product_id(self) -> _builtins.str:
+        """
+        The commit product that will be used to generate the line item for commit payment.
+        """
+        return pulumi.get(self, "product_id")
+
+    @_builtins.property
+    @pulumi.getter
+    def description(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "description")
+
+    @_builtins.property
+    @pulumi.getter
+    def name(self) -> Optional[_builtins.str]:
+        """
+        Specify the name of the line item for the threshold charge. If left blank, it will default to the commit product name.
+        """
+        return pulumi.get(self, "name")
+
+    @_builtins.property
+    @pulumi.getter
+    def priority(self) -> Optional[_builtins.float]:
+        """
+        The priority of the commit, used to determine drawdown order. Lower priority commits are consumed first. Defaults to 100 if not specified.
+        """
+        return pulumi.get(self, "priority")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSpendThresholdConfigurationDiscountConfiguration(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "paymentFraction":
+            suggest = "payment_fraction"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSpendThresholdConfigurationDiscountConfiguration. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSpendThresholdConfigurationDiscountConfiguration.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSpendThresholdConfigurationDiscountConfiguration.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 payment_fraction: _builtins.float,
+                 cap: Optional['outputs.MetronomePackagePackageSpendThresholdConfigurationDiscountConfigurationCap'] = None):
+        """
+        :param _builtins.float payment_fraction: The fraction of the original amount that the customer pays after applying the discount. For example, 0.85 means the customer pays 85% of the original amount (a 15% discount).
+        :param 'MetronomePackagePackageSpendThresholdConfigurationDiscountConfigurationCapArgs' cap: If provided, the discount stops applying once the spend tracker has accumulated this much spend in the billing period.
+        """
+        pulumi.set(__self__, "payment_fraction", payment_fraction)
+        if cap is not None:
+            pulumi.set(__self__, "cap", cap)
+
+    @_builtins.property
+    @pulumi.getter(name="paymentFraction")
+    def payment_fraction(self) -> _builtins.float:
+        """
+        The fraction of the original amount that the customer pays after applying the discount. For example, 0.85 means the customer pays 85% of the original amount (a 15% discount).
+        """
+        return pulumi.get(self, "payment_fraction")
+
+    @_builtins.property
+    @pulumi.getter
+    def cap(self) -> Optional['outputs.MetronomePackagePackageSpendThresholdConfigurationDiscountConfigurationCap']:
+        """
+        If provided, the discount stops applying once the spend tracker has accumulated this much spend in the billing period.
+        """
+        return pulumi.get(self, "cap")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSpendThresholdConfigurationDiscountConfigurationCap(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "spendTrackerAlias":
+            suggest = "spend_tracker_alias"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSpendThresholdConfigurationDiscountConfigurationCap. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSpendThresholdConfigurationDiscountConfigurationCap.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSpendThresholdConfigurationDiscountConfigurationCap.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 amount: _builtins.float,
+                 spend_tracker_alias: _builtins.str):
+        """
+        :param _builtins.float amount: Accumulated spend ceiling above which the discount stops applying.
+        :param _builtins.str spend_tracker_alias: Alias of the spend tracker this cap is measured against.
+        """
+        pulumi.set(__self__, "amount", amount)
+        pulumi.set(__self__, "spend_tracker_alias", spend_tracker_alias)
+
+    @_builtins.property
+    @pulumi.getter
+    def amount(self) -> _builtins.float:
+        """
+        Accumulated spend ceiling above which the discount stops applying.
+        """
+        return pulumi.get(self, "amount")
+
+    @_builtins.property
+    @pulumi.getter(name="spendTrackerAlias")
+    def spend_tracker_alias(self) -> _builtins.str:
+        """
+        Alias of the spend tracker this cap is measured against.
+        """
+        return pulumi.get(self, "spend_tracker_alias")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfig(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "paymentGateType":
+            suggest = "payment_gate_type"
+        elif key == "precalculatedTaxConfig":
+            suggest = "precalculated_tax_config"
+        elif key == "stripeConfig":
+            suggest = "stripe_config"
+        elif key == "taxType":
+            suggest = "tax_type"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfig. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfig.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfig.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 payment_gate_type: _builtins.str,
+                 precalculated_tax_config: Optional['outputs.MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig'] = None,
+                 stripe_config: Optional['outputs.MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigStripeConfig'] = None,
+                 tax_type: Optional[_builtins.str] = None):
+        """
+        :param _builtins.str payment_gate_type: Gate access to the commit balance based on successful collection of payment. Select STRIPE for Metronome to facilitate payment via Stripe. Select EXTERNAL to facilitate payment using your own payment integration. Select NONE if you do not wish to payment gate the commit balance.
+        :param 'MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfigArgs' precalculated_tax_config: Only applicable if using PRECALCULATED as your tax type.
+        :param 'MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigStripeConfigArgs' stripe_config: Only applicable if using STRIPE as your payment gate type.
+        :param _builtins.str tax_type: Stripe tax is only supported for Stripe payment gateway. Select NONE if you do not wish Metronome to calculate tax on your behalf. Leaving this field blank will default to NONE.
+        """
+        pulumi.set(__self__, "payment_gate_type", payment_gate_type)
+        if precalculated_tax_config is not None:
+            pulumi.set(__self__, "precalculated_tax_config", precalculated_tax_config)
+        if stripe_config is not None:
+            pulumi.set(__self__, "stripe_config", stripe_config)
+        if tax_type is not None:
+            pulumi.set(__self__, "tax_type", tax_type)
+
+    @_builtins.property
+    @pulumi.getter(name="paymentGateType")
+    def payment_gate_type(self) -> _builtins.str:
+        """
+        Gate access to the commit balance based on successful collection of payment. Select STRIPE for Metronome to facilitate payment via Stripe. Select EXTERNAL to facilitate payment using your own payment integration. Select NONE if you do not wish to payment gate the commit balance.
+        """
+        return pulumi.get(self, "payment_gate_type")
+
+    @_builtins.property
+    @pulumi.getter(name="precalculatedTaxConfig")
+    def precalculated_tax_config(self) -> Optional['outputs.MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig']:
+        """
+        Only applicable if using PRECALCULATED as your tax type.
+        """
+        return pulumi.get(self, "precalculated_tax_config")
+
+    @_builtins.property
+    @pulumi.getter(name="stripeConfig")
+    def stripe_config(self) -> Optional['outputs.MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigStripeConfig']:
+        """
+        Only applicable if using STRIPE as your payment gate type.
+        """
+        return pulumi.get(self, "stripe_config")
+
+    @_builtins.property
+    @pulumi.getter(name="taxType")
+    def tax_type(self) -> Optional[_builtins.str]:
+        """
+        Stripe tax is only supported for Stripe payment gateway. Select NONE if you do not wish Metronome to calculate tax on your behalf. Leaving this field blank will default to NONE.
+        """
+        return pulumi.get(self, "tax_type")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "taxAmount":
+            suggest = "tax_amount"
+        elif key == "taxName":
+            suggest = "tax_name"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigPrecalculatedTaxConfig.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 tax_amount: _builtins.float,
+                 tax_name: Optional[_builtins.str] = None):
+        """
+        :param _builtins.float tax_amount: Amount of tax to be applied. This should be in the same currency and denomination  as the commit's invoice schedule
+        :param _builtins.str tax_name: Name of the tax to be applied. This may be used in an invoice line item description.
+        """
+        pulumi.set(__self__, "tax_amount", tax_amount)
+        if tax_name is not None:
+            pulumi.set(__self__, "tax_name", tax_name)
+
+    @_builtins.property
+    @pulumi.getter(name="taxAmount")
+    def tax_amount(self) -> _builtins.float:
+        """
+        Amount of tax to be applied. This should be in the same currency and denomination  as the commit's invoice schedule
+        """
+        return pulumi.get(self, "tax_amount")
+
+    @_builtins.property
+    @pulumi.getter(name="taxName")
+    def tax_name(self) -> Optional[_builtins.str]:
+        """
+        Name of the tax to be applied. This may be used in an invoice line item description.
+        """
+        return pulumi.get(self, "tax_name")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigStripeConfig(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "paymentType":
+            suggest = "payment_type"
+        elif key == "invoiceMetadata":
+            suggest = "invoice_metadata"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigStripeConfig. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigStripeConfig.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSpendThresholdConfigurationPaymentGateConfigStripeConfig.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 payment_type: _builtins.str,
+                 invoice_metadata: Optional[Mapping[str, _builtins.str]] = None):
+        """
+        :param _builtins.str payment_type: If left blank, will default to INVOICE
+        :param Mapping[str, _builtins.str] invoice_metadata: Metadata to be added to the Stripe invoice. Only applicable if using INVOICE as your payment type.
+        """
+        pulumi.set(__self__, "payment_type", payment_type)
+        if invoice_metadata is not None:
+            pulumi.set(__self__, "invoice_metadata", invoice_metadata)
+
+    @_builtins.property
+    @pulumi.getter(name="paymentType")
+    def payment_type(self) -> _builtins.str:
+        """
+        If left blank, will default to INVOICE
+        """
+        return pulumi.get(self, "payment_type")
+
+    @_builtins.property
+    @pulumi.getter(name="invoiceMetadata")
+    def invoice_metadata(self) -> Optional[Mapping[str, _builtins.str]]:
+        """
+        Metadata to be added to the Stripe invoice. Only applicable if using INVOICE as your payment type.
+        """
+        return pulumi.get(self, "invoice_metadata")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSpendTracker(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "applicableSpendSpecifiers":
+            suggest = "applicable_spend_specifiers"
+        elif key == "creditTypeId":
+            suggest = "credit_type_id"
+        elif key == "resetFrequency":
+            suggest = "reset_frequency"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSpendTracker. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSpendTracker.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSpendTracker.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 alias: _builtins.str,
+                 applicable_spend_specifiers: Sequence['outputs.MetronomePackagePackageSpendTrackerApplicableSpendSpecifier'],
+                 credit_type_id: _builtins.str,
+                 reset_frequency: _builtins.str):
+        """
+        :param _builtins.str alias: Human-readable identifier, unique per contract.
+        """
+        pulumi.set(__self__, "alias", alias)
+        pulumi.set(__self__, "applicable_spend_specifiers", applicable_spend_specifiers)
+        pulumi.set(__self__, "credit_type_id", credit_type_id)
+        pulumi.set(__self__, "reset_frequency", reset_frequency)
+
+    @_builtins.property
+    @pulumi.getter
+    def alias(self) -> _builtins.str:
+        """
+        Human-readable identifier, unique per contract.
+        """
+        return pulumi.get(self, "alias")
+
+    @_builtins.property
+    @pulumi.getter(name="applicableSpendSpecifiers")
+    def applicable_spend_specifiers(self) -> Sequence['outputs.MetronomePackagePackageSpendTrackerApplicableSpendSpecifier']:
+        return pulumi.get(self, "applicable_spend_specifiers")
+
+    @_builtins.property
+    @pulumi.getter(name="creditTypeId")
+    def credit_type_id(self) -> _builtins.str:
+        return pulumi.get(self, "credit_type_id")
+
+    @_builtins.property
+    @pulumi.getter(name="resetFrequency")
+    def reset_frequency(self) -> _builtins.str:
+        return pulumi.get(self, "reset_frequency")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSpendTrackerApplicableSpendSpecifier(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "spendType":
+            suggest = "spend_type"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSpendTrackerApplicableSpendSpecifier. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSpendTrackerApplicableSpendSpecifier.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSpendTrackerApplicableSpendSpecifier.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 sources: Sequence[_builtins.str],
+                 spend_type: _builtins.str,
+                 discounted: Optional[_builtins.str] = None):
+        """
+        :param _builtins.str discounted: Filter by whether the spend was discounted. Defaults to ANY if omitted.
+        """
+        pulumi.set(__self__, "sources", sources)
+        pulumi.set(__self__, "spend_type", spend_type)
+        if discounted is not None:
+            pulumi.set(__self__, "discounted", discounted)
+
+    @_builtins.property
+    @pulumi.getter
+    def sources(self) -> Sequence[_builtins.str]:
+        return pulumi.get(self, "sources")
+
+    @_builtins.property
+    @pulumi.getter(name="spendType")
+    def spend_type(self) -> _builtins.str:
+        return pulumi.get(self, "spend_type")
+
+    @_builtins.property
+    @pulumi.getter
+    def discounted(self) -> Optional[_builtins.str]:
+        """
+        Filter by whether the spend was discounted. Defaults to ANY if omitted.
+        """
+        return pulumi.get(self, "discounted")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSubscription(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "collectionSchedule":
+            suggest = "collection_schedule"
+        elif key == "subscriptionRate":
+            suggest = "subscription_rate"
+        elif key == "billingCycleConfig":
+            suggest = "billing_cycle_config"
+        elif key == "customFields":
+            suggest = "custom_fields"
+        elif key == "initialQuantity":
+            suggest = "initial_quantity"
+        elif key == "paymentGateConfig":
+            suggest = "payment_gate_config"
+        elif key == "quantityManagementMode":
+            suggest = "quantity_management_mode"
+        elif key == "seatConfig":
+            suggest = "seat_config"
+        elif key == "startingAtOffset":
+            suggest = "starting_at_offset"
+        elif key == "subscriptionAlias":
+            suggest = "subscription_alias"
+        elif key == "temporaryId":
+            suggest = "temporary_id"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSubscription. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSubscription.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSubscription.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 collection_schedule: _builtins.str,
+                 proration: 'outputs.MetronomePackagePackageSubscriptionProration',
+                 subscription_rate: 'outputs.MetronomePackagePackageSubscriptionSubscriptionRate',
+                 billing_cycle_config: Optional['outputs.MetronomePackagePackageSubscriptionBillingCycleConfig'] = None,
+                 custom_fields: Optional[Mapping[str, _builtins.str]] = None,
+                 description: Optional[_builtins.str] = None,
+                 duration: Optional['outputs.MetronomePackagePackageSubscriptionDuration'] = None,
+                 initial_quantity: Optional[_builtins.float] = None,
+                 name: Optional[_builtins.str] = None,
+                 payment_gate_config: Optional['outputs.MetronomePackagePackageSubscriptionPaymentGateConfig'] = None,
+                 quantity_management_mode: Optional[_builtins.str] = None,
+                 seat_config: Optional['outputs.MetronomePackagePackageSubscriptionSeatConfig'] = None,
+                 starting_at_offset: Optional['outputs.MetronomePackagePackageSubscriptionStartingAtOffset'] = None,
+                 subscription_alias: Optional[_builtins.str] = None,
+                 temporary_id: Optional[_builtins.str] = None):
+        """
+        :param 'MetronomePackagePackageSubscriptionDurationArgs' duration: Lifetime of the subscription from its start. If not provided, subscription inherits contract end date.
+        :param _builtins.float initial_quantity: The initial quantity for the subscription. It must be non-negative value. Required if<span pulumi-lang-nodejs=" quantityManagementMode " pulumi-lang-dotnet=" QuantityManagementMode " pulumi-lang-go=" quantityManagementMode " pulumi-lang-python=" quantity_management_mode " pulumi-lang-yaml=" quantityManagementMode " pulumi-lang-java=" quantityManagementMode " pulumi-lang-hcl=" quantity_management_mode "> quantityManagementMode </span>is QUANTITY_ONLY.
+        :param _builtins.str quantity_management_mode: Determines how the subscription's quantity is controlled. Defaults to QUANTITY_ONLY. **QUANTITY_ONLY**: The subscription quantity is specified directly on the subscription. <span pulumi-lang-nodejs="`initialQuantity`" pulumi-lang-dotnet="`InitialQuantity`" pulumi-lang-go="`initialQuantity`" pulumi-lang-python="`initial_quantity`" pulumi-lang-yaml="`initialQuantity`" pulumi-lang-java="`initialQuantity`" pulumi-lang-hcl="`initial_quantity`">`initialQuantity`</span> must be provided with this option. Compatible with recurring commits/credits that use POOLED allocation. **SEAT_BASED**: Use when you want to pass specific seat identifiers (e.g. add user_123) to increment and decrement a subscription quantity, rather than directly providing the quantity. You must use a **SEAT_BASED** subscription to use a linked recurring credit with an allocation per seat. <span pulumi-lang-nodejs="`seatConfig`" pulumi-lang-dotnet="`SeatConfig`" pulumi-lang-go="`seatConfig`" pulumi-lang-python="`seat_config`" pulumi-lang-yaml="`seatConfig`" pulumi-lang-java="`seatConfig`" pulumi-lang-hcl="`seat_config`">`seatConfig`</span> must be provided with this option.
+        :param 'MetronomePackagePackageSubscriptionStartingAtOffsetArgs' starting_at_offset: Relative date from contract start date corresponding to the inclusive start time for the subscription. If not provided, defaults to contract start date
+        :param _builtins.str subscription_alias: Optional human-readable, per-package-unique alias for this subscription template. Lets a contract customization reference the subscription by alias instead of its template id.
+        :param _builtins.str temporary_id: A temporary ID used to reference the subscription in recurring commit/credit subscription configs created within the same payload.
+        """
+        pulumi.set(__self__, "collection_schedule", collection_schedule)
+        pulumi.set(__self__, "proration", proration)
+        pulumi.set(__self__, "subscription_rate", subscription_rate)
+        if billing_cycle_config is not None:
+            pulumi.set(__self__, "billing_cycle_config", billing_cycle_config)
+        if custom_fields is not None:
+            pulumi.set(__self__, "custom_fields", custom_fields)
+        if description is not None:
+            pulumi.set(__self__, "description", description)
+        if duration is not None:
+            pulumi.set(__self__, "duration", duration)
+        if initial_quantity is not None:
+            pulumi.set(__self__, "initial_quantity", initial_quantity)
+        if name is not None:
+            pulumi.set(__self__, "name", name)
+        if payment_gate_config is not None:
+            pulumi.set(__self__, "payment_gate_config", payment_gate_config)
+        if quantity_management_mode is not None:
+            pulumi.set(__self__, "quantity_management_mode", quantity_management_mode)
+        if seat_config is not None:
+            pulumi.set(__self__, "seat_config", seat_config)
+        if starting_at_offset is not None:
+            pulumi.set(__self__, "starting_at_offset", starting_at_offset)
+        if subscription_alias is not None:
+            pulumi.set(__self__, "subscription_alias", subscription_alias)
+        if temporary_id is not None:
+            pulumi.set(__self__, "temporary_id", temporary_id)
+
+    @_builtins.property
+    @pulumi.getter(name="collectionSchedule")
+    def collection_schedule(self) -> _builtins.str:
+        return pulumi.get(self, "collection_schedule")
+
+    @_builtins.property
+    @pulumi.getter
+    def proration(self) -> 'outputs.MetronomePackagePackageSubscriptionProration':
+        return pulumi.get(self, "proration")
+
+    @_builtins.property
+    @pulumi.getter(name="subscriptionRate")
+    def subscription_rate(self) -> 'outputs.MetronomePackagePackageSubscriptionSubscriptionRate':
+        return pulumi.get(self, "subscription_rate")
+
+    @_builtins.property
+    @pulumi.getter(name="billingCycleConfig")
+    def billing_cycle_config(self) -> Optional['outputs.MetronomePackagePackageSubscriptionBillingCycleConfig']:
+        return pulumi.get(self, "billing_cycle_config")
+
+    @_builtins.property
+    @pulumi.getter(name="customFields")
+    def custom_fields(self) -> Optional[Mapping[str, _builtins.str]]:
+        return pulumi.get(self, "custom_fields")
+
+    @_builtins.property
+    @pulumi.getter
+    def description(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "description")
+
+    @_builtins.property
+    @pulumi.getter
+    def duration(self) -> Optional['outputs.MetronomePackagePackageSubscriptionDuration']:
+        """
+        Lifetime of the subscription from its start. If not provided, subscription inherits contract end date.
+        """
+        return pulumi.get(self, "duration")
+
+    @_builtins.property
+    @pulumi.getter(name="initialQuantity")
+    def initial_quantity(self) -> Optional[_builtins.float]:
+        """
+        The initial quantity for the subscription. It must be non-negative value. Required if<span pulumi-lang-nodejs=" quantityManagementMode " pulumi-lang-dotnet=" QuantityManagementMode " pulumi-lang-go=" quantityManagementMode " pulumi-lang-python=" quantity_management_mode " pulumi-lang-yaml=" quantityManagementMode " pulumi-lang-java=" quantityManagementMode " pulumi-lang-hcl=" quantity_management_mode "> quantityManagementMode </span>is QUANTITY_ONLY.
+        """
+        return pulumi.get(self, "initial_quantity")
+
+    @_builtins.property
+    @pulumi.getter
+    def name(self) -> Optional[_builtins.str]:
+        return pulumi.get(self, "name")
+
+    @_builtins.property
+    @pulumi.getter(name="paymentGateConfig")
+    def payment_gate_config(self) -> Optional['outputs.MetronomePackagePackageSubscriptionPaymentGateConfig']:
+        return pulumi.get(self, "payment_gate_config")
+
+    @_builtins.property
+    @pulumi.getter(name="quantityManagementMode")
+    def quantity_management_mode(self) -> Optional[_builtins.str]:
+        """
+        Determines how the subscription's quantity is controlled. Defaults to QUANTITY_ONLY. **QUANTITY_ONLY**: The subscription quantity is specified directly on the subscription. <span pulumi-lang-nodejs="`initialQuantity`" pulumi-lang-dotnet="`InitialQuantity`" pulumi-lang-go="`initialQuantity`" pulumi-lang-python="`initial_quantity`" pulumi-lang-yaml="`initialQuantity`" pulumi-lang-java="`initialQuantity`" pulumi-lang-hcl="`initial_quantity`">`initialQuantity`</span> must be provided with this option. Compatible with recurring commits/credits that use POOLED allocation. **SEAT_BASED**: Use when you want to pass specific seat identifiers (e.g. add user_123) to increment and decrement a subscription quantity, rather than directly providing the quantity. You must use a **SEAT_BASED** subscription to use a linked recurring credit with an allocation per seat. <span pulumi-lang-nodejs="`seatConfig`" pulumi-lang-dotnet="`SeatConfig`" pulumi-lang-go="`seatConfig`" pulumi-lang-python="`seat_config`" pulumi-lang-yaml="`seatConfig`" pulumi-lang-java="`seatConfig`" pulumi-lang-hcl="`seat_config`">`seatConfig`</span> must be provided with this option.
+        """
+        return pulumi.get(self, "quantity_management_mode")
+
+    @_builtins.property
+    @pulumi.getter(name="seatConfig")
+    def seat_config(self) -> Optional['outputs.MetronomePackagePackageSubscriptionSeatConfig']:
+        return pulumi.get(self, "seat_config")
+
+    @_builtins.property
+    @pulumi.getter(name="startingAtOffset")
+    def starting_at_offset(self) -> Optional['outputs.MetronomePackagePackageSubscriptionStartingAtOffset']:
+        """
+        Relative date from contract start date corresponding to the inclusive start time for the subscription. If not provided, defaults to contract start date
+        """
+        return pulumi.get(self, "starting_at_offset")
+
+    @_builtins.property
+    @pulumi.getter(name="subscriptionAlias")
+    def subscription_alias(self) -> Optional[_builtins.str]:
+        """
+        Optional human-readable, per-package-unique alias for this subscription template. Lets a contract customization reference the subscription by alias instead of its template id.
+        """
+        return pulumi.get(self, "subscription_alias")
+
+    @_builtins.property
+    @pulumi.getter(name="temporaryId")
+    def temporary_id(self) -> Optional[_builtins.str]:
+        """
+        A temporary ID used to reference the subscription in recurring commit/credit subscription configs created within the same payload.
+        """
+        return pulumi.get(self, "temporary_id")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSubscriptionBillingCycleConfig(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "invoicePlacement":
+            suggest = "invoice_placement"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSubscriptionBillingCycleConfig. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSubscriptionBillingCycleConfig.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSubscriptionBillingCycleConfig.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 invoice_placement: Optional[_builtins.str] = None):
+        """
+        :param _builtins.str invoice_placement: Controls whether subscriptions consolidate onto usage invoices. Defaults to ON_USAGE_INVOICE if omitted.
+        """
+        if invoice_placement is not None:
+            pulumi.set(__self__, "invoice_placement", invoice_placement)
+
+    @_builtins.property
+    @pulumi.getter(name="invoicePlacement")
+    def invoice_placement(self) -> Optional[_builtins.str]:
+        """
+        Controls whether subscriptions consolidate onto usage invoices. Defaults to ON_USAGE_INVOICE if omitted.
+        """
+        return pulumi.get(self, "invoice_placement")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSubscriptionDuration(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSubscriptionPaymentGateConfig(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "paymentGateType":
+            suggest = "payment_gate_type"
+        elif key == "taxType":
+            suggest = "tax_type"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSubscriptionPaymentGateConfig. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSubscriptionPaymentGateConfig.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSubscriptionPaymentGateConfig.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 payment_gate_type: _builtins.str,
+                 tax_type: Optional[_builtins.str] = None):
+        """
+        :param _builtins.str payment_gate_type: Gate access to the subscription based on successful collection of payment. Select STRIPE for Metronome to facilitate payment via Stripe.
+        :param _builtins.str tax_type: Stripe tax is only supported for Stripe payment gateway. Select NONE if you do not wish Metronome to calculate tax on your behalf. Leaving this field blank will default to NONE.
+        """
+        pulumi.set(__self__, "payment_gate_type", payment_gate_type)
+        if tax_type is not None:
+            pulumi.set(__self__, "tax_type", tax_type)
+
+    @_builtins.property
+    @pulumi.getter(name="paymentGateType")
+    def payment_gate_type(self) -> _builtins.str:
+        """
+        Gate access to the subscription based on successful collection of payment. Select STRIPE for Metronome to facilitate payment via Stripe.
+        """
+        return pulumi.get(self, "payment_gate_type")
+
+    @_builtins.property
+    @pulumi.getter(name="taxType")
+    def tax_type(self) -> Optional[_builtins.str]:
+        """
+        Stripe tax is only supported for Stripe payment gateway. Select NONE if you do not wish Metronome to calculate tax on your behalf. Leaving this field blank will default to NONE.
+        """
+        return pulumi.get(self, "tax_type")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSubscriptionProration(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "invoiceBehavior":
+            suggest = "invoice_behavior"
+        elif key == "isProrated":
+            suggest = "is_prorated"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSubscriptionProration. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSubscriptionProration.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSubscriptionProration.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 invoice_behavior: Optional[_builtins.str] = None,
+                 is_prorated: Optional[_builtins.bool] = None,
+                 rounding: Optional['outputs.MetronomePackagePackageSubscriptionProrationRounding'] = None):
+        """
+        :param _builtins.str invoice_behavior: Indicates how mid-period quantity adjustments are invoiced.
+               **BILL_IMMEDIATELY**: Only available when collection schedule is `ADVANCE`. The quantity increase will be billed immediately on the scheduled date.
+               **BILL_ON_NEXT_COLLECTION_DATE**: The quantity increase will be billed for in-arrears at the end of the period.
+        :param _builtins.bool is_prorated: Indicates if the partial period will be prorated or charged a full amount.
+        """
+        if invoice_behavior is not None:
+            pulumi.set(__self__, "invoice_behavior", invoice_behavior)
+        if is_prorated is not None:
+            pulumi.set(__self__, "is_prorated", is_prorated)
+        if rounding is not None:
+            pulumi.set(__self__, "rounding", rounding)
+
+    @_builtins.property
+    @pulumi.getter(name="invoiceBehavior")
+    def invoice_behavior(self) -> Optional[_builtins.str]:
+        """
+        Indicates how mid-period quantity adjustments are invoiced.
+        **BILL_IMMEDIATELY**: Only available when collection schedule is `ADVANCE`. The quantity increase will be billed immediately on the scheduled date.
+        **BILL_ON_NEXT_COLLECTION_DATE**: The quantity increase will be billed for in-arrears at the end of the period.
+        """
+        return pulumi.get(self, "invoice_behavior")
+
+    @_builtins.property
+    @pulumi.getter(name="isProrated")
+    def is_prorated(self) -> Optional[_builtins.bool]:
+        """
+        Indicates if the partial period will be prorated or charged a full amount.
+        """
+        return pulumi.get(self, "is_prorated")
+
+    @_builtins.property
+    @pulumi.getter
+    def rounding(self) -> Optional['outputs.MetronomePackagePackageSubscriptionProrationRounding']:
+        return pulumi.get(self, "rounding")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSubscriptionProrationRounding(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "decimalPlaces":
+            suggest = "decimal_places"
+        elif key == "roundingMethod":
+            suggest = "rounding_method"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSubscriptionProrationRounding. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSubscriptionProrationRounding.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSubscriptionProrationRounding.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 decimal_places: _builtins.float,
+                 rounding_method: _builtins.str):
+        """
+        :param _builtins.float decimal_places: Number of decimal places to round to. Applied directly to the stored monetary representation. Negative values round to powers of 10 (e.g., -2 rounds to nearest 100 in the stored unit. For USD, this means rounding to the nearest dollar).
+        """
+        pulumi.set(__self__, "decimal_places", decimal_places)
+        pulumi.set(__self__, "rounding_method", rounding_method)
+
+    @_builtins.property
+    @pulumi.getter(name="decimalPlaces")
+    def decimal_places(self) -> _builtins.float:
+        """
+        Number of decimal places to round to. Applied directly to the stored monetary representation. Negative values round to powers of 10 (e.g., -2 rounds to nearest 100 in the stored unit. For USD, this means rounding to the nearest dollar).
+        """
+        return pulumi.get(self, "decimal_places")
+
+    @_builtins.property
+    @pulumi.getter(name="roundingMethod")
+    def rounding_method(self) -> _builtins.str:
+        return pulumi.get(self, "rounding_method")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSubscriptionSeatConfig(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "seatGroupKey":
+            suggest = "seat_group_key"
+        elif key == "initialUnassignedSeats":
+            suggest = "initial_unassigned_seats"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSubscriptionSeatConfig. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSubscriptionSeatConfig.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSubscriptionSeatConfig.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 seat_group_key: _builtins.str,
+                 initial_unassigned_seats: Optional[_builtins.float] = None):
+        """
+        :param _builtins.str seat_group_key: The property name, sent on usage events, that identifies the seat ID associated with the usage event. For example, the property name might be<span pulumi-lang-nodejs=" seatId " pulumi-lang-dotnet=" SeatId " pulumi-lang-go=" seatId " pulumi-lang-python=" seat_id " pulumi-lang-yaml=" seatId " pulumi-lang-java=" seatId " pulumi-lang-hcl=" seat_id "> seatId </span>or user_id. The property must be set as a group key on billable metrics and a presentation/pricing group key on contract products. This allows linked recurring credits with an allocation per seat to be consumed by only one seat's usage.
+        :param _builtins.float initial_unassigned_seats: The initial amount of unassigned seats on this subscription.
+        """
+        pulumi.set(__self__, "seat_group_key", seat_group_key)
+        if initial_unassigned_seats is not None:
+            pulumi.set(__self__, "initial_unassigned_seats", initial_unassigned_seats)
+
+    @_builtins.property
+    @pulumi.getter(name="seatGroupKey")
+    def seat_group_key(self) -> _builtins.str:
+        """
+        The property name, sent on usage events, that identifies the seat ID associated with the usage event. For example, the property name might be<span pulumi-lang-nodejs=" seatId " pulumi-lang-dotnet=" SeatId " pulumi-lang-go=" seatId " pulumi-lang-python=" seat_id " pulumi-lang-yaml=" seatId " pulumi-lang-java=" seatId " pulumi-lang-hcl=" seat_id "> seatId </span>or user_id. The property must be set as a group key on billable metrics and a presentation/pricing group key on contract products. This allows linked recurring credits with an allocation per seat to be consumed by only one seat's usage.
+        """
+        return pulumi.get(self, "seat_group_key")
+
+    @_builtins.property
+    @pulumi.getter(name="initialUnassignedSeats")
+    def initial_unassigned_seats(self) -> Optional[_builtins.float]:
+        """
+        The initial amount of unassigned seats on this subscription.
+        """
+        return pulumi.get(self, "initial_unassigned_seats")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSubscriptionStartingAtOffset(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackagePackageSubscriptionSubscriptionRate(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "billingFrequency":
+            suggest = "billing_frequency"
+        elif key == "productId":
+            suggest = "product_id"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageSubscriptionSubscriptionRate. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageSubscriptionSubscriptionRate.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageSubscriptionSubscriptionRate.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 billing_frequency: _builtins.str,
+                 product_id: _builtins.str):
+        """
+        :param _builtins.str billing_frequency: Frequency to bill subscription with. Together with product_id, must match existing rate on the rate card.
+        :param _builtins.str product_id: Must be subscription type product
+        """
+        pulumi.set(__self__, "billing_frequency", billing_frequency)
+        pulumi.set(__self__, "product_id", product_id)
+
+    @_builtins.property
+    @pulumi.getter(name="billingFrequency")
+    def billing_frequency(self) -> _builtins.str:
+        """
+        Frequency to bill subscription with. Together with product_id, must match existing rate on the rate card.
+        """
+        return pulumi.get(self, "billing_frequency")
+
+    @_builtins.property
+    @pulumi.getter(name="productId")
+    def product_id(self) -> _builtins.str:
+        """
+        Must be subscription type product
+        """
+        return pulumi.get(self, "product_id")
+
+
+@pulumi.output_type
+class MetronomePackagePackageUsageStatementSchedule(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "invoiceGenerationStartingAtOffset":
+            suggest = "invoice_generation_starting_at_offset"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackagePackageUsageStatementSchedule. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackagePackageUsageStatementSchedule.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackagePackageUsageStatementSchedule.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 frequency: _builtins.str,
+                 day: Optional[_builtins.str] = None,
+                 invoice_generation_starting_at_offset: Optional['outputs.MetronomePackagePackageUsageStatementScheduleInvoiceGenerationStartingAtOffset'] = None):
+        """
+        :param _builtins.str day: If not provided, defaults to the first day of the month.
+        :param 'MetronomePackagePackageUsageStatementScheduleInvoiceGenerationStartingAtOffsetArgs' invoice_generation_starting_at_offset: The offset at which Metronome should start generating usage invoices, relative to the contract start date.  If unspecified, contract start date will be used. This is useful to set if you want to import historical invoices via our 'Create Historical Invoices' API rather than having Metronome automatically generate them.
+        """
+        pulumi.set(__self__, "frequency", frequency)
+        if day is not None:
+            pulumi.set(__self__, "day", day)
+        if invoice_generation_starting_at_offset is not None:
+            pulumi.set(__self__, "invoice_generation_starting_at_offset", invoice_generation_starting_at_offset)
+
+    @_builtins.property
+    @pulumi.getter
+    def frequency(self) -> _builtins.str:
+        return pulumi.get(self, "frequency")
+
+    @_builtins.property
+    @pulumi.getter
+    def day(self) -> Optional[_builtins.str]:
+        """
+        If not provided, defaults to the first day of the month.
+        """
+        return pulumi.get(self, "day")
+
+    @_builtins.property
+    @pulumi.getter(name="invoiceGenerationStartingAtOffset")
+    def invoice_generation_starting_at_offset(self) -> Optional['outputs.MetronomePackagePackageUsageStatementScheduleInvoiceGenerationStartingAtOffset']:
+        """
+        The offset at which Metronome should start generating usage invoices, relative to the contract start date.  If unspecified, contract start date will be used. This is useful to set if you want to import historical invoices via our 'Create Historical Invoices' API rather than having Metronome automatically generate them.
+        """
+        return pulumi.get(self, "invoice_generation_starting_at_offset")
+
+
+@pulumi.output_type
+class MetronomePackagePackageUsageStatementScheduleInvoiceGenerationStartingAtOffset(dict):
+    def __init__(__self__, *,
+                 unit: _builtins.str,
+                 value: _builtins.float):
+        pulumi.set(__self__, "unit", unit)
+        pulumi.set(__self__, "value", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def unit(self) -> _builtins.str:
+        return pulumi.get(self, "unit")
+
+    @_builtins.property
+    @pulumi.getter
+    def value(self) -> _builtins.float:
+        return pulumi.get(self, "value")
+
+
+@pulumi.output_type
+class MetronomePackageRecurringCommit(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "applicableProductIds":
+            suggest = "applicable_product_ids"
+        elif key == "creditTypeId":
+            suggest = "credit_type_id"
+        elif key == "fixedProductId":
+            suggest = "fixed_product_id"
+        elif key == "grantDurationPeriods":
+            suggest = "grant_duration_periods"
+        elif key == "monthlyGrantCents":
+            suggest = "monthly_grant_cents"
+        elif key == "monthlyPriceCents":
+            suggest = "monthly_price_cents"
+        elif key == "rolloverFraction":
+            suggest = "rollover_fraction"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomePackageRecurringCommit. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomePackageRecurringCommit.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomePackageRecurringCommit.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 applicable_product_ids: Sequence[_builtins.str],
+                 credit_type_id: _builtins.str,
+                 fixed_product_id: _builtins.str,
+                 grant_duration_periods: _builtins.float,
+                 monthly_grant_cents: _builtins.float,
+                 monthly_price_cents: _builtins.float,
+                 name: _builtins.str,
+                 priority: _builtins.float,
+                 rollover_fraction: _builtins.float):
+        """
+        :param _builtins.float grant_duration_periods: Number of monthly periods before each grant expires.
+        :param _builtins.float priority: Use 10 so monthly grants spend before runtime top-ups at 100.
+        :param _builtins.float rollover_fraction: Fraction of unused grant that rolls over on contract transition, from 0 to 1.
+        """
+        pulumi.set(__self__, "applicable_product_ids", applicable_product_ids)
+        pulumi.set(__self__, "credit_type_id", credit_type_id)
+        pulumi.set(__self__, "fixed_product_id", fixed_product_id)
+        pulumi.set(__self__, "grant_duration_periods", grant_duration_periods)
+        pulumi.set(__self__, "monthly_grant_cents", monthly_grant_cents)
+        pulumi.set(__self__, "monthly_price_cents", monthly_price_cents)
+        pulumi.set(__self__, "name", name)
+        pulumi.set(__self__, "priority", priority)
+        pulumi.set(__self__, "rollover_fraction", rollover_fraction)
+
+    @_builtins.property
+    @pulumi.getter(name="applicableProductIds")
+    def applicable_product_ids(self) -> Sequence[_builtins.str]:
+        return pulumi.get(self, "applicable_product_ids")
+
+    @_builtins.property
+    @pulumi.getter(name="creditTypeId")
+    def credit_type_id(self) -> _builtins.str:
+        return pulumi.get(self, "credit_type_id")
+
+    @_builtins.property
+    @pulumi.getter(name="fixedProductId")
+    def fixed_product_id(self) -> _builtins.str:
+        return pulumi.get(self, "fixed_product_id")
+
+    @_builtins.property
+    @pulumi.getter(name="grantDurationPeriods")
+    def grant_duration_periods(self) -> _builtins.float:
+        """
+        Number of monthly periods before each grant expires.
+        """
+        return pulumi.get(self, "grant_duration_periods")
+
+    @_builtins.property
+    @pulumi.getter(name="monthlyGrantCents")
+    def monthly_grant_cents(self) -> _builtins.float:
+        return pulumi.get(self, "monthly_grant_cents")
+
+    @_builtins.property
+    @pulumi.getter(name="monthlyPriceCents")
+    def monthly_price_cents(self) -> _builtins.float:
+        return pulumi.get(self, "monthly_price_cents")
+
+    @_builtins.property
+    @pulumi.getter
+    def name(self) -> _builtins.str:
+        return pulumi.get(self, "name")
+
+    @_builtins.property
+    @pulumi.getter
+    def priority(self) -> _builtins.float:
+        """
+        Use 10 so monthly grants spend before runtime top-ups at 100.
+        """
+        return pulumi.get(self, "priority")
+
+    @_builtins.property
+    @pulumi.getter(name="rolloverFraction")
+    def rollover_fraction(self) -> _builtins.float:
+        """
+        Fraction of unused grant that rolls over on contract transition, from 0 to 1.
+        """
+        return pulumi.get(self, "rollover_fraction")
+
+
+@pulumi.output_type
+class MetronomeRateCardCreditTypeConversion(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "customCreditTypeId":
+            suggest = "custom_credit_type_id"
+        elif key == "fiatPerCustomCredit":
+            suggest = "fiat_per_custom_credit"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomeRateCardCreditTypeConversion. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomeRateCardCreditTypeConversion.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomeRateCardCreditTypeConversion.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 custom_credit_type_id: _builtins.str,
+                 fiat_per_custom_credit: _builtins.float):
+        """
+        :param _builtins.float fiat_per_custom_credit: Positive finite fiat minor units per custom credit, e.g. 2 USD cents per AI credit.
+        """
+        pulumi.set(__self__, "custom_credit_type_id", custom_credit_type_id)
+        pulumi.set(__self__, "fiat_per_custom_credit", fiat_per_custom_credit)
+
+    @_builtins.property
+    @pulumi.getter(name="customCreditTypeId")
+    def custom_credit_type_id(self) -> _builtins.str:
+        return pulumi.get(self, "custom_credit_type_id")
+
+    @_builtins.property
+    @pulumi.getter(name="fiatPerCustomCredit")
+    def fiat_per_custom_credit(self) -> _builtins.float:
+        """
+        Positive finite fiat minor units per custom credit, e.g. 2 USD cents per AI credit.
+        """
+        return pulumi.get(self, "fiat_per_custom_credit")
+
+
+@pulumi.output_type
+class MetronomeRateCardRate(dict):
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "productId":
+            suggest = "product_id"
+        elif key == "rateType":
+            suggest = "rate_type"
+        elif key == "startingAt":
+            suggest = "starting_at"
+        elif key == "billingFrequency":
+            suggest = "billing_frequency"
+        elif key == "creditTypeId":
+            suggest = "credit_type_id"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in MetronomeRateCardRate. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        MetronomeRateCardRate.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        MetronomeRateCardRate.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 entitled: _builtins.bool,
+                 price: _builtins.float,
+                 product_id: _builtins.str,
+                 rate_type: _builtins.str,
+                 starting_at: _builtins.str,
+                 billing_frequency: Optional[_builtins.str] = None,
+                 credit_type_id: Optional[_builtins.str] = None):
+        """
+        :param _builtins.float price: Minor units for FLAT; fractional percentage for PERCENTAGE.
+        :param _builtins.str rate_type: FLAT or PERCENTAGE. FLAT with<span pulumi-lang-nodejs=" billingFrequency " pulumi-lang-dotnet=" BillingFrequency " pulumi-lang-go=" billingFrequency " pulumi-lang-python=" billing_frequency " pulumi-lang-yaml=" billingFrequency " pulumi-lang-java=" billingFrequency " pulumi-lang-hcl=" billing_frequency "> billingFrequency </span>prices a SUBSCRIPTION product.
+        :param _builtins.str starting_at: Inclusive ISO 8601 effective timestamp.
+        :param _builtins.str billing_frequency: Required for a FLAT rate on a SUBSCRIPTION product (e.g. MONTHLY).
+        :param _builtins.str credit_type_id: Defaults to the rate card's credit type.
+        """
+        pulumi.set(__self__, "entitled", entitled)
+        pulumi.set(__self__, "price", price)
+        pulumi.set(__self__, "product_id", product_id)
+        pulumi.set(__self__, "rate_type", rate_type)
+        pulumi.set(__self__, "starting_at", starting_at)
+        if billing_frequency is not None:
+            pulumi.set(__self__, "billing_frequency", billing_frequency)
+        if credit_type_id is not None:
+            pulumi.set(__self__, "credit_type_id", credit_type_id)
+
+    @_builtins.property
+    @pulumi.getter
+    def entitled(self) -> _builtins.bool:
+        return pulumi.get(self, "entitled")
+
+    @_builtins.property
+    @pulumi.getter
+    def price(self) -> _builtins.float:
+        """
+        Minor units for FLAT; fractional percentage for PERCENTAGE.
+        """
+        return pulumi.get(self, "price")
+
+    @_builtins.property
+    @pulumi.getter(name="productId")
+    def product_id(self) -> _builtins.str:
+        return pulumi.get(self, "product_id")
+
+    @_builtins.property
+    @pulumi.getter(name="rateType")
+    def rate_type(self) -> _builtins.str:
+        """
+        FLAT or PERCENTAGE. FLAT with<span pulumi-lang-nodejs=" billingFrequency " pulumi-lang-dotnet=" BillingFrequency " pulumi-lang-go=" billingFrequency " pulumi-lang-python=" billing_frequency " pulumi-lang-yaml=" billingFrequency " pulumi-lang-java=" billingFrequency " pulumi-lang-hcl=" billing_frequency "> billingFrequency </span>prices a SUBSCRIPTION product.
+        """
+        return pulumi.get(self, "rate_type")
+
+    @_builtins.property
+    @pulumi.getter(name="startingAt")
+    def starting_at(self) -> _builtins.str:
+        """
+        Inclusive ISO 8601 effective timestamp.
+        """
+        return pulumi.get(self, "starting_at")
+
+    @_builtins.property
+    @pulumi.getter(name="billingFrequency")
+    def billing_frequency(self) -> Optional[_builtins.str]:
+        """
+        Required for a FLAT rate on a SUBSCRIPTION product (e.g. MONTHLY).
+        """
+        return pulumi.get(self, "billing_frequency")
+
+    @_builtins.property
+    @pulumi.getter(name="creditTypeId")
+    def credit_type_id(self) -> Optional[_builtins.str]:
+        """
+        Defaults to the rate card's credit type.
+        """
+        return pulumi.get(self, "credit_type_id")
 
 
 @pulumi.output_type
@@ -77975,5 +83405,38 @@ class V2MoneyManagementRecipientVerificationStatusTransitions(dict):
         Represented as a RFC 3339 date & time UTC value in millisecond precision, for example: 2022-09-18T13:22:18.123Z.
         """
         return pulumi.get(self, "consumed_at")
+
+
+@pulumi.output_type
+class GetMetronomeBillableMetricsMetricResult(dict):
+    def __init__(__self__, *,
+                 aggregation_type: _builtins.str,
+                 archived_at: _builtins.str,
+                 id: _builtins.str,
+                 name: _builtins.str):
+        pulumi.set(__self__, "aggregation_type", aggregation_type)
+        pulumi.set(__self__, "archived_at", archived_at)
+        pulumi.set(__self__, "id", id)
+        pulumi.set(__self__, "name", name)
+
+    @_builtins.property
+    @pulumi.getter(name="aggregationType")
+    def aggregation_type(self) -> _builtins.str:
+        return pulumi.get(self, "aggregation_type")
+
+    @_builtins.property
+    @pulumi.getter(name="archivedAt")
+    def archived_at(self) -> _builtins.str:
+        return pulumi.get(self, "archived_at")
+
+    @_builtins.property
+    @pulumi.getter
+    def id(self) -> _builtins.str:
+        return pulumi.get(self, "id")
+
+    @_builtins.property
+    @pulumi.getter
+    def name(self) -> _builtins.str:
+        return pulumi.get(self, "name")
 
 

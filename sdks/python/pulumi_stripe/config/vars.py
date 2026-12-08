@@ -13,6 +13,7 @@ if sys.version_info >= (3, 11):
 else:
     from typing_extensions import NotRequired, TypedDict, TypeAlias
 from .. import _utilities
+from . import outputs
 
 import types
 
@@ -26,6 +27,13 @@ class _ExportableConfig(types.ModuleType):
         Stripe API key. Can also be set via the STRIPE_API_KEY environment variable.
         """
         return __config__.get('apiKey')
+
+    @_builtins.property
+    def metronome(self) -> Optional[str]:
+        """
+        Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
+        """
+        return __config__.get('metronome')
 
     @_builtins.property
     def stripe_account(self) -> Optional[str]:

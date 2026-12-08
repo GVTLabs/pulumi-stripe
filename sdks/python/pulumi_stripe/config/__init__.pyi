@@ -13,10 +13,16 @@ if sys.version_info >= (3, 11):
 else:
     from typing_extensions import NotRequired, TypedDict, TypeAlias
 from .. import _utilities
+from . import outputs
 
 apiKey: Optional[str]
 """
 Stripe API key. Can also be set via the STRIPE_API_KEY environment variable.
+"""
+
+metronome: Optional[str]
+"""
+Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
 """
 
 stripeAccount: Optional[str]

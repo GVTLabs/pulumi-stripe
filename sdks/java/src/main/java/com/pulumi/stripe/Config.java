@@ -4,6 +4,7 @@
 package com.pulumi.stripe;
 
 import com.pulumi.core.internal.Codegen;
+import com.pulumi.stripe.config.inputs.Metronome;
 import java.lang.String;
 import java.util.Optional;
 
@@ -16,6 +17,13 @@ public final class Config {
  */
     public Optional<String> apiKey() {
         return Codegen.stringProp("apiKey").config(config).get();
+    }
+/**
+ * Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
+ * 
+ */
+    public Optional<Metronome> metronome() {
+        return Codegen.objectProp("metronome", Metronome.class).config(config).get();
     }
 /**
  * Connected account context for Connect-scoped requests. Can also be set via the STRIPE_ACCOUNT environment variable.

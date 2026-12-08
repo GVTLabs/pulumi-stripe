@@ -16,6 +16,11 @@ func GetApiKey(ctx *pulumi.Context) string {
 	return config.Get(ctx, "stripe:apiKey")
 }
 
+// Optional Metronome transport settings. Uses the same Stripe API key as Stripe.
+func GetMetronome(ctx *pulumi.Context) string {
+	return config.Get(ctx, "stripe:metronome")
+}
+
 // Connected account context for Connect-scoped requests. Can also be set via the STRIPE_ACCOUNT environment variable.
 func GetStripeAccount(ctx *pulumi.Context) string {
 	return config.Get(ctx, "stripe:stripeAccount")

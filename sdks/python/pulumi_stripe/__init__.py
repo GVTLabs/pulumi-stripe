@@ -22,12 +22,83 @@ from .customer_balance_transaction import *
 from .entitlements_feature import *
 from .file import *
 from .file_link import *
+from .get_metronome_billable_metrics import *
+from .get_metronome_get_approval_request_v1 import *
+from .get_metronome_get_audit_logs_v1 import *
+from .get_metronome_get_billable_metric_v1 import *
+from .get_metronome_get_contract_edit_history_v2 import *
+from .get_metronome_get_contract_named_schedule_v1 import *
+from .get_metronome_get_contract_rate_schedule_v1 import *
+from .get_metronome_get_contract_v1 import *
+from .get_metronome_get_contract_v2 import *
+from .get_metronome_get_customer_alert_v1 import *
+from .get_metronome_get_customer_named_schedule_v1 import *
+from .get_metronome_get_customer_v1 import *
+from .get_metronome_get_invoice_pdf_v1 import *
+from .get_metronome_get_invoice_v1 import *
+from .get_metronome_get_net_balance_v1 import *
+from .get_metronome_get_notification_config_v2 import *
+from .get_metronome_get_package_v1 import *
+from .get_metronome_get_paged_usage_v1 import *
+from .get_metronome_get_product_v1 import *
+from .get_metronome_get_rate_card_named_schedule_v1 import *
+from .get_metronome_get_rate_card_v1 import *
+from .get_metronome_get_rate_schedule_v1 import *
+from .get_metronome_get_rates_v1 import *
+from .get_metronome_get_services_v1 import *
+from .get_metronome_get_subscription_quantity_history_v1 import *
+from .get_metronome_get_subscription_seats_history_v1 import *
+from .get_metronome_get_subscription_status_v1 import *
+from .get_metronome_get_usage_batch_v1 import *
+from .get_metronome_get_webhook_delivery_v1 import *
+from .get_metronome_list_all_billable_metrics_v1 import *
+from .get_metronome_list_approval_requests_v1 import *
+from .get_metronome_list_billable_metrics_v1 import *
+from .get_metronome_list_breakdown_invoices_v1 import *
+from .get_metronome_list_contracts_named_schedules_v1 import *
+from .get_metronome_list_contracts_on_package_v1 import *
+from .get_metronome_list_contracts_v1 import *
+from .get_metronome_list_contracts_v2 import *
+from .get_metronome_list_credit_types_v1 import *
+from .get_metronome_list_custom_field_keys_v1 import *
+from .get_metronome_list_customer_alerts_v1 import *
+from .get_metronome_list_customer_balances_v1 import *
+from .get_metronome_list_customer_commits_v1 import *
+from .get_metronome_list_customer_credits_v1 import *
+from .get_metronome_list_customers_v1 import *
+from .get_metronome_list_historical_balances_v1 import *
+from .get_metronome_list_invoices_v1 import *
+from .get_metronome_list_offset_notification_configs_v2 import *
+from .get_metronome_list_packages_v1 import *
+from .get_metronome_list_products_v1 import *
+from .get_metronome_list_rate_cards_v1 import *
+from .get_metronome_list_seat_balances_v1 import *
+from .get_metronome_list_spend_breakdown_invoices_v1 import *
+from .get_metronome_list_system_notification_configs_v2 import *
+from .get_metronome_list_webhook_deliveries_v1 import *
+from .get_metronome_preview_customer_events_v1 import *
+from .get_metronome_search_events_v1 import *
+from .get_metronome_stripe_billing_provider import *
 from .invoice import *
 from .invoice_item import *
 from .issuing_card import *
 from .issuing_cardholder import *
 from .issuing_dispute import *
 from .issuing_personalization_design import *
+from .metronome_billable_metric import *
+from .metronome_contract import *
+from .metronome_credit_type import *
+from .metronome_custom_field_key import *
+from .metronome_customer import *
+from .metronome_customer_alert import *
+from .metronome_customer_billing_configuration import *
+from .metronome_customer_commit import *
+from .metronome_customer_credit import *
+from .metronome_customer_revenue_configuration import *
+from .metronome_offset_notification import *
+from .metronome_package import *
+from .metronome_product import *
+from .metronome_rate_card import *
 from .payment_intent import *
 from .payment_link import *
 from .payment_method import *
@@ -256,6 +327,118 @@ _utilities.register(
   "fqn": "pulumi_stripe",
   "classes": {
    "stripe:index/issuingPersonalizationDesign:IssuingPersonalizationDesign": "IssuingPersonalizationDesign"
+  }
+ },
+ {
+  "pkg": "stripe",
+  "mod": "index/metronomeBillableMetric",
+  "fqn": "pulumi_stripe",
+  "classes": {
+   "stripe:index/metronomeBillableMetric:MetronomeBillableMetric": "MetronomeBillableMetric"
+  }
+ },
+ {
+  "pkg": "stripe",
+  "mod": "index/metronomeContract",
+  "fqn": "pulumi_stripe",
+  "classes": {
+   "stripe:index/metronomeContract:MetronomeContract": "MetronomeContract"
+  }
+ },
+ {
+  "pkg": "stripe",
+  "mod": "index/metronomeCreditType",
+  "fqn": "pulumi_stripe",
+  "classes": {
+   "stripe:index/metronomeCreditType:MetronomeCreditType": "MetronomeCreditType"
+  }
+ },
+ {
+  "pkg": "stripe",
+  "mod": "index/metronomeCustomFieldKey",
+  "fqn": "pulumi_stripe",
+  "classes": {
+   "stripe:index/metronomeCustomFieldKey:MetronomeCustomFieldKey": "MetronomeCustomFieldKey"
+  }
+ },
+ {
+  "pkg": "stripe",
+  "mod": "index/metronomeCustomer",
+  "fqn": "pulumi_stripe",
+  "classes": {
+   "stripe:index/metronomeCustomer:MetronomeCustomer": "MetronomeCustomer"
+  }
+ },
+ {
+  "pkg": "stripe",
+  "mod": "index/metronomeCustomerAlert",
+  "fqn": "pulumi_stripe",
+  "classes": {
+   "stripe:index/metronomeCustomerAlert:MetronomeCustomerAlert": "MetronomeCustomerAlert"
+  }
+ },
+ {
+  "pkg": "stripe",
+  "mod": "index/metronomeCustomerBillingConfiguration",
+  "fqn": "pulumi_stripe",
+  "classes": {
+   "stripe:index/metronomeCustomerBillingConfiguration:MetronomeCustomerBillingConfiguration": "MetronomeCustomerBillingConfiguration"
+  }
+ },
+ {
+  "pkg": "stripe",
+  "mod": "index/metronomeCustomerCommit",
+  "fqn": "pulumi_stripe",
+  "classes": {
+   "stripe:index/metronomeCustomerCommit:MetronomeCustomerCommit": "MetronomeCustomerCommit"
+  }
+ },
+ {
+  "pkg": "stripe",
+  "mod": "index/metronomeCustomerCredit",
+  "fqn": "pulumi_stripe",
+  "classes": {
+   "stripe:index/metronomeCustomerCredit:MetronomeCustomerCredit": "MetronomeCustomerCredit"
+  }
+ },
+ {
+  "pkg": "stripe",
+  "mod": "index/metronomeCustomerRevenueConfiguration",
+  "fqn": "pulumi_stripe",
+  "classes": {
+   "stripe:index/metronomeCustomerRevenueConfiguration:MetronomeCustomerRevenueConfiguration": "MetronomeCustomerRevenueConfiguration"
+  }
+ },
+ {
+  "pkg": "stripe",
+  "mod": "index/metronomeOffsetNotification",
+  "fqn": "pulumi_stripe",
+  "classes": {
+   "stripe:index/metronomeOffsetNotification:MetronomeOffsetNotification": "MetronomeOffsetNotification"
+  }
+ },
+ {
+  "pkg": "stripe",
+  "mod": "index/metronomePackage",
+  "fqn": "pulumi_stripe",
+  "classes": {
+   "stripe:index/metronomePackage:MetronomePackage": "MetronomePackage"
+  }
+ },
+ {
+  "pkg": "stripe",
+  "mod": "index/metronomeProduct",
+  "fqn": "pulumi_stripe",
+  "classes": {
+   "stripe:index/metronomeProduct:MetronomeProduct": "MetronomeProduct"
+  }
+ },
+ {
+  "pkg": "stripe",
+  "mod": "index/metronomeRateCard",
+  "fqn": "pulumi_stripe",
+  "classes": {
+   "stripe:index/metronomeRateCard:MetronomeRateCard": "MetronomeRateCard"
   }
  },
  {
